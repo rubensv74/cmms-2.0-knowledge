@@ -39,7 +39,7 @@ La existencia de un documento, mockup o prototipo no acredita por sí sola el co
 - **D. Evidencia y trazabilidad:** afirmación → fuente/captura → estado → pantalla/capacidad → validación pendiente.
 - **E. Decisiones abiertas, glosario y referencias.**
 
-Mantener la arquitectura funcional separada de cualquier decisión tecnológica. No presentar Canvas ni otra plataforma como elegida; incorporar arquitectura técnica solo si CNS debe decidirla y existe una propuesta respaldada.
+Mantener la arquitectura funcional separada de cualquier decisión de implementación. Incorporar arquitectura técnica solo si CNS debe decidirla y existe una propuesta respaldada.
 
 ## Diagramas que conviene preparar
 
