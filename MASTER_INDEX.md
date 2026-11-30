@@ -5,6 +5,7 @@
 - [Espacio de preparación del dossier CMMS 2.0 para CNS](09-dossiers/cns/README.md)
 
 - [Conjunto de pantallas CNS — cobertura y límites](09-dossiers/cns/screens/README.md)
+- [Matriz de narrativa por pantalla CNS](09-dossiers/cns/screens/narrative-matrix.md)
 - [Screenbook conceptual CNS v0.1](09-dossiers/cns/screens/cmms-screen-set-cns-v0.1.html)
 
 ## Gobierno
