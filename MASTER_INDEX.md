@@ -6,6 +6,7 @@
 
 - [Conjunto de pantallas CNS — cobertura y límites](09-dossiers/cns/screens/README.md)
 - [Matriz de narrativa por pantalla CNS](09-dossiers/cns/screens/narrative-matrix.md)
+- [Plan de capturas auténticas CNS](09-dossiers/cns/screens/capture-plan.md)
 - [Screenbook conceptual CNS v0.1](09-dossiers/cns/screens/cmms-screen-set-cns-v0.1.html)
 
 ## Gobierno
