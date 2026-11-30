@@ -6,7 +6,7 @@
 
 ## Criterio editorial
 
-Para el método repetible, consultar [Método de escenarios de extremo a extremo y secuencias de pantallas](../../00-governance/SCENARIO_TO_SCREENBOOK_METHOD_V1.md). Este documento guía el trabajo; no sustituye contratos ni decisiones de CMMS.
+Para el método repetible, consultar [Método de escenarios de extremo a extremo y secuencias de pantallas](../../00-governance/SCENARIO_TO_SCREENBOOK_METHOD_V1.md). La primera aplicación está documentada en el [registro de escenarios CMMS](scenarios/SCENARIO_REGISTER_V1.md) y su [paquete de datos sintéticos P-101](scenarios/cases/P101_SYNTHETIC_CASE_PACK_V1.json). Estos documentos guían el screenbook; no sustituyen contratos ni decisiones de CMMS.
 
 Tomar como referencia el dossier de AssetPlan: un cuerpo principal que explique el caso y la decisión, seguido de anexos que permitan revisar bloques funcionales, diagramas y pantallas. Adaptar su profundidad a CMMS y evitar ampliar el alcance por acumulación de ideas.
 
@@ -89,7 +89,7 @@ El [índice del screenbook](screens/README.md) ahora distingue las fuentes exist
 - Capturas genuinas de la demo y del prototipo, con artefacto, versión, fecha, estado y comportamiento realmente observado; usar el [plan de capturas](screens/capture-plan.md).
 - Verificación y selección de las capturas del recorrido didáctico para el GC y su correspondencia con la narrativa del dossier.
 - Correspondencia de los contratos candidatos APP-01–APP-11 con las vistas del set; evaluarlos como fuente de requisitos, no como prueba de pantallas existentes.
-- Caso y datos que puedan presentarse; identificar cualquier dato sintético.
+- Caso y datos que puedan presentarse; identificar cualquier dato sintético. El registro CMMS propone cinco escenarios y desarrolla E2E-01 con P-101; ambos son material documental sintético, no evidencia de ejecución.
 - Fuente para cada afirmación sobre proceso actual, necesidad, valor y estado técnico.
 - Audiencia destinataria y decisión concreta que se espera del comité.
 
@@ -100,6 +100,10 @@ Añadir los materiales cuando existan, conservando fuentes editables y exportaci
 ```
 09-dossiers/cmms/
 ├── README.md
+├── scenarios/
+│   ├── SCENARIO_REGISTER_V1.md
+│   └── cases/
+│       └── P101_SYNTHETIC_CASE_PACK_V1.json
 ├── evidence/
 ├── diagrams/
 ├── screens/
@@ -116,11 +120,13 @@ No crear archivos vacíos ni duplicar los documentos canónicos. Guardar aquí �
 
 ## Secuencia de preparación
 
-1. Ejecutar el plan de capturas auténticas y documentar evidencias sin confundirlas con conceptos.
-2. Cerrar audiencia y decisión solicitada a la audiencia.
-3. Preparar arquitectura funcional y diagramas de secuencia.
-4. Revisar funcionalmente las narrativas de pantalla y aprobar qué conceptos futuros se incluirán; contrastar la selección visual con las capturas reales.
-5. Redactar y ensamblar el dossier, manteniendo DOCX y PDF sincronizados.
-6. Revisar las afirmaciones y el PDF renderizado antes de distribuir.
+1. Revisar funcionalmente el registro de escenarios y aprobar el límite del recorrido E2E-01 y la idoneidad de P-101 como caso sintético.
+2. Mapear el escenario aprobado contra las 13 láminas; corregir vacíos o redundancias antes de ampliar pantallas.
+3. Ejecutar el plan de capturas auténticas y documentar evidencias sin confundirlas con conceptos.
+4. Cerrar audiencia y decisión solicitada a la audiencia.
+5. Preparar arquitectura funcional y diagramas de secuencia.
+6. Revisar funcionalmente las narrativas de pantalla y aprobar qué conceptos futuros se incluirán; contrastar la selección visual con las capturas reales.
+7. Redactar y ensamblar el dossier, manteniendo DOCX y PDF sincronizados.
+8. Revisar las afirmaciones y el PDF renderizado antes de distribuir.
 
 El dossier se considera listo para revisión cuando cada afirmación de capacidad y madurez tiene fuente, cada concepto futuro está etiquetado, los diagramas coinciden con las decisiones vigentes y la decisión solicitada a CMMS se entiende sin explicación adicional.

@@ -1,0 +1,285 @@
+{
+  "fixtureId": "CMMS-SYNTH-P101-E2E01",
+  "fixtureVersion": "1.0.0",
+  "caseId": "CMMS-DEMO-P101-001",
+  "scenarioId": "CMMS-E2E-01",
+  "packageStatus": "SYNTHETIC_DEMO_ONLY",
+  "sourceFixture": "06-ui-ux/functional-lab/cases/P101/p101-case.v1.json@1.1.0",
+  "disclaimer": "All records, decisions, dates, readings, statuses and approvals in this package are synthetic story data for the CMMS dossier screen sequence. They do not represent approved instructions, operational records, real asset measurements, or a validated CMMS runtime.",
+  "timezone": "Europe/Madrid",
+  "scenarioWindow": {
+    "planScenarioPublishedAt": "2026-10-01T08:00:00+02:00",
+    "releaseAt": "2026-10-08T00:00:00+02:00",
+    "dueAt": "2026-10-22T23:59:00+02:00",
+    "scheduledStartAt": "2026-10-19T09:00:00+02:00",
+    "scheduledFinishAt": "2026-10-19T10:30:00+02:00",
+    "actualStartAt": "2026-10-19T09:05:00+02:00",
+    "actualFinishAt": "2026-10-19T10:20:00+02:00",
+    "feedbackCapturedAt": "2026-10-19T10:35:00+02:00",
+    "technicalClosedAt": "2026-10-20T11:00:00+02:00",
+    "nextForecastAt": "2026-11-12T00:00:00+01:00"
+  },
+  "asset": {
+    "assetId": "DEMO-ASSET-P101",
+    "assetCode": "P-101",
+    "assetName": "Cooling Water Centrifugal Pump",
+    "project": "Demo Unit A",
+    "service": "Transfer cooling water to exchanger E-201",
+    "duty": {
+      "flow": 120,
+      "flowUnit": "m3/h",
+      "pressure": 6,
+      "pressureUnit": "bar"
+    },
+    "redundancy": {
+      "standbyAssetCode": "P-102",
+      "description": "Standby pump; synthetic context"
+    },
+    "boundary": "Suction flange through discharge flange, including motor M-101, coupling and guards",
+    "provenanceStatus": "SYNTHETIC_CONTEXT_DERIVED_FROM_P101_CASE"
+  },
+  "engineering": {
+    "caseReviewId": "DEMO-REL-P101-R01",
+    "modeOfFailureFocus": {
+      "code": "FM-03",
+      "label": "Bearing degradation"
+    },
+    "failureEffect": {
+      "local": "Progressive vibration and bearing temperature increase",
+      "system": "Mechanical instability may affect seal and coupling",
+      "operational": "Reduced capacity and possible unplanned loss of P-101"
+    },
+    "evidenceReferences": [
+      {
+        "label": "Datasheet",
+        "status": "ILLUSTRATIVE_REFERENCE_ONLY"
+      },
+      {
+        "label": "P&ID",
+        "status": "ILLUSTRATIVE_REFERENCE_ONLY"
+      },
+      {
+        "label": "Work order history",
+        "status": "SYNTHETIC_REFERENCE_ONLY"
+      },
+      {
+        "label": "O&M manual",
+        "status": "ILLUSTRATIVE_REFERENCE_ONLY"
+      },
+      {
+        "label": "Operations interview",
+        "status": "SYNTHETIC_REFERENCE_ONLY"
+      }
+    ],
+    "riskProfile": {
+      "id": "DEMO-RISK-P101",
+      "status": "OPEN_TO_VALIDATION",
+      "numericScore": null,
+      "matrix": null
+    },
+    "rcmRecommendation": {
+      "strategy": "Condition-based maintenance",
+      "status": "ILLUSTRATIVE_NOT_APPROVED",
+      "decisionAuthorityPlaceholder": [
+        "Reliability",
+        "Maintenance",
+        "Operations"
+      ],
+      "decisionMethod": "Explainable RCM decision branches; no cumulative RCM score",
+      "pfIntervalDays": 45,
+      "responseWindowDays": 14,
+      "activityIntervalDays": 21,
+      "rationale": "Synthetic example: the measurement task interval is shorter than the illustrative P-F interval minus the response window. Values and local rule require validation."
+    }
+  },
+  "maintenancePlan": {
+    "planId": "DEMO-PMP-P101-001",
+    "versionId": "DEMO-PMP-P101-001-V01",
+    "demoRecordStatus": "SIMULATED",
+    "scenarioLifecycleState": "PUBLISHED_FOR_SCENARIO_ONLY",
+    "realApprovalEvidence": false,
+    "sourceBasis": "RCM",
+    "activity": {
+      "activityId": "DEMO-MA-P101-VIB-001",
+      "description": "Record overall vibration, spectrum and bearing temperature",
+      "interval": {
+        "value": 21,
+        "unit": "DAY"
+      },
+      "jobPlanRevisionId": "DEMO-JP-P101-VIB-R01",
+      "scope": [
+        "P-101 pump",
+        "M-101 motor",
+        "CPL-101 coupling"
+      ],
+      "resourceRequirements": {
+        "craft": "Predictive maintenance technician",
+        "crewSize": 1,
+        "plannedLaborHours": 1.2,
+        "tools": [
+          "Vibration analyzer",
+          "Infrared thermometer",
+          "Marked measurement points"
+        ]
+      },
+      "conditionThresholdPolicy": null,
+      "thresholdNote": "No vibration or temperature action threshold is asserted in this pack."
+    },
+    "governance": {
+      "reviewerRolePlaceholder": "Reliability / Maintenance / Operations authority to be confirmed",
+      "reviewerNames": [],
+      "simulatedScenarioDecision": "Published within the illustrative story only",
+      "localApprovalStatus": "OPEN",
+      "publishedMasterMutation": false
+    }
+  },
+  "triggering": {
+    "policyId": "DEMO-TRIGGER-P101-VIB-001",
+    "policyVersion": "V01",
+    "demoRecordStatus": "SIMULATED",
+    "triggerType": "TIME",
+    "interval": {
+      "value": 21,
+      "unit": "DAY"
+    },
+    "recurrenceBasis": "FIXED_SCHEDULE",
+    "anchorAt": "2026-10-01T00:00:00+02:00",
+    "releaseAt": "2026-10-08T00:00:00+02:00",
+    "dueAt": "2026-10-22T23:59:00+02:00",
+    "forecastAt": "2026-10-22T00:00:00+02:00",
+    "materializeOnlyNextOccurrence": true,
+    "measurementThresholds": null,
+    "businessPolicyValidation": "OPEN"
+  },
+  "occurrence": {
+    "occurrenceId": "DEMO-MO-P101-001",
+    "demoRecordStatus": "SIMULATED",
+    "state": "MATERIALIZED",
+    "materializedAt": "2026-10-08T00:00:00+02:00",
+    "linkedWorkOrderId": "DEMO-WO-P101-2041"
+  },
+  "workOrder": {
+    "workOrderId": "DEMO-WO-P101-2041",
+    "type": "PREVENTIVE",
+    "demoRecordStatus": "SIMULATED",
+    "sourceOccurrenceId": "DEMO-MO-P101-001",
+    "planVersionId": "DEMO-PMP-P101-001-V01",
+    "assetId": "DEMO-ASSET-P101",
+    "activityId": "DEMO-MA-P101-VIB-001",
+    "jobPlanRevisionId": "DEMO-JP-P101-VIB-R01",
+    "releaseAt": "2026-10-08T00:00:00+02:00",
+    "dueAt": "2026-10-22T23:59:00+02:00",
+    "lifecycle": [
+      {
+        "state": "PLANNING",
+        "at": "2026-10-08T00:00:00+02:00"
+      },
+      {
+        "state": "READY",
+        "at": "2026-10-16T15:00:00+02:00"
+      },
+      {
+        "state": "RELEASED_TO_EXECUTION",
+        "at": "2026-10-18T16:00:00+02:00"
+      },
+      {
+        "state": "IN_PROGRESS",
+        "at": "2026-10-19T09:05:00+02:00"
+      },
+      {
+        "state": "EXECUTION_COMPLETE",
+        "at": "2026-10-19T10:35:00+02:00"
+      },
+      {
+        "state": "TECHNICALLY_CLOSED",
+        "at": "2026-10-20T11:00:00+02:00"
+      }
+    ],
+    "scheduleAssignment": {
+      "assignmentId": "DEMO-SA-P101-2041-R01",
+      "demoRecordStatus": "SIMULATED",
+      "scheduledStartAt": "2026-10-19T09:00:00+02:00",
+      "scheduledFinishAt": "2026-10-19T10:30:00+02:00",
+      "dueAtUnchanged": true
+    },
+    "readiness": {
+      "status": "READY_FOR_SCENARIO",
+      "checks": {
+        "materials": "Not required for measurement task in this story",
+        "tools": "Vibration analyzer and IR thermometer listed as available for scenario",
+        "personnel": "One technician assigned for scenario",
+        "operationalWindow": "Illustrative day shift",
+        "permitBoundary": "No PTW/LOTO system modeled; operating procedure remains external"
+      }
+    },
+    "execution": {
+      "executionRecordId": "DEMO-EX-P101-2041",
+      "actualStartAt": "2026-10-19T09:05:00+02:00",
+      "actualFinishAt": "2026-10-19T10:20:00+02:00",
+      "feedbackCapturedAt": "2026-10-19T10:35:00+02:00",
+      "result": "COMPLETED_AS_PLANNED",
+      "actualLaborHours": 1.25,
+      "readings": [
+        {
+          "measurementPoint": "DE bearing vibration overall",
+          "value": 4.8,
+          "unit": "mm/s",
+          "status": "SYNTHETIC_OBSERVATION_NO_GOVERNED_THRESHOLD"
+        },
+        {
+          "measurementPoint": "DE bearing temperature",
+          "value": 58,
+          "unit": "degC",
+          "status": "SYNTHETIC_OBSERVATION_NO_GOVERNED_THRESHOLD"
+        }
+      ],
+      "findings": [],
+      "attachments": [],
+      "humanInterpretation": "No follow-up finding is raised in this illustrative run. This is not a configured acceptance rule."
+    },
+    "technicalClosure": {
+      "closureId": "DEMO-WOC-P101-2041",
+      "decision": "ACCEPTED_IN_SCENARIO_ONLY",
+      "validatedChecks": [
+        "Execution result present",
+        "Actual start/finish ordered",
+        "Required responses complete for this example",
+        "No unresolved follow-up finding in this example"
+      ],
+      "financialClosure": "OUT_OF_SCOPE"
+    }
+  },
+  "completionFeedback": {
+    "occurrenceStateAfterAcceptedTechnicalClosure": "FULFILLED",
+    "lastCompletionAt": "2026-10-19T10:20:00+02:00",
+    "nextForecastAt": "2026-11-12T00:00:00+01:00",
+    "note": "Next forecast follows the illustrative fixed anchor; actual local policy and calendar remain open."
+  },
+  "effectivenessReview": {
+    "reviewId": "DEMO-REVIEW-P101-001",
+    "status": "OPEN",
+    "availableEvidence": [
+      "One synthetic execution record",
+      "Two synthetic measurement readings",
+      "Illustrative plan revision"
+    ],
+    "notAvailable": [
+      "Validated risk profile",
+      "Real operating trend history",
+      "Approved threshold/action policy",
+      "Agreed local effectiveness criteria"
+    ],
+    "systemOutput": "Evidence pack prepared for human review",
+    "humanDecision": null,
+    "planMutation": "NONE",
+    "note": "No efficacy, cost reduction, reliability improvement or approved interval change is claimed."
+  },
+  "constraints": [
+    "No persistent corporate records are created.",
+    "No real approval, threshold, risk score, KPI, actual failure, cost or savings is represented.",
+    "The time recurrence schedules the measurement activity; it is not a condition alarm policy.",
+    "A recorded measurement does not automatically create corrective work.",
+    "Corrective diagnosis/intake is not demonstrated in this E2E-01 package.",
+    "UI labels in CMMS screen concepts remain English; this fixture is documentation data."
+  ]
+}
