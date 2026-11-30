@@ -2,6 +2,16 @@
 
 Todos los cambios relevantes del repositorio documental se registran aquí.
 
+## [1.2.1] - 2026-11-30
+
+### Primer paquete de escenarios E2E CMMS
+
+- Añadido un registro de cinco escenarios de extremo a extremo, con E2E-01 desarrollado como recorrido desde ingeniería hasta cierre técnico y revisión.
+- Añadido un paquete de datos sintéticos P-101 coherente con los contratos de triggering, Work Management y feedback; no representa datos ni aprobaciones reales.
+- Enlazados ambos artefactos desde el dossier, el índice maestro y el estado del proyecto. El fixture de origen queda intacto y no cambian gates técnicos ni funcionales.
+
+---
+
 ## [1.2.0] - 2026-11-30
 
 ### Método reutilizable de escenarios y corrección del dossier CMMS
