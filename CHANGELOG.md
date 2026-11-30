@@ -2,6 +2,16 @@
 
 Todos los cambios relevantes del repositorio documental se registran aquí.
 
+## [1.1.8] - 2026-11-30
+
+### Capturas auténticas para el dossier CNS
+
+- Añadido un plan de 11 capturas recomendadas: seis para el recorrido demo/didáctico P-101 y cinco para Prototype 04.
+- Definidos el propósito probatorio, pie recomendado, metadatos y controles editoriales para cada captura.
+- Las capturas reales siguen pendientes; el documento no las presenta como ya extraídas ni revisadas.
+
+---
+
 ## [1.1.7] - 2026-11-30
 
 ### Narrativa y trazabilidad de pantallas CNS
