@@ -78,7 +78,7 @@ Cada ficha de pantalla debe explicar: usuario y tarea; propósito; información 
 
 ## Conjunto visual para el dossier
 
-Se ha preparado un conjunto de **13 láminas y 20 marcos representativos** para explicar la experiencia objetivo y sus límites: [índice de fuentes y cobertura](screens/README.md) · [matriz de narrativa por pantalla](screens/narrative-matrix.md) · [screenbook HTML](screens/cmms-screen-set-cns-v0.1.html).
+Se ha preparado un conjunto de **13 láminas y 20 marcos representativos** para explicar la experiencia objetivo y sus límites: [índice de fuentes y cobertura](screens/README.md) · [matriz de narrativa por pantalla](screens/narrative-matrix.md) · [plan de capturas auténticas](screens/capture-plan.md) · [screenbook HTML](screens/cmms-screen-set-cns-v0.1.html).
 
 El [índice del screenbook](screens/README.md) ahora distingue las fuentes existentes: Experience Center P-101 (demo funcional/pedagógica según su validación documentada), Prototype 04 AMEF–RCM y flujo didáctico del GC. La colección de capturas genuinas para el dossier sigue pendiente. Las 13 láminas nuevas son **conceptos de experiencia objetivo**, no capturas. Inventario se marca como futuro; el wizard AMEF no se presenta como compromiso. Labels de interfaz en inglés y ninguna plataforma presupuesta.
 
