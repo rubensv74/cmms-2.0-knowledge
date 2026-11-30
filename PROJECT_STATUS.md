@@ -9,7 +9,8 @@
 
 - Reservado `09-dossiers/cns/README.md` como punto de entrada para reunir evidencia, arquitectura funcional, diagramas, pantallas y materiales de ensamblaje.
 - El paquete distingue demo funcional, laboratorio didáctico, prototipos, capacidades planificadas y conceptos futuros. Aún no contiene narrativa final ni acredita nuevas pruebas de Power Apps.
-- Antes de clasificar pantallas como actuales/validadas, reconciliar el estado que afirma el dossier de Dirección del 30/11, el plan PlantWise CMMS Lab y la demo funcional indicada por el responsable; conservar capturas actuales y entorno/versión como evidencia.
+- Antes de clasificar pantallas como actuales o demostradas, inventariar por separado la demo funcional, el prototipo y el flujo didáctico para el GC; conservar capturas, recorrido y versión como evidencia.
+- No se fija Canvas ni otra plataforma como decisión del producto. El espacio de dossier se centra en contenidos funcionales y visuales.
 - Pendientes para cerrar antes de la narrativa: significado de CNS y decisión esperada del comité; inventario de pantallas/capturas; caso representativo y fuente de afirmaciones de valor.
 - Los gates técnicos y funcionales existentes no cambian con esta preparación documental.
 
