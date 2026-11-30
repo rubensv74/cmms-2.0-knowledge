@@ -2,6 +2,16 @@
 
 Todos los cambios relevantes del repositorio documental se registran aquí.
 
+## [1.1.9] - 2026-11-30
+
+### Cierre de inventario de pantallas CNS
+
+- Actualizado el dossier para reflejar que las fuentes demo/prototipo/flujo didáctico ya están identificadas y enlazadas; siguen pendientes sus capturas genuinas seleccionadas para publicación.
+- Reordenado el trabajo pendiente: captura y validación editorial, revisión funcional del set conceptual y decisión solicitada a CNS.
+- Sin cambios a estados técnicos, contratos ni compromisos de producto.
+
+---
+
 ## [1.1.8] - 2026-11-30
 
 ### Capturas auténticas para el dossier CNS
