@@ -2,6 +2,16 @@
 
 Todos los cambios relevantes del repositorio documental se registran aquí.
 
+## [1.1.4] - 2026-11-30
+
+### Preparación del dossier CMMS para CNS
+
+- Reservado `09-dossiers/cns/README.md` con el paquete de contenidos, clasificación de madurez, diagramas, catálogo inicial de pantallas, evidencia pendiente y estructura de ensamblaje.
+- Añadido el espacio al índice maestro y registrado el estado de preparación en PROJECT_STATUS.
+- No se ha redactado la narrativa final ni se ha cambiado el estado de ningún gate funcional o técnico.
+
+---
+
 ## [1.1.3] - 2026-10-13
 
 ### Auditoría de consolidación — G00
