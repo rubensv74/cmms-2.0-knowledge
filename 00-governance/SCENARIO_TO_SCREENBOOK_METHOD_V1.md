@@ -4,7 +4,7 @@
 **Versión:** 1.0  
 **Fecha:** 30 de noviembre de 2026  
 **Estado:** método de trabajo para preparar el dossier CMMS; validación de aplicación pendiente.  
-**Aplicación inicial:** CMMS 2.0, espacio del dossier CNS.  
+**Aplicación inicial:** CMMS 2.0, espacio del dossier CMMS.  
 **Uso previsto:** adaptar el método a otros productos y desarrollos sin trasladarles decisiones funcionales de CMMS.
 
 ## 1. Propósito
@@ -187,7 +187,7 @@ Para la aplicación inicial, el repositorio de AssetPlan mantiene referencias vi
 
 ## 9. Aplicación inicial a CMMS 2.0
 
-El alcance de aplicación se limita al modelo documentado C00–C07 y al estado funcional vigente. La preparación CNS ya contiene una base de pantallas conceptual y un plan de captura; este método ordena el siguiente paso: conectar escenarios, datos y pantallas.
+El alcance de aplicación se limita al modelo documentado C00–C07 y al estado funcional vigente. La preparación del dossier CMMS ya contiene una base de pantallas conceptual y un plan de captura; este método ordena el siguiente paso: conectar escenarios, datos y pantallas.
 
 ### Registro inicial candidato
 
@@ -199,13 +199,13 @@ El alcance de aplicación se limita al modelo documentado C00–C07 y al estado 
 | CMMS-E2E-04 | Hallazgo de ejecución con seguimiento correctivo | Ejecución → finding → decisión de seguimiento → vínculo a trabajo correctivo → ejecución y cierre | El contrato contempla el vínculo de hallazgo a orden correctiva; el intake/diagnóstico correctivo requiere discovery adicional. No mostrarlo como flujo cerrado. |
 | CMMS-E2E-05 | Feedback y revisión de eficacia | Actuals/hallazgos aceptados → evaluación → solicitud de cambio → revisión/versionado gobernado | Bucle de aprendizaje del ciclo principal. Criterio local y autoridad deben validarse. |
 
-Las rutas de ingeniería RCM y de adopción de estándares convergen en el plan, y desde allí comparten la demanda y el trabajo. El caso P-101 puede servir como fixture inicial, pero antes de usarlo en secuencias se deben reconciliar sus estados de ejemplo, especialmente los marcados como `to_validate` frente a aprobaciones simuladas. El dossier CNS conserva el inventario de fuentes, el screenbook y los límites vigentes.
+Las rutas de ingeniería RCM y de adopción de estándares convergen en el plan, y desde allí comparten la demanda y el trabajo. El caso P-101 puede servir como fixture inicial, pero antes de usarlo en secuencias se deben reconciliar sus estados de ejemplo, especialmente los marcados como `to_validate` frente a aprobaciones simuladas. El dossier CMMS conserva el inventario de fuentes, el screenbook y los límites vigentes.
 
 ### Referencias CMMS
 
-- [Dossier CNS — punto de entrada](../09-dossiers/cns/README.md)
-- [Conjunto de pantallas y límites](../09-dossiers/cns/screens/README.md)
-- [Matriz de narrativa por pantalla](../09-dossiers/cns/screens/narrative-matrix.md)
+- [Dossier CNS — punto de entrada](../09-dossiers/cmms/README.md)
+- [Conjunto de pantallas y límites](../09-dossiers/cmms/screens/README.md)
+- [Matriz de narrativa por pantalla](../09-dossiers/cmms/screens/narrative-matrix.md)
 - [Functional Journey](../02-functional/process-model/functional-journey.md)
 - [Matriz Persona vs Sistema](../02-functional/process-model/human-system-decisions.md)
 - [Screen Map V1](../07-it-handoff/05-ui/screen-map.md)
