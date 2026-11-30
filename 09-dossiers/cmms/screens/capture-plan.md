@@ -1,4 +1,4 @@
-# Plan de capturas auténticas — dossier CNS
+# Plan de capturas auténticas — dossier CMMS
 
 **Estado:** pendiente de ejecutar la captura visual. Este plan indica qué evidencia recoger de los artefactos interactivos existentes. No contiene capturas ni sustituye su inspección.
 
@@ -29,7 +29,7 @@ Fuente: [Prototype 04 — AMEF + RCM](../../../06-ui-ux/html-prototypes/prototyp
 
 ## Capturas para las láminas conceptuales
 
-El [screenbook CNS](cmms-screen-set-cns-v0.1.html) no requiere captura del producto: es la propia representación conceptual. Mantener en cada exportación la etiqueta **CONCEPTO · NO IMPLEMENTADO** y conservar el ID de pantalla en la imagen y en el pie.
+El [screenbook CMMS](cmms-screen-set-v0.1.html) no requiere captura del producto: es la propia representación conceptual. Mantener en cada exportación la etiqueta **CONCEPTO · NO IMPLEMENTADO** y conservar el ID de pantalla en la imagen y en el pie.
 
 ## Metadatos obligatorios por imagen
 

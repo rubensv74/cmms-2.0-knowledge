@@ -1,11 +1,11 @@
-# CMMS 2.0 — conjunto de pantallas para el dossier CNS
+# CMMS 2.0 — conjunto de pantallas para el dossier CMMS
 
 **Versión:** 0.1 · 30 de noviembre de 2026  
 **Estado:** propuesta visual conceptual, pendiente de revisión funcional; no evidencia de runtime.
 
 ## Cómo leer este conjunto
 
-El [screenbook HTML](cmms-screen-set-cns-v0.1.html) contiene 13 láminas y 20 marcos de interfaz representativos; la [matriz de narrativa por pantalla](narrative-matrix.md) conecta tarea, explicación, decisión humana, salida, evidencia y madurez. Agrupa pantallas relacionadas para explicar el recorrido sin convertir cada tab, inspector o workspace en una entrada del menú.
+El [screenbook HTML](cmms-screen-set-v0.1.html) contiene 13 láminas y 20 marcos de interfaz representativos; la [matriz de narrativa por pantalla](narrative-matrix.md) conecta tarea, explicación, decisión humana, salida, evidencia y madurez. Agrupa pantallas relacionadas para explicar el recorrido sin convertir cada tab, inspector o workspace en una entrada del menú.
 
 Todos los marcos son diseños conceptuales con datos ilustrativos. No son capturas de la demo funcional, del prototipo existente ni del flujo didáctico preparado para el GC. Sus artefactos y límites ya están inventariados abajo; la selección y captura auténtica de sus estados visibles sigue pendiente para el dossier.
 
@@ -65,7 +65,7 @@ La documentación permite preparar el inventario y los enlaces fuente, pero el r
 - [CMMS Premium Screen Standard V1](../../../06-ui-ux/CMMS_PREMIUM_SCREEN_STANDARD_V1.md)
 - [CMMS Page Header Hierarchy V1](../../../06-ui-ux/CMMS_PAGE_HEADER_HIERARCHY_V1.md)
 - [Functional Journey — RCM Engineering Route v1.3](../../../02-functional/process-model/functional-journey.md)
-- [Preparación del dossier CNS](../README.md)
+- [Preparación del dossier CMMS](../README.md)
 
 ## Revisión antes de ensamblar
 

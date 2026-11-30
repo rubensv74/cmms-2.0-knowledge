@@ -1,10 +1,12 @@
-# Dossier CMMS 2.0 para CNS — espacio de preparación
+# Dossier CMMS 2.0 — espacio de preparación
 
 **Estado:** preparación de contenidos; el dossier no está redactado ni ensamblado.  
 **Uso:** reunir evidencia y materiales visuales antes de construir la narrativa.  
-**Destinatario:** CNS; significado completo del acrónimo y decisión esperada pendientes de confirmar.
+**Audiencia:** dirección y representantes funcionales por confirmar; decisión esperada del dossier pendiente de concretar.
 
 ## Criterio editorial
+
+Para el método repetible, consultar [Método de escenarios de extremo a extremo y secuencias de pantallas](../../00-governance/SCENARIO_TO_SCREENBOOK_METHOD_V1.md). Este documento guía el trabajo; no sustituye contratos ni decisiones de CMMS.
 
 Tomar como referencia el dossier de AssetPlan: un cuerpo principal que explique el caso y la decisión, seguido de anexos que permitan revisar bloques funcionales, diagramas y pantallas. Adaptar su profundidad a CMMS y evitar ampliar el alcance por acumulación de ideas.
 
@@ -22,7 +24,7 @@ La existencia de un documento, mockup o prototipo no acredita por sí sola el co
 
 ### Cuerpo principal
 
-1. **Decisión para CNS:** qué se solicita, qué no se solicita y qué salida debe producir la revisión.
+1. **Decisión que debe facilitar el dossier CMMS:** qué se solicita, qué no se solicita y qué salida debe producir la revisión.
 2. **Necesidad y oportunidad:** problema funcional, usuarios afectados y evidencia disponible; no atribuir ahorros o resultados sin datos.
 3. **Propuesta de CMMS 2.0:** capacidad objetivo, alcance inicial, exclusiones y relación con las herramientas actuales.
 4. **Recorrido de extremo a extremo:** desde el contexto del activo y la necesidad hasta la decisión, el trabajo, la ejecución y el aprendizaje.
@@ -39,7 +41,7 @@ La existencia de un documento, mockup o prototipo no acredita por sí sola el co
 - **D. Evidencia y trazabilidad:** afirmación → fuente/captura → estado → pantalla/capacidad → validación pendiente.
 - **E. Decisiones abiertas, glosario y referencias.**
 
-Mantener la arquitectura funcional separada de cualquier decisión de implementación. Incorporar arquitectura técnica solo si CNS debe decidirla y existe una propuesta respaldada.
+Mantener la arquitectura funcional separada de cualquier decisión de implementación. Incorporar arquitectura técnica solo si la audiencia debe decidirla y existe una propuesta respaldada.
 
 ## Diagramas que conviene preparar
 
@@ -78,7 +80,7 @@ Cada ficha de pantalla debe explicar: usuario y tarea; propósito; información 
 
 ## Conjunto visual para el dossier
 
-Se ha preparado un conjunto de **13 láminas y 20 marcos representativos** para explicar la experiencia objetivo y sus límites: [índice de fuentes y cobertura](screens/README.md) · [matriz de narrativa por pantalla](screens/narrative-matrix.md) · [plan de capturas auténticas](screens/capture-plan.md) · [screenbook HTML](screens/cmms-screen-set-cns-v0.1.html).
+Se ha preparado un conjunto de **13 láminas y 20 marcos representativos** para explicar la experiencia objetivo y sus límites: [índice de fuentes y cobertura](screens/README.md) · [matriz de narrativa por pantalla](screens/narrative-matrix.md) · [plan de capturas auténticas](screens/capture-plan.md) · [screenbook HTML](screens/cmms-screen-set-v0.1.html).
 
 El [índice del screenbook](screens/README.md) ahora distingue las fuentes existentes: Experience Center P-101 (demo funcional/pedagógica según su validación documentada), Prototype 04 AMEF–RCM y flujo didáctico del GC. La colección de capturas genuinas para el dossier sigue pendiente. Las 13 láminas nuevas son **conceptos de experiencia objetivo**, no capturas. Inventario se marca como futuro; el wizard AMEF no se presenta como compromiso. Labels de interfaz en inglés y ninguna plataforma presupuesta.
 
@@ -89,14 +91,14 @@ El [índice del screenbook](screens/README.md) ahora distingue las fuentes exist
 - Correspondencia de los contratos candidatos APP-01–APP-11 con las vistas del set; evaluarlos como fuente de requisitos, no como prueba de pantallas existentes.
 - Caso y datos que puedan presentarse; identificar cualquier dato sintético.
 - Fuente para cada afirmación sobre proceso actual, necesidad, valor y estado técnico.
-- Significado de CNS y decisión concreta que se espera del comité.
+- Audiencia destinataria y decisión concreta que se espera del comité.
 
 ## Estructura prevista del espacio
 
 Añadir los materiales cuando existan, conservando fuentes editables y exportaciones:
 
 ```
-09-dossiers/cns/
+09-dossiers/cmms/
 ├── README.md
 ├── evidence/
 ├── diagrams/
@@ -115,10 +117,10 @@ No crear archivos vacíos ni duplicar los documentos canónicos. Guardar aquí �
 ## Secuencia de preparación
 
 1. Ejecutar el plan de capturas auténticas y documentar evidencias sin confundirlas con conceptos.
-2. Cerrar audiencia y decisión solicitada a CNS.
+2. Cerrar audiencia y decisión solicitada a la audiencia.
 3. Preparar arquitectura funcional y diagramas de secuencia.
 4. Revisar funcionalmente las narrativas de pantalla y aprobar qué conceptos futuros se incluirán; contrastar la selección visual con las capturas reales.
 5. Redactar y ensamblar el dossier, manteniendo DOCX y PDF sincronizados.
 6. Revisar las afirmaciones y el PDF renderizado antes de distribuir.
 
-El dossier se considera listo para revisión cuando cada afirmación de capacidad y madurez tiene fuente, cada concepto futuro está etiquetado, los diagramas coinciden con las decisiones vigentes y la decisión solicitada a CNS se entiende sin explicación adicional.
+El dossier se considera listo para revisión cuando cada afirmación de capacidad y madurez tiene fuente, cada concepto futuro está etiquetado, los diagramas coinciden con las decisiones vigentes y la decisión solicitada a CMMS se entiende sin explicación adicional.

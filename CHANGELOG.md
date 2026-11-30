@@ -2,19 +2,29 @@
 
 Todos los cambios relevantes del repositorio documental se registran aquí.
 
+## [1.2.0] - 2026-11-30
+
+### Método reutilizable de escenarios y corrección del dossier CMMS
+
+- Documentado un método general para pasar de capacidades y escenarios de extremo a extremo a secuencias trazables de pantallas, datos sintéticos y narrativa del dossier.
+- Aplicación inicial acotada a CMMS 2.0; no presupone plataforma de implementación ni modifica contratos o gates técnicos.
+- Renombrado el espacio documental del dossier como `09-dossiers/cmms/` y actualizados sus enlaces e índice.
+
+---
+
 ## [1.1.9] - 2026-11-30
 
-### Cierre de inventario de pantallas CNS
+### Cierre de inventario de pantallas CMMS
 
 - Actualizado el dossier para reflejar que las fuentes demo/prototipo/flujo didáctico ya están identificadas y enlazadas; siguen pendientes sus capturas genuinas seleccionadas para publicación.
-- Reordenado el trabajo pendiente: captura y validación editorial, revisión funcional del set conceptual y decisión solicitada a CNS.
+- Reordenado el trabajo pendiente: captura y validación editorial, revisión funcional del set conceptual y decisión solicitada a la audiencia.
 - Sin cambios a estados técnicos, contratos ni compromisos de producto.
 
 ---
 
 ## [1.1.8] - 2026-11-30
 
-### Capturas auténticas para el dossier CNS
+### Capturas auténticas para el dossier CMMS
 
 - Añadido un plan de 11 capturas recomendadas: seis para el recorrido demo/didáctico P-101 y cinco para Prototype 04.
 - Definidos el propósito probatorio, pie recomendado, metadatos y controles editoriales para cada captura.
@@ -24,7 +34,7 @@ Todos los cambios relevantes del repositorio documental se registran aquí.
 
 ## [1.1.7] - 2026-11-30
 
-### Narrativa y trazabilidad de pantallas CNS
+### Narrativa y trazabilidad de pantallas CMMS
 
 - Añadida matriz por pantalla con usuario/tarea, explicación narrativa, decisión humana, respuesta del sistema, salida, madurez y evidencia.
 - Vinculados los cinco bloques del recorrido P-101 con WS-01…WS-09 y los handoffs hacia planes, ejecución y mejora, manteniendo separados método didáctico, prototipo y experiencia objetivo.
@@ -34,7 +44,7 @@ Todos los cambios relevantes del repositorio documental se registran aquí.
 
 ## [1.1.6] - 2026-11-30
 
-### Reconciliación de demo, prototipo y pantallas objetivo CNS
+### Reconciliación de demo, prototipo y pantallas objetivo CMMS
 
 - Enlazados el AMEF–RCM Experience Center P-101, Prototype 04 y el recorrido didáctico del GC como artefactos distintos, con sus estados y límites documentados.
 - Aclarado que el Functional Lab CMMS no acredita un runtime completo; no se usan sus contratos como prueba de interfaz ejecutable.
@@ -45,7 +55,7 @@ Todos los cambios relevantes del repositorio documental se registran aquí.
 
 ## [1.1.5] - 2026-11-30
 
-### Conjunto visual para el dossier CNS
+### Conjunto visual para el dossier CMMS
 
 - Añadido un screenbook HTML autocontenido con 13 láminas y 20 marcos de interfaz representativos, más un índice de cobertura y límites.
 - Cubiertos los contratos candidatos OPS, Assets, Reliability Engineering, Maintenance Standards, Project Plans, Work Orders, Scheduling y el concepto futuro Inventory.
@@ -56,9 +66,9 @@ Todos los cambios relevantes del repositorio documental se registran aquí.
 
 ## [1.1.4] - 2026-11-30
 
-### Preparación del dossier CMMS para CNS
+### Preparación del dossier CMMS para CMMS
 
-- Reservado `09-dossiers/cns/README.md` con el paquete de contenidos, clasificación de madurez, diagramas, catálogo inicial de pantallas, evidencia pendiente y estructura de ensamblaje.
+- Reservado `09-dossiers/cmms/README.md` con el paquete de contenidos, clasificación de madurez, diagramas, catálogo inicial de pantallas, evidencia pendiente y estructura de ensamblaje.
 - Añadido el espacio al índice maestro y registrado el estado de preparación en PROJECT_STATUS.
 - No se ha redactado la narrativa final ni se ha cambiado el estado de ningún gate funcional o técnico.
 - A petición del responsable, el inventario se centra en la demo funcional, el prototipo y el flujo didáctico para el GC; el paquete no fija tecnología de implementación.

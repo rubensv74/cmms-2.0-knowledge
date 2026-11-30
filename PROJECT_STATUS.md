@@ -1,23 +1,25 @@
 # Estado del proyecto
 
-**Última actualización:** 2026-11-30 (preparación del dossier CNS; sin cambio de estado técnico)
+**Última actualización:** 2026-11-30 (preparación del dossier CMMS; sin cambio de estado técnico)
 
 > **Lectura vigente:** el resumen de 2026-10-09 prevalece para *estado de gates y próximos pasos*. Los apartados cronológicos conservados más abajo son registros históricos de los momentos en que se redactaron; no deben reutilizarse como bloqueos o prioridades actuales. Las decisiones de producto se gobiernan por Product Truth y el Decision Register.
 
 
-## Preparación del dossier CMMS 2.0 para CNS — 2026-11-30
+## Preparación del dossier CMMS 2.0 — 2026-11-30
 
-- Reservado `09-dossiers/cns/README.md` como punto de entrada para reunir evidencia, arquitectura funcional, diagramas, pantallas y materiales de ensamblaje.
+- Reservado `09-dossiers/cmms/README.md` como punto de entrada para reunir evidencia, arquitectura funcional, diagramas, pantallas y materiales de ensamblaje.
 - El paquete distingue demo funcional, prototipo, flujo didáctico, capacidades planificadas y conceptos futuros. Aún no contiene narrativa final ni nuevas evidencias de implementación.
 - Antes de clasificar pantallas como actuales o demostradas, inventariar por separado la demo funcional, el prototipo y el flujo didáctico para el GC; conservar capturas, recorrido y versión como evidencia.
 - El espacio de dossier se centra en contenidos funcionales y visuales; no define la tecnología de implementación.
-- Pendientes para cerrar antes de la narrativa: significado de CNS y decisión esperada del comité; inventario de pantallas/capturas; caso representativo y fuente de afirmaciones de valor.
-- Preparado `09-dossiers/cns/screens/` con 13 láminas y 20 marcos conceptuales de pantallas, enlazados al Screen Map V1. Todo el contenido visual está rotulado como concepto; no constituye captura ni evidencia runtime.
+- Pendientes para cerrar antes de la narrativa: audiencia destinataria y decisión esperada del comité; inventario de pantallas/capturas; caso representativo y fuente de afirmaciones de valor.
+- Preparado `09-dossiers/cmms/screens/` con 13 láminas y 20 marcos conceptuales de pantallas, enlazados al Screen Map V1. Todo el contenido visual está rotulado como concepto; no constituye captura ni evidencia runtime.
 - Inventariados por separado el Experience Center P-101 (demo funcional/pedagógica con validación documentada), Prototype 04 AMEF–RCM y el recorrido didáctico de 28 etapas. Las capturas que se seleccionen para el dossier deberán extraerse de esas fuentes y conservar su etiqueta de madurez; el Functional Lab no se considera runtime completo según su propio estado documental.
 - La cobertura reúne OPS, Assets, Reliability Engineering, Standards, Project Plans, Work Orders, Scheduling y un concepto futuro de Inventory. WS-01…WS-09 permanecen como workspaces internos; el wizard AMEF no se presenta como compromiso.
-- Creada [matriz de narrativa por pantalla](09-dossiers/cns/screens/narrative-matrix.md), vinculando cada superficie con su propósito, decisión humana, salida, madurez y relación con la evidencia existente.
-- Documentado el [plan de capturas auténticas](09-dossiers/cns/screens/capture-plan.md) para la demo P-101 y el Prototype 04, con pies, estados a capturar y límites de afirmación.
+- Creada [matriz de narrativa por pantalla](09-dossiers/cmms/screens/narrative-matrix.md), vinculando cada superficie con su propósito, decisión humana, salida, madurez y relación con la evidencia existente.
+- Documentado el [plan de capturas auténticas](09-dossiers/cmms/screens/capture-plan.md) para la demo P-101 y el Prototype 04, con pies, estados a capturar y límites de afirmación.
 - Capturas de demo, prototipo y flujo didáctico del GC siguen pendientes como selección y organización editorial dentro del dossier. No se presupone plataforma.
+- Añadido el [método reutilizable de escenarios de extremo a extremo y secuencias de pantallas](00-governance/SCENARIO_TO_SCREENBOOK_METHOD_V1.md), aplicado inicialmente al dossier CMMS.
+- El espacio documental se denomina `09-dossiers/cmms/`; la corrección de nombre no altera los gates técnicos ni funcionales.
 - Los gates técnicos y funcionales existentes no cambian con esta preparación documental.
 
 ## Auditoría documental del repositorio — 2026-10-13

@@ -1,4 +1,4 @@
-# Matriz de narrativa por pantalla — dossier CNS
+# Matriz de narrativa por pantalla — dossier CMMS
 
 **Versión:** 0.1 · 30 de noviembre de 2026  
 **Propósito:** convertir el conjunto visual en explicaciones breves, trazables y utilizables al redactar el dossier.  
@@ -11,7 +11,7 @@
 | AMEF–RCM Experience Center P-101 | 28 etapas agrupadas en cinco bloques | Explica el método que da contexto a AS-02, REL-01 y su handoff conceptual a PMP-02; feedback futuro se conecta con WO-04 y revisión | **Demo funcional y didáctica — caso realista, no decisión corporativa** |
 | Prototype 04 — AMEF + RCM | Landing, workspace, AMEF tree, RCM tree, applicability, review/approval, traceability | Aporta evidencia de exploración UX para el análisis de Reliability Engineering; se reparte dentro de REL-01 y no genera nueve destinos de navegación | **Prototipo funcional — datos y reglas simulados** |
 | Functional Lab CMMS | Journey, fixtures y contratos; estado documental reporta runtime no completo | Fuente para evolución de workspace/contratos; no es evidencia de pantallas runtime completas | **Diseño/contrato en elaboración** |
-| Conjunto CNS v0.1 | 13 láminas, 20 marcos | Propone la experiencia objetivo de extremo a extremo, incluyendo áreas no cubiertas por el prototipo AMEF–RCM | **Concepto de experiencia objetivo — no implementado** |
+| Conjunto CMMS v0.1 | 13 láminas, 20 marcos | Propone la experiencia objetivo de extremo a extremo, incluyendo áreas no cubiertas por el prototipo AMEF–RCM | **Concepto de experiencia objetivo — no implementado** |
 
 ### Relación entre los cinco bloques didácticos y la propuesta
 
