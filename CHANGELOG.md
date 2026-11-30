@@ -2,6 +2,17 @@
 
 Todos los cambios relevantes del repositorio documental se registran aquí.
 
+## [1.1.5] - 2026-11-30
+
+### Conjunto visual para el dossier CNS
+
+- Añadido un screenbook HTML autocontenido con 13 láminas y 20 marcos de interfaz representativos, más un índice de cobertura y límites.
+- Cubiertos los contratos candidatos OPS, Assets, Reliability Engineering, Maintenance Standards, Project Plans, Work Orders, Scheduling y el concepto futuro Inventory.
+- Etiquetados los diseños como conceptuales, con datos ilustrativos y sin valor de evidencia runtime. Se preservan estados canónicos, decisiones humanas, fronteras de publicación, previsión/WO, cierre técnico e inventario futuro.
+- Las capturas reales de demo, prototipo y flujo didáctico del GC permanecen como evidencia separada pendiente de inventario. Sin cambios de gates ni decisiones de plataforma.
+
+---
+
 ## [1.1.4] - 2026-11-30
 
 ### Preparación del dossier CMMS para CNS
