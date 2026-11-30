@@ -1,0 +1,129 @@
+# Registro maestro de escenarios CMMS 2.0
+
+**ID:** CMMS-SCENARIOS-01  
+**Versión:** 1.0 · 30 de noviembre de 2026  
+**Estado:** baseline documental inicial; pendiente de revisión funcional.  
+**Ámbito:** capacidades C00–C07 del dossier CMMS; no representa cobertura total de un CMMS empresarial.  
+**Método aplicado:** [escenarios de extremo a extremo y secuencias de pantallas](../../../00-governance/SCENARIO_TO_SCREENBOOK_METHOD_V1.md).
+
+## 1. Propósito y límites
+
+Este registro conecta capacidades, recorridos, datos sintéticos, decisiones humanas y pantallas candidatas. Servirá para decidir qué secuencias se prototipan para el dossier y qué afirmaciones necesitan evidencia adicional.
+
+Se cubren caso/activo, decisión de estrategia, plan del proyecto, demanda preventiva, preparación, ejecución, cierre técnico y retorno del feedback. Quedan fuera de esta cobertura inicial inventario, costes y facturación, una bandeja completa de solicitudes correctivas, PTW/LOTO como sistema integrado, IoT/streaming y una aplicación independiente de inspecciones.
+
+| Estado | Significado |
+|---|---|
+| DEMO | Comportamiento observado en artefacto identificable; no implica producto operativo |
+| PROTOTYPE | Interacción explorada con datos o reglas simulados |
+| PLANNED | Capacidad respaldada por contrato o decisión funcional, sin runtime acreditado |
+| FUTURE | Concepto sin alcance/contrato aprobado |
+| OPEN | Falta regla, autoridad, fuente o evidencia necesaria |
+
+El paquete P-101 que acompaña a este registro es una historia sintética para el screenbook. No modifica ni sustituye el fixture que consumen Experience Center o Functional Lab.
+
+## 2. Registro de escenarios
+
+| ID | Escenario | Inicio → resultado | Cobertura | Madurez y límite |
+|---|---|---|---|---|
+| CMMS-E2E-01 | Ingeniería RCM a ejecución y aprendizaje | Caso/activo → decisión RCM → plan de escenario → siguiente ocurrencia → orden preventiva → ejecución → cierre técnico → evidencia para revisión | C00, C01, C03–C07 | PLANNED + sintético; no es runtime integrado. Aprobación y publicación solo se simulan en el caso didáctico. |
+| CMMS-E2E-02 | Adopción de estándar al plan del proyecto | Activo → fuente/version → aplicabilidad → aceptar/adaptar/excluir con motivo → revisión del plan → handoff al ciclo operacional | C00, C02, C03–C07 | PLANNED / OPEN. Fuente y adopción por proyecto pendientes; comparte el tramo operacional de E2E-01. |
+| CMMS-E2E-03 | Demanda por tiempo, contador o condición | Plan/policy → forecast → release/due → occurrence → materialización explícita de la siguiente WO | C03–C05 | Contrato TRG-G01; política/calendario/readiness local por validar. P-101 ejemplifica solo TIME. |
+| CMMS-E2E-04 | Hallazgo con seguimiento correctivo | Ejecución → finding → decisión de seguimiento → vínculo a WO correctiva → ejecución/cierre | C06–C07 | PARCIAL / OPEN. El vínculo finding–WorkOrder está modelado; intake, diagnóstico, prioridad y autorización requieren discovery. |
+| CMMS-E2E-05 | Feedback y revisión de eficacia | Actuals/findings aceptados → evaluación acordada → propuesta de cambio → revisión gobernada | C06–C07 con retorno a C01/C03 | PLANNED / OPEN. Hay semántica de feedback; no hay criterio local de eficacia ni evidencia suficiente para afirmar eficacia. |
+
+### Cobertura por capacidad
+
+| Capacidad | Escenario(s) | Evidencia y límite |
+|---|---|---|
+| C00 · Caso y contexto de activo | E2E-01, E2E-02 | Fixture de demostración candidata; no registro productivo de Asset Master |
+| C01 · Ingeniería RCM | E2E-01, E2E-05 | Journey y Experience Center P-101; decisiones del ejemplo no ratificadas |
+| C02 · Adopción de estándares | E2E-02 | Contrato MSL; fuente/adopción de proyecto pendientes |
+| C03 · Plan del proyecto | E2E-01, E2E-02, E2E-03 | Plan versionado objetivo; autoridad de revisión/publicación pendiente |
+| C04 · Triggering y demanda | E2E-01, E2E-03 | Contrato separa forecast, occurrence, ReleaseAt, DueAt y WO |
+| C05 · Preparación/programación | E2E-01, E2E-03 | Contrato benchmarked; calendario/capacidad/readiness local pendientes |
+| C06 · Ejecución y actuals | E2E-01, E2E-04, E2E-05 | Contrato de feedback; validación operativa local pendiente |
+| C07 · Cierre técnico y revisión | E2E-01, E2E-04, E2E-05 | Cierre técnico definido; eficacia y ruta correctiva locales abiertas |
+
+## 3. Recorrido principal: CMMS-E2E-01
+
+**Objetivo:** explicar cómo una decisión de ingeniería sobre un activo llega a una ejecución preventiva y deja evidencia para revisión posterior.
+
+**Caso:** P-101, bomba centrífuga de agua de refrigeración; FM-03 como modo de fallo de foco. El contexto y los datos de mantenimiento del recorrido son sintéticos.
+
+**Actores funcionales:** participante de demostración; fiabilidad/mantenimiento/operaciones para la decisión de ingeniería; planner para preparación y cierre técnico; ejecutor para resultados. Nombres y permisos no representan roles de seguridad aprobados.
+
+| Paso | Pantalla/vista | Acción o decisión humana | Respuesta/salida | Estado |
+|---|---|---|---|---|
+| 1 | OPS-01 / selección de caso | Abrir P-101 y reconocer el carácter demostrativo | CaseId y sesión activa | C00 propuesto; runtime no acreditado |
+| 2 | AS-01 → AS-02 | Localizar el activo y revisar servicio, ubicación y contexto | AssetId, contexto y procedencia | Vista objetivo; fixture sintética |
+| 3 | REL-01, WS-01…WS-09 | Revisar función, fallo, efecto, riesgo configurado, ramas RCM y evidencia; confirmar/devolver recomendación | MaintenanceRecommendation con sourceBasis RCM | Decisión humana; no scoring RCM ni aprobación corporativa |
+| 4 | PMP-02 | Revisar actividad, aplicabilidad, Job Plan, recursos y política | Versión de plan del escenario | PLANNED; aprobación no real |
+| 5 | PMP-T01 | Consultar próxima previsión y distinguir release/due | Una occurrence explicada | No crea WO por abrir la vista |
+| 6 | WO-01 → WO-02 | Inspeccionar una orden materializada y su origen | WorkOrder en PLANNING | Registro simulado; no se crean órdenes de toda la vida útil |
+| 7 | SCH-01 / SCH-T01 | Comprobar readiness y asignar ventana | ScheduleAssignment separado del estado WO | Datos sintéticos; reglas locales pendientes |
+| 8 | WO-02 → WO-03 / WO-T01 | Ejecutar y registrar lectura, actuals y resultado | ExecutionRecord, lecturas y actuals | Contrato WM-G05; sin umbral corporativo |
+| 9 | WO-04 | Revisar completitud, resultado y findings; cerrar técnicamente el ejemplo | WorkOrderClosure; occurrence pasa a FULFILLED en el caso | Cierre técnico separado del financiero |
+| 10 | REL-01 / PMP-02 | Revisar evidencia; decidir si se abre revisión | Review item OPEN hasta acordar criterio y autoridad | No modifica automáticamente el plan publicado |
+
+**Secuencia resumida:** caso → activo → Reliability Engineering → revisión del Plan de Mantenimiento → forecast/occurrence → Work Order → readiness/asignación → ejecución/actuals → cierre técnico → revisión gobernada.
+
+**Regla narrativa:** en P-101, el trigger TIME cada 21 días programa la ronda de medición. La estrategia se describe como basada en condición, pero esto no convierte la lectura en alarma automática ni acredita una policy CONDITION aprobada.
+
+## 4. Rutas alternativas y abiertas
+
+### E2E-02 — Adopción de estándar
+
+Activo → consultar fuente y versión identificables → revisar contenido/cobertura/procedencia → decisión humana de aplicabilidad (aceptar, adaptar, excluir o devolver con motivo) → entregar actividad al plan → continuar desde PMP-02 por el ciclo común.
+
+**Gate:** no inventar una fuente para P-101. Hasta que se seleccione fuente autorizada y se cierre MSL-G03, narrar esta ruta como propuesta/pendiente.
+
+### E2E-03 — Variantes de triggering
+
+| Variante | Entrada necesaria | Resultado que se debe explicar | Límite |
+|---|---|---|---|
+| TIME | Intervalo, ancla y recurrence basis | Forecast y siguiente ocurrencia temporal | Calendario y release horizon locales pendientes |
+| METER | MeasurementPoint COUNTER, baseline y delta | Ocurrencia al cumplirse delta de uso | Punto, baseline y lectura local por ratificar |
+| CONDITION | MeasurementPoint GAUGE, operador, unidad y threshold | Evaluación según policy | Umbrales, reset/hysteresis y origen de señales pendientes |
+| COMPOSITE | Reglas y operador ANY/ALL | Qué regla hace accionable la occurrence | ALL y semántica compuesta requieren validación |
+
+No se utiliza en P-101 un valor ficticio como threshold de alarma ni se afirma conexión IoT.
+
+### E2E-04 — Hallazgo correctivo
+
+El contrato de execution feedback permite relacionar un finding con una WO de seguimiento. No se mostrará como proceso cerrado hasta definir registro/autorización de necesidad, diagnóstico, prioridad y datos mínimos para crear la orden.
+
+### E2E-05 — Eficacia
+
+El ciclo puede terminar en revisión solicitada o propuesta de cambio. No debe aparecer como mejora confirmada o nueva versión publicada sin baseline, historial, criterio y autoridad.
+
+## 5. Reconciliación del fixture P-101 de origen
+
+El fixture existente permanece intacto para sus consumidores. El nuevo paquete conserva el contexto y FM-03, pero no traslada como hechos las afirmaciones inconsistentes o sin procedencia suficiente:
+
+- El perfil de riesgo figura como pendiente; no se reutiliza un score numérico ni una matriz como regla aprobada.
+- El origen incluye aprobaciones “Aprobado”, pero también exige resolver una advertencia y marca el handoff como conceptual. El paquete nuevo no convierte esas etiquetas en aprobaciones reales.
+- Costes, detección real, fallos reales y decisión de change request carecen de trazabilidad suficiente para esta historia; se excluyen.
+- No se fija threshold de vibración/temperatura. Las lecturas del paquete son observaciones sintéticas, sin regla universal de alarma.
+- Agrupación, materiales, calendario, thresholds y criterio de eficacia siguen pendientes; no se vuelven decisiones implícitas.
+
+## 6. Fuentes de autoridad
+
+| Fuente | Uso |
+|---|---|
+| [Functional Journey](../../../02-functional/process-model/functional-journey.md) | Ruta RCM, ruta MSL y handoff |
+| [Matriz Persona vs Sistema](../../../02-functional/process-model/human-system-decisions.md) | Cálculo, recomendación y decisión humana |
+| [Triggering & Condition Monitoring](../../../02-functional/process-model/triggering-condition-monitoring-contract-v0.1.md) | TIME/METER/CONDITION, occurrence, ReleaseAt y DueAt |
+| [Work Management Discovery](../../../02-functional/process-model/work-management-discovery.md) | Recurrencia, readiness, ejecución y límite correctivo |
+| [Execution Feedback Contract](../../../02-functional/process-model/work-management-execution-feedback-contract-v1.0.md) | Estados WO, actuals, findings y cierre técnico |
+| [Maintenance Standards Core Contract](../../../02-functional/process-model/maintenance-standards-core-contract-v0.1.md) | Entidades MSL y límites de adopción |
+| [Screen Map V1](../../../07-it-handoff/05-ui/screen-map.md) | IDs de pantallas y navegación |
+| [Fixture P-101 de origen](../../../06-ui-ux/functional-lab/cases/P101/p101-case.v1.json) | Contexto pedagógico; no aprobación operativa |
+| [Experience Center P-101](../../../06-ui-ux/html-prototypes/amef-rcm-experience-center/index.html) | Demo didáctica, evidencia separada |
+| [Método Scenario-to-Screenbook](../../../00-governance/SCENARIO_TO_SCREENBOOK_METHOD_V1.md) | Proceso y gates documentales |
+
+## 7. Siguiente gate
+
+Este paquete está listo para revisión funcional cuando se confirme el límite C00–C07 y que P-101 sirve como historia sintética. No autoriza a presentar como hechos una política local, aprobación corporativa o eficacia medida.
+
+**Gate siguiente:** revisar el mapa de relación escenario-pantalla de las 13 láminas existentes; identificar marcos faltantes/redundantes y construir la secuencia visual E2E-01 con el paquete único de datos.
