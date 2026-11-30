@@ -9,6 +9,7 @@ Todos los cambios relevantes del repositorio documental se registran aquí.
 - Reservado `09-dossiers/cns/README.md` con el paquete de contenidos, clasificación de madurez, diagramas, catálogo inicial de pantallas, evidencia pendiente y estructura de ensamblaje.
 - Añadido el espacio al índice maestro y registrado el estado de preparación en PROJECT_STATUS.
 - No se ha redactado la narrativa final ni se ha cambiado el estado de ningún gate funcional o técnico.
+- A petición del responsable, el inventario se centra en la demo funcional, el prototipo y el flujo didáctico para el GC; el paquete no fija tecnología de implementación.
 
 ---
 
