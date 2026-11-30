@@ -1,4 +1,4 @@
-# Dossier CMMS 2.0 para CMMS — espacio de preparación
+# Dossier CMMS 2.0 — espacio de preparación
 
 **Estado:** preparación de contenidos; el dossier no está redactado ni ensamblado.  
 **Uso:** reunir evidencia y materiales visuales antes de construir la narrativa.  
