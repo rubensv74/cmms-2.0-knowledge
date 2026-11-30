@@ -7,7 +7,7 @@
 
 El [screenbook HTML](cmms-screen-set-cns-v0.1.html) contiene 13 láminas y 20 marcos de interfaz representativos; la [matriz de narrativa por pantalla](narrative-matrix.md) conecta tarea, explicación, decisión humana, salida, evidencia y madurez. Agrupa pantallas relacionadas para explicar el recorrido sin convertir cada tab, inspector o workspace en una entrada del menú.
 
-Todos los marcos son diseños conceptuales con datos ilustrativos. No son capturas de la demo funcional, del prototipo existente ni del flujo didáctico preparado para el GC. Esos tres materiales necesitan inventarios y evidencias propias antes de incorporarlos al dossier.
+Todos los marcos son diseños conceptuales con datos ilustrativos. No son capturas de la demo funcional, del prototipo existente ni del flujo didáctico preparado para el GC. Sus artefactos y límites ya están inventariados abajo; la selección y captura auténtica de sus estados visibles sigue pendiente para el dossier.
 
 Los labels y la interfaz están en inglés, coherentes con la decisión de producto; los pies y notas editoriales están en español. No se fija una tecnología de implementación.
 
