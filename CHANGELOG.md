@@ -2,6 +2,17 @@
 
 Todos los cambios relevantes del repositorio documental se registran aquí.
 
+## [1.1.6] - 2026-11-30
+
+### Reconciliación de demo, prototipo y pantallas objetivo CNS
+
+- Enlazados el AMEF–RCM Experience Center P-101, Prototype 04 y el recorrido didáctico del GC como artefactos distintos, con sus estados y límites documentados.
+- Aclarado que el Functional Lab CMMS no acredita un runtime completo; no se usan sus contratos como prueba de interfaz ejecutable.
+- Actualizado el screenbook para vincular las fuentes existentes y mantener separadas las 13 láminas conceptuales de la evidencia del demo/prototipo.
+- Registrado que faltan capturas genuinas organizadas para el dossier. Sin cambio de gates funcionales/técnicos ni de plataforma.
+
+---
+
 ## [1.1.5] - 2026-11-30
 
 ### Conjunto visual para el dossier CNS
