@@ -69,6 +69,8 @@ La documentación permite preparar el inventario y los enlaces fuente, pero el r
 
 ## Revisión antes de ensamblar
 
+Usar el [plan de capturas auténticas](capture-plan.md) para seleccionar imágenes de demo y prototipo, documentar qué prueban y mantener sus límites.
+
 1. Contrastar la estructura con el equipo funcional y resolver las decisiones UX abiertas que afecten al recorrido.
 2. Reunir capturas auténticas de la demo y del prototipo, con versión y recorrido observado; mantenerlas separadas de estos conceptos.
 3. Revisar con el GC el flujo didáctico y vincular cada paso a su material de origen.
