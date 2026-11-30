@@ -203,7 +203,7 @@ Las rutas de ingeniería RCM y de adopción de estándares convergen en el plan,
 
 ### Referencias CMMS
 
-- [Dossier CNS — punto de entrada](../09-dossiers/cmms/README.md)
+- [Dossier CMMS — punto de entrada](../09-dossiers/cmms/README.md)
 - [Conjunto de pantallas y límites](../09-dossiers/cmms/screens/README.md)
 - [Matriz de narrativa por pantalla](../09-dossiers/cmms/screens/narrative-matrix.md)
 - [Functional Journey](../02-functional/process-model/functional-journey.md)
