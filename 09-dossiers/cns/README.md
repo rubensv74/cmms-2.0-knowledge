@@ -80,7 +80,7 @@ Cada ficha de pantalla debe explicar: usuario y tarea; propósito; información 
 
 Se ha preparado un conjunto de **13 láminas y 20 marcos representativos** para explicar la experiencia funcional objetivo y sus límites: [índice y cobertura](screens/README.md) · [screenbook HTML](screens/cmms-screen-set-cns-v0.1.html).
 
-El screenbook es **conceptual**, no una captura de la demo ni del prototipo y no sustituye el flujo didáctico del GC. La lámina de inventario está marcada como futura; la propuesta no incorpora el wizard AMEF como compromiso. La interfaz mantiene labels en inglés y no presupone plataforma. Antes de ensamblar el dossier, asociar las vistas conceptuales con la evidencia real disponible sin mezclarlas.
+El [índice del screenbook](screens/README.md) ahora distingue las fuentes existentes: Experience Center P-101 (demo funcional/pedagógica según su validación documentada), Prototype 04 AMEF–RCM y flujo didáctico del GC. La colección de capturas genuinas para el dossier sigue pendiente. Las 13 láminas nuevas son **conceptos de experiencia objetivo**, no capturas. Inventario se marca como futuro; el wizard AMEF no se presenta como compromiso. Labels de interfaz en inglés y ninguna plataforma presupuesta.
 
 ## Evidencia que falta reunir
 
