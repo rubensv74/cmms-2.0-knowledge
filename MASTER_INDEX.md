@@ -4,6 +4,9 @@
 
 - [Espacio de preparación del dossier CMMS 2.0 para CNS](09-dossiers/cns/README.md)
 
+- [Conjunto de pantallas CNS — cobertura y límites](09-dossiers/cns/screens/README.md)
+- [Screenbook conceptual CNS v0.1](09-dossiers/cns/screens/cmms-screen-set-cns-v0.1.html)
+
 ## Gobierno
 
 - [Auditoría G00 2026-10-13 — inventario, ramas, riesgos y tareas](00-governance/audits/2026-10-13-repository-consolidation-g00.md)
