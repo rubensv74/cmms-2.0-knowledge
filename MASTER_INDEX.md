@@ -1,13 +1,13 @@
 # Índice maestro
 
-## Dossier para CMMS
+## Dossier CMMS 2.0
 
-- [Espacio de preparación del dossier CMMS 2.0 para CMMS](09-dossiers/cmms/README.md)
+- [Espacio de preparación del dossier CMMS 2.0](09-dossiers/cmms/README.md)
 
 - [Conjunto de pantallas CMMS — cobertura y límites](09-dossiers/cmms/screens/README.md)
 - [Matriz de narrativa por pantalla CMMS](09-dossiers/cmms/screens/narrative-matrix.md)
 - [Plan de capturas auténticas CMMS](09-dossiers/cmms/screens/capture-plan.md)
-- [Screenbook conceptual CMMS v0.1](09-dossiers/cmms/screens/cmms-screen-set-cmms-v0.1.html)
+- [Screenbook conceptual CMMS v0.1](09-dossiers/cmms/screens/cmms-screen-set-v0.1.html)
 
 ## Gobierno
 
