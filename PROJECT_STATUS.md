@@ -8,9 +8,9 @@
 ## Preparación del dossier CMMS 2.0 para CNS — 2026-11-30
 
 - Reservado `09-dossiers/cns/README.md` como punto de entrada para reunir evidencia, arquitectura funcional, diagramas, pantallas y materiales de ensamblaje.
-- El paquete distingue demo funcional, laboratorio didáctico, prototipos, capacidades planificadas y conceptos futuros. Aún no contiene narrativa final ni acredita nuevas pruebas de Power Apps.
+- El paquete distingue demo funcional, prototipo, flujo didáctico, capacidades planificadas y conceptos futuros. Aún no contiene narrativa final ni nuevas evidencias de implementación.
 - Antes de clasificar pantallas como actuales o demostradas, inventariar por separado la demo funcional, el prototipo y el flujo didáctico para el GC; conservar capturas, recorrido y versión como evidencia.
-- No se fija Canvas ni otra plataforma como decisión del producto. El espacio de dossier se centra en contenidos funcionales y visuales.
+- El espacio de dossier se centra en contenidos funcionales y visuales; no define la tecnología de implementación.
 - Pendientes para cerrar antes de la narrativa: significado de CNS y decisión esperada del comité; inventario de pantallas/capturas; caso representativo y fuente de afirmaciones de valor.
 - Los gates técnicos y funcionales existentes no cambian con esta preparación documental.
 
