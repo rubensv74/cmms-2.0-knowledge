@@ -2,6 +2,16 @@
 
 Todos los cambios relevantes del repositorio documental se registran aquí.
 
+## [1.1.7] - 2026-11-30
+
+### Narrativa y trazabilidad de pantallas CNS
+
+- Añadida matriz por pantalla con usuario/tarea, explicación narrativa, decisión humana, respuesta del sistema, salida, madurez y evidencia.
+- Vinculados los cinco bloques del recorrido P-101 con WS-01…WS-09 y los handoffs hacia planes, ejecución y mejora, manteniendo separados método didáctico, prototipo y experiencia objetivo.
+- Añadida al índice maestro y a la entrada del dossier.
+
+---
+
 ## [1.1.6] - 2026-11-30
 
 ### Reconciliación de demo, prototipo y pantallas objetivo CNS
