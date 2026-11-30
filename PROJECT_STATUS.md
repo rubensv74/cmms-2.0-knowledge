@@ -4,6 +4,15 @@
 
 > **Lectura vigente:** el resumen de 2026-10-09 prevalece para *estado de gates y próximos pasos*. Los apartados cronológicos conservados más abajo son registros históricos de los momentos en que se redactaron; no deben reutilizarse como bloqueos o prioridades actuales. Las decisiones de producto se gobiernan por Product Truth y el Decision Register.
 
+
+## Preparación del dossier CMMS 2.0 para CNS — 2026-11-30
+
+- Reservado `09-dossiers/cns/README.md` como punto de entrada para reunir evidencia, arquitectura funcional, diagramas, pantallas y materiales de ensamblaje.
+- El paquete distingue demo funcional, laboratorio didáctico, prototipos, capacidades planificadas y conceptos futuros. Aún no contiene narrativa final ni acredita nuevas pruebas de Power Apps.
+- Antes de clasificar pantallas como actuales/validadas, reconciliar el estado que afirma el dossier de Dirección del 30/11, el plan PlantWise CMMS Lab y la demo funcional indicada por el responsable; conservar capturas actuales y entorno/versión como evidencia.
+- Pendientes para cerrar antes de la narrativa: significado de CNS y decisión esperada del comité; inventario de pantallas/capturas; caso representativo y fuente de afirmaciones de valor.
+- Los gates técnicos y funcionales existentes no cambian con esta preparación documental.
+
 ## Auditoría documental del repositorio — 2026-10-13
 
 - [G00 Inventory & Triage](00-governance/audits/2026-10-13-repository-consolidation-g00.md): 300 archivos en main, 12 ramas y 2 PR abiertas; 9 ramas divergentes, 2 sin commits exclusivos. Inventario inicial cerrado; reconciliación archivo-a-archivo G01 pendiente.
