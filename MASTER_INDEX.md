@@ -1,15 +1,17 @@
 # Índice maestro
 
-## Dossier para CNS
+## Dossier para CMMS
 
-- [Espacio de preparación del dossier CMMS 2.0 para CNS](09-dossiers/cns/README.md)
+- [Espacio de preparación del dossier CMMS 2.0 para CMMS](09-dossiers/cmms/README.md)
 
-- [Conjunto de pantallas CNS — cobertura y límites](09-dossiers/cns/screens/README.md)
-- [Matriz de narrativa por pantalla CNS](09-dossiers/cns/screens/narrative-matrix.md)
-- [Plan de capturas auténticas CNS](09-dossiers/cns/screens/capture-plan.md)
-- [Screenbook conceptual CNS v0.1](09-dossiers/cns/screens/cmms-screen-set-cns-v0.1.html)
+- [Conjunto de pantallas CMMS — cobertura y límites](09-dossiers/cmms/screens/README.md)
+- [Matriz de narrativa por pantalla CMMS](09-dossiers/cmms/screens/narrative-matrix.md)
+- [Plan de capturas auténticas CMMS](09-dossiers/cmms/screens/capture-plan.md)
+- [Screenbook conceptual CMMS v0.1](09-dossiers/cmms/screens/cmms-screen-set-cmms-v0.1.html)
 
 ## Gobierno
+
+- [Método reutilizable de escenarios de extremo a extremo y secuencias de pantallas](00-governance/SCENARIO_TO_SCREENBOOK_METHOD_V1.md)
 
 - [Auditoría G00 2026-10-13 — inventario, ramas, riesgos y tareas](00-governance/audits/2026-10-13-repository-consolidation-g00.md)
 
