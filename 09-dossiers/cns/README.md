@@ -16,7 +16,7 @@ No mezclar en una misma categoría:
 - **Concepto futuro:** mejora propuesta, con su valor, dependencia y criterio de validación.
 - **Pendiente/abierto:** pregunta que requiere decisión, fuente o evidencia.
 
-La existencia de un documento, mockup, PaYaml o código no demuestra por sí sola que una pantalla funcione en Power Apps Studio. En cada afirmación de madurez, citar evidencia y fecha.
+La existencia de un documento, mockup o prototipo no acredita por sí sola el comportamiento de una demo. Para cada afirmación de madurez, identificar el artefacto revisado, su versión, fecha y evidencia. No fijar ni sugerir plataforma de implementación sin una decisión confirmada.
 
 ## Paquete de contenidos
 
@@ -39,7 +39,7 @@ La existencia de un documento, mockup, PaYaml o código no demuestra por sí sol
 - **D. Evidencia y trazabilidad:** afirmación → fuente/captura → estado → pantalla/capacidad → validación pendiente.
 - **E. Decisiones abiertas, glosario y referencias.**
 
-La arquitectura técnica (Power Apps, Power Automate, SQL e integraciones) debe ir separada de la arquitectura funcional. Incluirla solo al nivel que ayude a la decisión de CNS y marcar como pendiente cualquier definición aún abierta.
+Mantener la arquitectura funcional separada de cualquier decisión tecnológica. No presentar Canvas ni otra plataforma como elegida; incorporar arquitectura técnica solo si CNS debe decidirla y existe una propuesta respaldada.
 
 ## Diagramas que conviene preparar
 
@@ -53,15 +53,17 @@ Etiquetar los diagramas como modelo funcional cuando no representen integracione
 
 ## Inventario inicial de pantallas
 
-### Superficies de la demo didáctica
+### Demo funcional, prototipo y flujo didáctico para el GC
 
-El plan de PlantWise CMMS Lab identifica cuatro superficies: `scr_LabHome`, `scr_LabJourney`, `scr_LabDecisions` y `scr_LabGlossary`. Incorporarlas como pantallas del laboratorio didáctico solo después de asociarles capturas actuales, fecha y entorno. No presentarlas como pantallas operativas del CMMS.
+Preparar tres inventarios separados:
 
-### Demo funcional y prototipos existentes
+- **Demo funcional:** pantallas y recorridos que se pueden mostrar y ejecutar hoy; describir solo comportamientos observados.
+- **Prototipo:** pantallas o interacciones exploratorias que ilustran una propuesta, sin atribuirles capacidades que no se hayan demostrado.
+- **Flujo didáctico para el GC:** recorrido narrativo que explica el modelo y las decisiones humanas; indicar qué enseña y qué límites del producto hace visibles.
 
-Incluir la demo funcional que confirma el responsable del producto en una lista de pantallas separada, pero registrar su nombre exacto, versión, entorno, recorrido disponible y captura vigente antes de describirla como validada. El repositorio documental disponible no contiene todavía un inventario de evidencia que permita conciliar esa demo con el laboratorio didáctico y con el dossier de Dirección del 30/11.
+No asumir que los tres materiales pertenecen a la misma aplicación, tienen el mismo estado de madurez o representan la plataforma final. Asociar cada pantalla a su artefacto de origen y evidencia actual.
 
-El dossier de Dirección incluye contratos candidatos APP-01–APP-11. Tratarlos como material funcional/prototipo hasta acreditar para cada pantalla su implementación y estado real. No asumir que las once son parte de la demo actual.
+El dossier de Dirección del 30/11 contiene contratos candidatos APP-01–APP-11. Evaluarlos como fuente de requisitos y posibles vistas, pero no asumir que son pantallas existentes ni que las once deben aparecer en el dossier.
 
 ### Conceptos futuros acotados
 
@@ -76,9 +78,10 @@ Cada ficha de pantalla debe explicar: usuario y tarea; propósito; información 
 
 ## Evidencia que falta reunir
 
-- Capturas actuales de la demo funcional y lista exacta de pantallas que contiene.
-- Capturas de las cuatro superficies del laboratorio didáctico, indicando qué está ejecutable y en qué entorno.
-- Relación entre la demo funcional, PlantWise CMMS Lab y los prototipos APP-01–APP-11; son artefactos distintos hasta demostrar lo contrario.
+- Inventario y capturas actuales de la demo funcional; anotar qué recorridos y acciones se pueden ejecutar.
+- Inventario visual del prototipo, indicando qué representa cada pantalla y qué queda simulado o pendiente.
+- Guion/flujo didáctico del GC y correspondencia entre sus pasos y las pantallas o materiales que los explican.
+- Relación entre la demo, el prototipo, el flujo didáctico y los contratos candidatos APP-01–APP-11.
 - Caso y datos que puedan presentarse; identificar cualquier dato sintético.
 - Fuente para cada afirmación sobre proceso actual, necesidad, valor y estado técnico.
 - Significado de CNS y decisión concreta que se espera del comité.
