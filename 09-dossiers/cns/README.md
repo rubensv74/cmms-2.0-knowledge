@@ -55,19 +55,19 @@ Etiquetar los diagramas como modelo funcional cuando no representen integracione
 
 ### Demo funcional, prototipo y flujo didáctico para el GC
 
-Preparar tres inventarios separados:
+La primera catalogación está en [índice de fuentes y cobertura](screens/README.md), complementada por la [matriz de narrativa](screens/narrative-matrix.md) y el [plan de capturas](screens/capture-plan.md):
 
-- **Demo funcional:** pantallas y recorridos que se pueden mostrar y ejecutar hoy; describir solo comportamientos observados.
-- **Prototipo:** pantallas o interacciones exploratorias que ilustran una propuesta, sin atribuirles capacidades que no se hayan demostrado.
-- **Flujo didáctico para el GC:** recorrido narrativo que explica el modelo y las decisiones humanas; indicar qué enseña y qué límites del producto hace visibles.
+- **Demo funcional/pedagógica:** Experience Center P-101, 28 etapas. La validación del propio repositorio la considera apta para demostración pedagógica; sus decisiones y valores de ejemplo no son instrucciones ni configuración corporativa aprobada.
+- **Prototipo de detalle:** Prototype 04 AMEF–RCM, con siete familias de vistas descritas en su inventario y cierre P04.6 documentado. Usa datos/reglas simulados.
+- **Flujo didáctico para el GC:** recorrido P-101 con cinco bloques y 28 etapas, pregunta, acción, decisión, gate y salida.
 
-No asumir que los tres materiales pertenecen a la misma aplicación, tienen el mismo estado de madurez o representan la plataforma final. Asociar cada pantalla a su artefacto de origen y evidencia actual.
+Son artefactos distintos. El estado del Functional Lab CMMS no acredita un runtime completo y sus contratos no se usarán como capturas. Esta separación se mantiene en la narrativa y en cualquier pie de imagen.
 
 El dossier de Dirección del 30/11 contiene contratos candidatos APP-01–APP-11. Evaluarlos como fuente de requisitos y posibles vistas, pero no asumir que son pantallas existentes ni que las once deben aparecer en el dossier.
 
 ### Conceptos futuros acotados
 
-Preparar inicialmente cuatro conceptos, vinculados al recorrido y sujetos a revisión:
+Las cuatro áreas de futuro ya se representan dentro de las 13 láminas del screenbook y se vinculan a la narrativa; requieren revisión de alcance antes de tratarlas como propuesta comprometida:
 
 - **FUT-01 · Plan de Mantenimiento del Proyecto:** consolida fuentes, aplicabilidad, excepciones, revisión humana y publicación versionada.
 - **FUT-02 · Demanda y siguiente trabajo:** presenta el siguiente vencimiento y distingue forecast, occurrence, due y WO materializada.
@@ -84,10 +84,9 @@ El [índice del screenbook](screens/README.md) ahora distingue las fuentes exist
 
 ## Evidencia que falta reunir
 
-- Inventario y capturas actuales de la demo funcional; anotar qué recorridos y acciones se pueden ejecutar.
-- Inventario visual del prototipo, indicando qué representa cada pantalla y qué queda simulado o pendiente.
-- Guion/flujo didáctico del GC y correspondencia entre sus pasos y las pantallas o materiales que los explican.
-- Relación entre la demo, el prototipo, el flujo didáctico y los contratos candidatos APP-01–APP-11.
+- Capturas genuinas de la demo y del prototipo, con artefacto, versión, fecha, estado y comportamiento realmente observado; usar el [plan de capturas](screens/capture-plan.md).
+- Verificación y selección de las capturas del recorrido didáctico para el GC y su correspondencia con la narrativa del dossier.
+- Correspondencia de los contratos candidatos APP-01–APP-11 con las vistas del set; evaluarlos como fuente de requisitos, no como prueba de pantallas existentes.
 - Caso y datos que puedan presentarse; identificar cualquier dato sintético.
 - Fuente para cada afirmación sobre proceso actual, necesidad, valor y estado técnico.
 - Significado de CNS y decisión concreta que se espera del comité.
@@ -115,10 +114,10 @@ No crear archivos vacíos ni duplicar los documentos canónicos. Guardar aquí �
 
 ## Secuencia de preparación
 
-1. Cerrar inventario de evidencias y reconciliar nombres/estados de las demos.
+1. Ejecutar el plan de capturas auténticas y documentar evidencias sin confundirlas con conceptos.
 2. Cerrar audiencia y decisión solicitada a CNS.
 3. Preparar arquitectura funcional y diagramas de secuencia.
-4. Cerrar inventario de pantallas actuales, prototipo y futuro; aprobar visualmente los conceptos que se incluirán.
+4. Revisar funcionalmente las narrativas de pantalla y aprobar qué conceptos futuros se incluirán; contrastar la selección visual con las capturas reales.
 5. Redactar y ensamblar el dossier, manteniendo DOCX y PDF sincronizados.
 6. Revisar las afirmaciones y el PDF renderizado antes de distribuir.
 
