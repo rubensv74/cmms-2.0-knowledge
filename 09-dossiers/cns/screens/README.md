@@ -11,6 +11,27 @@ Todos los marcos son diseños conceptuales con datos ilustrativos. No son captur
 
 Los labels y la interfaz están en inglés, coherentes con la decisión de producto; los pies y notas editoriales están en español. No se fija una tecnología de implementación.
 
+## Activos visuales existentes: demo, prototipo y flujo didáctico
+
+Estos artefactos se conservan como fuentes independientes. Sus estados y alcances no se deben fusionar con las láminas conceptuales del screenbook.
+
+| Material | Artefacto disponible | Qué aporta al dossier | Qué no demuestra |
+|---|---|---|---|
+| **Demo funcional/pedagógica** | [AMEF–RCM Experience Center v3.0](../../../06-ui-ux/html-prototypes/amef-rcm-experience-center/index.html) y [validación documentada](../../../06-ui-ux/html-prototypes/amef-rcm-experience-center/docs/VALIDACION.md) | Recorrido de P-101 en 28 etapas, gates, decisiones, registro, modo presentación y aprendizaje de extremo a extremo | No es una aplicación CMMS productiva ni una instrucción de mantenimiento aprobada. Los valores, escalas, roles y decisiones del ejemplo no son configuración corporativa |
+| **Prototipo de detalle** | [Prototype 04 — AMEF + RCM](../../../06-ui-ux/html-prototypes/prototype-04-amef-rcm/index.html), [inventario de vistas](../../../06-ui-ux/html-prototypes/prototype-04-amef-rcm/docs/INVENTORY.md) y [cierre P04.6](../../../06-ui-ux/html-prototypes/prototype-04-amef-rcm/docs/P04.6_VALIDATION.md) | Landing, workspace, árbol AMEF, árbol RCM, aplicabilidad, revisión/aprobación y trazabilidad; la documentación reporta 15 pruebas mínimas y cierre de calidad P04.6 | Datos, reglas, autores, aprobaciones y snapshots son simulados; no prueba persistencia productiva ni aprobación corporativa |
+| **Flujo didáctico para el GC** | [Recorrido guiado P-101](../../../06-ui-ux/html-prototypes/amef-rcm-experience-center/docs/RECORRIDO_GUIADO_P101.md), [guía de reunión gerencial](../../../06-ui-ux/html-prototypes/amef-rcm-experience-center/docs/GUIA_REUNION_GERENCIA.md) y [guías de flujo de negocio](../../../06-ui-ux/html-prototypes/amef-rcm-experience-center/docs/GUIAS_FLUJO_NEGOCIO.md) | Pregunta, acción, decisión, gate y salida de cada etapa; material para explicar el método en una reunión | No equivale a una navegación aprobada del producto ni a evidencia de adopción |
+| **Functional Lab CMMS** | [README](../../../06-ui-ux/functional-lab/README.md) y [estado de implementación](../../../06-ui-ux/functional-lab/implementation-status.md) | Fuente funcional para evolución de workspaces y contratos | El estado documental indica que el runtime no está completo; no usar sus contratos como capturas ni afirmar validación completa |
+
+### Secuencia visual recomendada para el dossier
+
+1. Abrir con una captura auténtica del Experience Center que sitúe el caso P-101 y explique el recorrido.
+2. Mostrar una selección breve de capturas reales de sus cinco bloques para demostrar la lógica didáctica, no para afirmar que son pantallas productivas.
+3. Usar las vistas del Prototype 04 como evidencia de exploración funcional de AMEF–RCM, etiquetadas **PROTOTIPO · DATOS SIMULADOS**.
+4. Presentar después las 13 láminas conceptuales de este conjunto como **EXPERIENCIA OBJETIVO PROPUESTA**, separando capacidad respaldada, pendiente y futura.
+5. Asociar a cada captura su artefacto, versión, fecha, etapa y comportamiento observado. No sustituir esas capturas con mockups.
+
+La documentación permite preparar el inventario y los enlaces fuente, pero el repositorio no contiene una colección de capturas del demo/prototipo organizada para el dossier. Estas deben extraerse de los artefactos fuente antes de ensamblar la narrativa final.
+
 ## Cobertura de las láminas
 
 | Lámina | Cobertura | Qué explica | Estado / límite relevante |
