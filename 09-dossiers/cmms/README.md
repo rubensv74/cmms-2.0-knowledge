@@ -1,0 +1,126 @@
+# Dossier CMMS 2.0 para CMMS — espacio de preparación
+
+**Estado:** preparación de contenidos; el dossier no está redactado ni ensamblado.  
+**Uso:** reunir evidencia y materiales visuales antes de construir la narrativa.  
+**Audiencia:** dirección y representantes funcionales por confirmar; decisión esperada del dossier pendiente de concretar.
+
+## Criterio editorial
+
+Para el método repetible, consultar [Método de escenarios de extremo a extremo y secuencias de pantallas](../../00-governance/SCENARIO_TO_SCREENBOOK_METHOD_V1.md). Este documento guía el trabajo; no sustituye contratos ni decisiones de CMMS.
+
+Tomar como referencia el dossier de AssetPlan: un cuerpo principal que explique el caso y la decisión, seguido de anexos que permitan revisar bloques funcionales, diagramas y pantallas. Adaptar su profundidad a CMMS y evitar ampliar el alcance por acumulación de ideas.
+
+No mezclar en una misma categoría:
+
+- **Demo funcional existente:** capacidad que se puede recorrer en el entorno y versión identificados. Adjuntar captura o registro actual.
+- **Prototipo:** HTML, wireframe, PaYaml o diseño que no se haya comprobado en el runtime correspondiente.
+- **Planificado:** capacidad recogida en un contrato o decisión funcional, todavía no implementada o validada.
+- **Concepto futuro:** mejora propuesta, con su valor, dependencia y criterio de validación.
+- **Pendiente/abierto:** pregunta que requiere decisión, fuente o evidencia.
+
+La existencia de un documento, mockup o prototipo no acredita por sí sola el comportamiento de una demo. Para cada afirmación de madurez, identificar el artefacto revisado, su versión, fecha y evidencia. No fijar ni sugerir plataforma de implementación sin una decisión confirmada.
+
+## Paquete de contenidos
+
+### Cuerpo principal
+
+1. **Decisión que debe facilitar el dossier CMMS:** qué se solicita, qué no se solicita y qué salida debe producir la revisión.
+2. **Necesidad y oportunidad:** problema funcional, usuarios afectados y evidencia disponible; no atribuir ahorros o resultados sin datos.
+3. **Propuesta de CMMS 2.0:** capacidad objetivo, alcance inicial, exclusiones y relación con las herramientas actuales.
+4. **Recorrido de extremo a extremo:** desde el contexto del activo y la necesidad hasta la decisión, el trabajo, la ejecución y el aprendizaje.
+5. **Arquitectura funcional por bloques:** responsabilidad, entradas, decisiones humanas, salidas y relación entre bloques.
+6. **Caso representativo:** un ejemplo que recorra las decisiones principales sin presentar reglas locales pendientes como aprobadas.
+7. **Valor esperado, dependencias y riesgos:** cada beneficio ligado a una capacidad y a la evidencia o validación que lo demostraría.
+8. **Estado y próximos gates:** distinguir lo existente, lo contratado, lo planificado, lo futuro y lo abierto.
+
+### Anexos
+
+- **A. Bloques y funcionalidades:** catálogo compacto con capacidad, usuario, entradas, salida, madurez y fuente.
+- **B. Diagramas:** contexto y límites del sistema; arquitectura funcional; secuencias de los recorridos decisivos.
+- **C. Pantallas:** fichas visuales de la demo existente y del prototipo; sección separada para conceptos futuros.
+- **D. Evidencia y trazabilidad:** afirmación → fuente/captura → estado → pantalla/capacidad → validación pendiente.
+- **E. Decisiones abiertas, glosario y referencias.**
+
+Mantener la arquitectura funcional separada de cualquier decisión de implementación. Incorporar arquitectura técnica solo si la audiencia debe decidirla y existe una propuesta respaldada.
+
+## Diagramas que conviene preparar
+
+Preparar un diagrama de bloques y tres secuencias, no una secuencia por pantalla o módulo:
+
+1. **Ingeniería → Plan de Mantenimiento Aprobado:** ruta RCM y ruta de adopción de estándares/OEM/experiencia, con revisión y autoridad humana.
+2. **Plan publicado → siguiente vencimiento → orden → ejecución → feedback:** diferenciar previsión, ocurrencia, vencimiento y Work Order.
+3. **Observación o señal de condición → valoración → solicitud/trabajo correctivo → ejecución → aprendizaje:** separar señal, recomendación, decisión y orden.
+
+Etiquetar los diagramas como modelo funcional cuando no representen integraciones implementadas.
+
+## Inventario inicial de pantallas
+
+### Demo funcional, prototipo y flujo didáctico para el GC
+
+La primera catalogación está en [índice de fuentes y cobertura](screens/README.md), complementada por la [matriz de narrativa](screens/narrative-matrix.md) y el [plan de capturas](screens/capture-plan.md):
+
+- **Demo funcional/pedagógica:** Experience Center P-101, 28 etapas. La validación del propio repositorio la considera apta para demostración pedagógica; sus decisiones y valores de ejemplo no son instrucciones ni configuración corporativa aprobada.
+- **Prototipo de detalle:** Prototype 04 AMEF–RCM, con siete familias de vistas descritas en su inventario y cierre P04.6 documentado. Usa datos/reglas simulados.
+- **Flujo didáctico para el GC:** recorrido P-101 con cinco bloques y 28 etapas, pregunta, acción, decisión, gate y salida.
+
+Son artefactos distintos. El estado del Functional Lab CMMS no acredita un runtime completo y sus contratos no se usarán como capturas. Esta separación se mantiene en la narrativa y en cualquier pie de imagen.
+
+El dossier de Dirección del 30/11 contiene contratos candidatos APP-01–APP-11. Evaluarlos como fuente de requisitos y posibles vistas, pero no asumir que son pantallas existentes ni que las once deben aparecer en el dossier.
+
+### Conceptos futuros acotados
+
+Las cuatro áreas de futuro ya se representan dentro de las 13 láminas del screenbook y se vinculan a la narrativa; requieren revisión de alcance antes de tratarlas como propuesta comprometida:
+
+- **FUT-01 · Plan de Mantenimiento del Proyecto:** consolida fuentes, aplicabilidad, excepciones, revisión humana y publicación versionada.
+- **FUT-02 · Demanda y siguiente trabajo:** presenta el siguiente vencimiento y distingue forecast, occurrence, due y WO materializada.
+- **FUT-03 · Paquete de ejecución:** reúne WO, actividad, Job Plan/procedimiento, documentos, recursos y restricciones; muestra readiness y el límite de permisos externos.
+- **FUT-04 · Resultado y revisión de eficacia:** conecta actuals y hallazgos con el plan; permite proponer una revisión gobernada sin modificar automáticamente la versión publicada.
+
+Cada ficha de pantalla debe explicar: usuario y tarea; propósito; información de entrada; acciones y decisiones humanas; respuesta del sistema; salida y siguiente paso; estado/evidencia; límites; valor esperado; dependencia y cómo validarla. Las futuras deben llevar la marca visible **CONCEPTO FUTURO — NO IMPLEMENTADO**.
+
+## Conjunto visual para el dossier
+
+Se ha preparado un conjunto de **13 láminas y 20 marcos representativos** para explicar la experiencia objetivo y sus límites: [índice de fuentes y cobertura](screens/README.md) · [matriz de narrativa por pantalla](screens/narrative-matrix.md) · [plan de capturas auténticas](screens/capture-plan.md) · [screenbook HTML](screens/cmms-screen-set-v0.1.html).
+
+El [índice del screenbook](screens/README.md) ahora distingue las fuentes existentes: Experience Center P-101 (demo funcional/pedagógica según su validación documentada), Prototype 04 AMEF–RCM y flujo didáctico del GC. La colección de capturas genuinas para el dossier sigue pendiente. Las 13 láminas nuevas son **conceptos de experiencia objetivo**, no capturas. Inventario se marca como futuro; el wizard AMEF no se presenta como compromiso. Labels de interfaz en inglés y ninguna plataforma presupuesta.
+
+## Evidencia que falta reunir
+
+- Capturas genuinas de la demo y del prototipo, con artefacto, versión, fecha, estado y comportamiento realmente observado; usar el [plan de capturas](screens/capture-plan.md).
+- Verificación y selección de las capturas del recorrido didáctico para el GC y su correspondencia con la narrativa del dossier.
+- Correspondencia de los contratos candidatos APP-01–APP-11 con las vistas del set; evaluarlos como fuente de requisitos, no como prueba de pantallas existentes.
+- Caso y datos que puedan presentarse; identificar cualquier dato sintético.
+- Fuente para cada afirmación sobre proceso actual, necesidad, valor y estado técnico.
+- Audiencia destinataria y decisión concreta que se espera del comité.
+
+## Estructura prevista del espacio
+
+Añadir los materiales cuando existan, conservando fuentes editables y exportaciones:
+
+```
+09-dossiers/cmms/
+├── README.md
+├── evidence/
+├── diagrams/
+├── screens/
+│   ├── current-demo/
+│   ├── didactic-lab/
+│   ├── prototypes/
+│   └── future-concepts/
+└── assembled/
+    ├── docx/
+    └── pdf/
+```
+
+No crear archivos vacíos ni duplicar los documentos canónicos. Guardar aquí únicamente el material específico del dossier y enlazar las fuentes maestras por ruta relativa.
+
+## Secuencia de preparación
+
+1. Ejecutar el plan de capturas auténticas y documentar evidencias sin confundirlas con conceptos.
+2. Cerrar audiencia y decisión solicitada a la audiencia.
+3. Preparar arquitectura funcional y diagramas de secuencia.
+4. Revisar funcionalmente las narrativas de pantalla y aprobar qué conceptos futuros se incluirán; contrastar la selección visual con las capturas reales.
+5. Redactar y ensamblar el dossier, manteniendo DOCX y PDF sincronizados.
+6. Revisar las afirmaciones y el PDF renderizado antes de distribuir.
+
+El dossier se considera listo para revisión cuando cada afirmación de capacidad y madurez tiene fuente, cada concepto futuro está etiquetado, los diagramas coinciden con las decisiones vigentes y la decisión solicitada a CMMS se entiende sin explicación adicional.
