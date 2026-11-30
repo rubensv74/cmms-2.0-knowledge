@@ -22,7 +22,7 @@ Convertir una arquitectura funcional y sus capacidades en recorridos comprensibl
 ## 2. Límites y principios
 
 1. **Delimitar el alcance antes de declarar cobertura completa.** “Todos los escenarios” significa todos los escenarios acordados para el alcance y versión definidos, no todas las situaciones posibles del dominio.
-2. **Usar fuentes vigentes.** La jerarquía del proyecto CMMS está en [AGENTS.md](AGENTS.md). Las hipótesis no sustituyen contratos, decisiones o evidencia.
+2. **Usar fuentes vigentes.** La jerarquía del proyecto CMMS está en [AGENTS.md](../AGENTS.md). Las hipótesis no sustituyen contratos, decisiones o evidencia.
 3. **Separar lo demostrado de lo propuesto.** Cada recorrido y pantalla conserva su estado: DEMO, PROTOTYPE, PLANNED, FUTURE u OPEN, con fuente y fecha.
 4. **Mostrar autoridad humana con claridad.** Distinguir dato, cálculo, recomendación, decisión humana, aprobación y acción operativa.
 5. **Conservar los contratos entre pasos.** La salida de una pantalla debe coincidir con la entrada que consume la siguiente; mantener identidad, versión, estado y procedencia.
