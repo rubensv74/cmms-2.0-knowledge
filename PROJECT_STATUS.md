@@ -1,6 +1,6 @@
 # Estado del proyecto
 
-**Última actualización:** 2026-10-13 (auditoría documental G00; sin cambio de estado técnico)
+**Última actualización:** 2026-11-30 (preparación del dossier CNS; sin cambio de estado técnico)
 
 > **Lectura vigente:** el resumen de 2026-10-09 prevalece para *estado de gates y próximos pasos*. Los apartados cronológicos conservados más abajo son registros históricos de los momentos en que se redactaron; no deben reutilizarse como bloqueos o prioridades actuales. Las decisiones de producto se gobiernan por Product Truth y el Decision Register.
 
