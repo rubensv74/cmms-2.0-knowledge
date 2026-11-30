@@ -16,6 +16,7 @@
 - Inventariados por separado el Experience Center P-101 (demo funcional/pedagógica con validación documentada), Prototype 04 AMEF–RCM y el recorrido didáctico de 28 etapas. Las capturas que se seleccionen para el dossier deberán extraerse de esas fuentes y conservar su etiqueta de madurez; el Functional Lab no se considera runtime completo según su propio estado documental.
 - La cobertura reúne OPS, Assets, Reliability Engineering, Standards, Project Plans, Work Orders, Scheduling y un concepto futuro de Inventory. WS-01…WS-09 permanecen como workspaces internos; el wizard AMEF no se presenta como compromiso.
 - Creada [matriz de narrativa por pantalla](09-dossiers/cns/screens/narrative-matrix.md), vinculando cada superficie con su propósito, decisión humana, salida, madurez y relación con la evidencia existente.
+- Documentado el [plan de capturas auténticas](09-dossiers/cns/screens/capture-plan.md) para la demo P-101 y el Prototype 04, con pies, estados a capturar y límites de afirmación.
 - Capturas de demo, prototipo y flujo didáctico del GC siguen pendientes como selección y organización editorial dentro del dossier. No se presupone plataforma.
 - Los gates técnicos y funcionales existentes no cambian con esta preparación documental.
 
