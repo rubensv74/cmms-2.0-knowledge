@@ -76,6 +76,12 @@ Preparar inicialmente cuatro conceptos, vinculados al recorrido y sujetos a revi
 
 Cada ficha de pantalla debe explicar: usuario y tarea; propósito; información de entrada; acciones y decisiones humanas; respuesta del sistema; salida y siguiente paso; estado/evidencia; límites; valor esperado; dependencia y cómo validarla. Las futuras deben llevar la marca visible **CONCEPTO FUTURO — NO IMPLEMENTADO**.
 
+## Conjunto visual para el dossier
+
+Se ha preparado un conjunto de **13 láminas y 20 marcos representativos** para explicar la experiencia funcional objetivo y sus límites: [índice y cobertura](screens/README.md) · [screenbook HTML](screens/cmms-screen-set-cns-v0.1.html).
+
+El screenbook es **conceptual**, no una captura de la demo ni del prototipo y no sustituye el flujo didáctico del GC. La lámina de inventario está marcada como futura; la propuesta no incorpora el wizard AMEF como compromiso. La interfaz mantiene labels en inglés y no presupone plataforma. Antes de ensamblar el dossier, asociar las vistas conceptuales con la evidencia real disponible sin mezclarlas.
+
 ## Evidencia que falta reunir
 
 - Inventario y capturas actuales de la demo funcional; anotar qué recorridos y acciones se pueden ejecutar.
