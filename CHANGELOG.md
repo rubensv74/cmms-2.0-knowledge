@@ -2,6 +2,16 @@
 
 Todos los cambios relevantes del repositorio documental se registran aquí.
 
+## [1.2.2] - 2026-12-01
+
+### Secuencia visual del escenario CMMS-E2E-01
+
+- Contrastadas las 13 láminas del catálogo; delimitadas las vistas necesarias y las que pertenecen a rutas alternativas o futuras.
+- Añadidos el mapa escenario-pantalla y una secuencia visual de diez pasos, usando las vistas existentes con datos sintéticos P-101.
+- Alineados en el paquete del caso el código visible WO-2041 y las fechas sintéticas previas a la publicación del plan. No hay nuevas pantallas funcionales ni cambios en los puntos de control técnicos.
+
+---
+
 ## [1.2.1] - 2026-11-30
 
 ### Primer paquete de escenarios E2E CMMS
