@@ -2,6 +2,17 @@
 
 Todos los cambios relevantes del repositorio documental se registran aquí.
 
+## [1.3.1] - 2026-12-01
+
+### Primer borrador narrativo del dossier CMMS 2.0
+
+- Redactado un borrador continuo con lectura ejecutiva, necesidad y oportunidad, alcance, arquitectura funcional, recorridos E2E-01/02/03, materiales existentes, experiencia objetivo, gobierno, valor esperado y siguiente paso.
+- Mantenidas explícitas las diferencias entre demo, prototipo, escenarios sintéticos, contratos documentados y conceptos futuros.
+- Dejadas abiertas las afirmaciones sobre situación actual, métricas/ROI, audiencia, decisión ejecutiva y autorización de piloto por falta de evidencia o definición.
+- Enlazado el borrador desde el índice del dossier y el storyboard.
+
+---
+
 ## [1.3.0] - 2026-12-01
 
 ### Propuesta de validación funcional del dossier CMMS
