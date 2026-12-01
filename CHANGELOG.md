@@ -2,6 +2,17 @@
 
 Todos los cambios relevantes del repositorio documental se registran aquí.
 
+## [1.3.0] - 2026-12-01
+
+### Propuesta de validación funcional del dossier CMMS
+
+- Añadida una propuesta de revisión por recorridos E2E-01/E2E-02, artefactos demostrables, pantallas objetivo y trazabilidad de afirmaciones.
+- Separada la validación del dossier de una prueba de aceptación, un despliegue o un piloto operativo.
+- Definidos gates de revisión y criterios de ensamblado sin asignar fechas, personas, autoridades ni resultados no aprobados.
+- Enlazada la propuesta desde el índice del dossier y el storyboard.
+
+---
+
 ## [1.2.9] - 2026-12-01
 
 ### Fichas de pantalla para el dossier CMMS
