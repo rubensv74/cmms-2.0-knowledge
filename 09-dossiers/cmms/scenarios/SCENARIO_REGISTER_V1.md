@@ -74,11 +74,11 @@ La correspondencia con las láminas y la secuencia visual están en el [mapa esc
 
 ## 4. Rutas alternativas y abiertas
 
-### E2E-02 — Adopción de estándar
+### E2E-02 — Revisar una fuente y devolverla para completar evidencia
 
-Activo → consultar fuente y versión identificables → revisar contenido/cobertura/procedencia → decisión humana de aplicabilidad (aceptar, adaptar, excluir o devolver con motivo) → entregar actividad al plan → continuar desde PMP-02 por el ciclo común.
+Evidencia real de origen → revisión de procedencia, operaciones y recursos → evaluación sintética de aplicabilidad al proyecto → detectar que la frecuencia no está validada → devolver la candidata con motivo, sin crear adopción ni publicar el plan.
 
-**Punto de control:** no inventar una fuente para P-101. Hasta que se seleccione fuente autorizada y se cierre MSL-G03, narrar esta ruta como propuesta/pendiente.
+**Punto de control:** no presentar el Job Plan TouatGaz de Unit 303 como estándar corporativo publicado ni como fuente de P-101. MSL-G03 sigue abierto; la secuencia disponible ilustra la rama de devolución, no el camino exitoso de adopción.
 
 ### E2E-03 — Variantes de disparadores
 
