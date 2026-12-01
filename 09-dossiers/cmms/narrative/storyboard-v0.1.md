@@ -1,6 +1,6 @@
 # Guion editorial del dossier CMMS 2.0
 
-**Versión:** 0.2 · 1 de diciembre de 2026  
+**Versión:** 0.1 · 1 de diciembre de 2026  
 **Estado:** storyboard provisional para preparar la narrativa; audiencia y decisión formal pendientes.  
 **Hipótesis de lectura:** Dirección y representantes funcionales. No es un dossier de venta externa ni una especificación técnica para IT.
 
