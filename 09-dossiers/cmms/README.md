@@ -57,7 +57,7 @@ Etiquetar los diagramas como modelo funcional cuando no representen integracione
 
 ### Demo funcional, prototipo y flujo didáctico para el GC
 
-La primera catalogación está en [índice de fuentes y cobertura](screens/README.md), complementada por la [matriz de narrativa](screens/narrative-matrix.md) y el [plan de capturas](screens/capture-plan.md):
+La primera catalogación está en [índice de fuentes y cobertura](screens/README.md), complementada por la [matriz de narrativa](screens/narrative-matrix.md), el [mapa escenario-pantalla E2E-01](screens/scenario-screen-map-e2e-01.md) y el [plan de capturas](screens/capture-plan.md):
 
 - **Demo funcional/pedagógica:** Centro de experiencia P-101, 28 etapas. La validación del propio repositorio la considera apta para demostración pedagógica; sus decisiones y valores de ejemplo no son instrucciones ni configuración corporativa aprobada.
 - **Prototipo de detalle:** Prototipo 04 AMEF–RCM, con siete familias de vistas descritas en su inventario y cierre P04.6 documentado. Usa datos/reglas simulados.
@@ -80,7 +80,7 @@ Cada ficha de pantalla debe explicar: usuario y tarea; propósito; información 
 
 ## Conjunto visual para el dossier
 
-Se ha preparado un conjunto de **13 láminas y 20 marcos representativos** para explicar la experiencia objetivo y sus límites: [índice de fuentes y cobertura](screens/README.md) · [matriz de narrativa por pantalla](screens/narrative-matrix.md) · [plan de capturas auténticas](screens/capture-plan.md) · [catálogo de pantallas HTML](screens/cmms-screen-set-v0.1.html).
+Se ha preparado un conjunto de **13 láminas y 20 marcos representativos** para explicar la experiencia objetivo y sus límites: [índice de fuentes y cobertura](screens/README.md) · [matriz de narrativa por pantalla](screens/narrative-matrix.md) · [mapa escenario-pantalla E2E-01](screens/scenario-screen-map-e2e-01.md) · [plan de capturas auténticas](screens/capture-plan.md) · [catálogo de pantallas HTML](screens/cmms-screen-set-v0.1.html).
 
 El [índice del catálogo de pantallas](screens/README.md) ahora distingue las fuentes existentes: Centro de experiencia P-101 (demo funcional/pedagógica según su validación documentada), Prototipo 04 AMEF–RCM y flujo didáctico del GC. La colección de capturas genuinas para el dossier sigue pendiente. Las 13 láminas nuevas son **conceptos de experiencia objetivo**, no capturas. Inventario se marca como futuro; el wizard AMEF no se presenta como compromiso. Textos de interfaz y contenido del dossier en español de España; se conservan identificadores, estados canónicos y nombres de artefactos cuando son necesarios para la trazabilidad. No se presupone ninguna plataforma.
 
