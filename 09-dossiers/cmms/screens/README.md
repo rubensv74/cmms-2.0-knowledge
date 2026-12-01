@@ -1,6 +1,6 @@
 # CMMS 2.0 — conjunto de pantallas para el dossier CMMS
 
-**Versión:** 0.1 · 30 de noviembre de 2026  
+**Versión:** 0.2 · 1 de diciembre de 2026  
 **Estado:** propuesta visual conceptual, pendiente de revisión funcional; no evidencia de entorno de ejecución.
 
 ## Cómo leer este conjunto
