@@ -122,7 +122,7 @@ El paquete de datos existente permanece intacto para sus consumidores. El nuevo 
 | [Mapa de pantallas V1](../../../07-it-handoff/05-ui/screen-map.md) | IDs de pantallas y navegación |
 | [Paquete de caso P-101 de origen](../../../06-ui-ux/functional-lab/cases/P101/p101-case.v1.json) | Contexto pedagógico; no aprobación operativa |
 | [Centro de experiencia P-101](../../../06-ui-ux/html-prototypes/amef-rcm-experience-center/index.html) | Demo didáctica, evidencia separada |
-| [Método Scenario-to-Catálogo de pantallas](../../../00-governance/SCENARIO_TO_SCREENBOOK_METHOD_V1.md) | Proceso y puntos de control documentales |
+| [Método para pasar de escenarios a secuencias de pantallas](../../../00-governance/SCENARIO_TO_SCREENBOOK_METHOD_V1.md) | Proceso y puntos de control documentales |
 
 ## 7. Siguiente punto de control
 
