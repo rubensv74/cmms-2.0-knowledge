@@ -55,18 +55,20 @@ El paquete P-101 que acompaña a este registro es una historia sintética para e
 
 | Paso | Pantalla/vista | Acción o decisión humana | Respuesta/salida | Estado |
 |---|---|---|---|---|
-| 1 | OPS-01 / contexto del caso | Abrir el caso P-101 y reconocer su carácter sintético | Identificador de caso CMMS-DEMO-P101-001 y sesión activa | C00 propuesto; no se acredita un entorno de ejecución |
+| 1 | OPS-01 → Activos | Situarse en el resumen del proyecto y entrar en Activos | Contexto de la Unidad de demostración A y acceso a la búsqueda | OPS-01 no incorpora un selector de casos demostrado; P-101 se localiza en AS-01 |
 | 2 | AS-01 → AS-02 | Localizar P-101 y revisar servicio, ubicación y contexto | Identificador DEMO-ASSET-P101, servicio y procedencia | Vista objetivo; datos del paquete sintéticos |
 | 3 | REL-01, WS-01…WS-09 | Revisar función, modo de fallo FM-03, efecto, perfil de riesgo y evidencia; revisar la recomendación RCM | Recomendación de mantenimiento (MaintenanceRecommendation) con sourceBasis RCM | Decisión humana; perfil de riesgo abierto; sin puntuación acumulada ni aprobación corporativa |
-| 4 | PMP-02 | Revisar actividad, aplicabilidad, plan de trabajo (Job Plan), recursos y política | Plan DEMO-PMP-P101-001, versión DEMO-PMP-P101-001-V01 | PLANNED; publicación simulada para el caso, aprobación real no acreditada |
+| 4 | PMP-01 → PMP-02 | Consultar el plan del proyecto y revisar actividad, aplicabilidad, plan de trabajo (Job Plan), recursos y política | Plan DEMO-PMP-P101-001, versión DEMO-PMP-P101-001-V01 | PLANNED; publicación simulada para el caso, aprobación real no acreditada |
 | 5 | PMP-T01 | Consultar la previsión y distinguir liberación y vencimiento | ReleaseAt 08/10/2026 00:00; DueAt 22/10/2026 23:59; previsión 22/10/2026 00:00 | No crea una orden de trabajo por abrir la vista |
 | 6 | WO-01 → WO-02 | Inspeccionar la orden materializada y su origen | DEMO-WO-P101-2041, visible como WO-2041; estado PLANNING | Registro simulado; no se crean órdenes para toda la vida útil |
-| 7 | SCH-01 / SCH-T01 | Comprobar preparación y asignar una ventana | Asignación DEMO-SA-P101-2041-R01, separada del estado de la orden; 19/10/2026 09:00–10:30 | Datos sintéticos; reglas locales pendientes |
-| 8 | WO-02 → WO-03 / WO-T01 | Ejecutar y registrar lecturas, datos reales y resultado | Registro de ejecución DEMO-EX-P101-2041; 4,8 mm/s y 58 °C | Contrato WM-G05; lecturas sintéticas y sin umbral corporativo |
+| 7 | SCH-01 / SCH-T01 | Comprobar preparación y asignar una ventana | Asignación DEMO-SA-P101-2041-R01, separada del estado de la orden; READY el 16/10 y RELEASED_TO_EXECUTION el 18/10 | Ventana sintética 19/10/2026 09:00–10:30; reprogramar no cambia DueAt |
+| 8 | WO-02 → WO-03 / WO-T01 | Ejecutar y registrar lecturas, datos reales y resultado | Registro DEMO-EX-P101-2041; IN_PROGRESS y después EXECUTION_COMPLETE; 4,8 mm/s y 58 °C | Lecturas sintéticas; no hay umbral de actuación ni creación automática de trabajo correctivo |
 | 9 | WO-04 | Revisar completitud, resultado y hallazgos; cerrar técnicamente el ejemplo | Cierre de orden DEMO-WOC-P101-2041; ocurrencia pasa a FULFILLED en el caso | Cierre técnico simulado y separado del financiero |
-| 10 | REL-01 / PMP-02 | Dejar evidencia para revisión humana de eficacia | Revisión DEMO-REVIEW-P101-001 en estado OPEN | No se define criterio local ni se modifica automáticamente el plan publicado |
+| 10 | Punto de revisión; destinos conceptuales REL-01 / PMP-02 | Dejar evidencia para revisión humana de eficacia | Revisión DEMO-REVIEW-P101-001 en estado OPEN | El catálogo no tiene una pantalla específica de eficacia; no se define criterio local ni se modifica el plan publicado |
 
-**Secuencia resumida:** caso → activo → Ingeniería de fiabilidad → revisión del Plan de Mantenimiento → previsión/ocurrencia → orden de trabajo → preparación/asignación → ejecución/datos reales → cierre técnico → revisión gobernada.
+**Secuencia resumida:** resumen del proyecto → búsqueda/contexto del activo → Ingeniería de fiabilidad → consulta y revisión del plan → previsión/ocurrencia → orden de trabajo → preparación/asignación → ejecución/datos reales → cierre técnico → punto de revisión humana.
+
+La correspondencia con las láminas y la secuencia visual están en el [mapa escenario-pantalla E2E-01](../screens/scenario-screen-map-e2e-01.md) y en la [secuencia visual P-101](../screens/scenario-screen-sequence-e2e-01.html).
 
 **Regla narrativa:** en P-101, el disparador temporal TIEMPO cada 21 días programa la ronda de medición. La estrategia se describe como basada en condición, pero esto no convierte la lectura en una alarma automática ni acredita una política CONDITION aprobada.
 
@@ -126,4 +128,4 @@ El paquete de datos existente permanece intacto para sus consumidores. El nuevo 
 
 Este paquete está listo para revisión funcional cuando se confirme el límite C00–C07 y que P-101 sirve como historia sintética. No autoriza a presentar como hechos una política local, aprobación corporativa o eficacia medida.
 
-**Punto de control siguiente:** revisar el mapa de relación escenario-pantalla de las 13 láminas existentes; identificar marcos faltantes/redundantes y construir la secuencia visual E2E-01 con el paquete único de datos.
+**Punto de control siguiente:** revisión funcional del recorrido y de la secuencia visual, manteniendo el paso 10 como evidencia para una decisión humana todavía abierta.
