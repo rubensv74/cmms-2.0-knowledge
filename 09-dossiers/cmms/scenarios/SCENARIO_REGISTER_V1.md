@@ -111,13 +111,13 @@ El paquete de datos existente permanece intacto para sus consumidores. El nuevo 
 
 | Fuente | Uso |
 |---|---|
-| [Functional recorrido](../../../02-functional/process-model/functional-recorrido.md) | Ruta RCM, ruta MSL y traspaso |
+| [Recorrido funcional](../../../02-functional/process-model/functional-journey.md) | Ruta RCM, ruta MSL y traspaso |
 | [Matriz Persona vs Sistema](../../../02-functional/process-model/human-system-decisions.md) | Cálculo, recomendación y decisión humana |
 | [Disparadores y supervisión por condición](../../../02-functional/process-model/triggering-condition-monitoring-contract-v0.1.md) | TIEMPO/METER/CONDITION, ocurrencia, ReleaseAt y DueAt |
 | [Work Management Discovery](../../../02-functional/process-model/work-management-discovery.md) | Recurrencia, preparación, ejecución y límite correctivo |
 | [Contrato de información de retorno de la ejecución](../../../02-functional/process-model/work-management-execution-feedback-contract-v1.0.md) | Estados de las órdenes de trabajo, datos reales, hallazgos y cierre técnico |
 | [Maintenance Standards Core Contract](../../../02-functional/process-model/maintenance-standards-core-contract-v0.1.md) | Entidades MSL y límites de adopción |
-| [Mapa de pantallas V1](../../../07-it-traspaso/05-ui/screen-map.md) | IDs de pantallas y navegación |
+| [Mapa de pantallas V1](../../../07-it-handoff/05-ui/screen-map.md) | IDs de pantallas y navegación |
 | [Paquete de caso P-101 de origen](../../../06-ui-ux/functional-lab/cases/P101/p101-case.v1.json) | Contexto pedagógico; no aprobación operativa |
 | [Centro de experiencia P-101](../../../06-ui-ux/html-prototypes/amef-rcm-experience-center/index.html) | Demo didáctica, evidencia separada |
 | [Método Scenario-to-Catálogo de pantallas](../../../00-governance/SCENARIO_TO_SCREENBOOK_METHOD_V1.md) | Proceso y puntos de control documentales |
