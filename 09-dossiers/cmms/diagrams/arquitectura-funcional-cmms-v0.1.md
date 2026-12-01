@@ -11,12 +11,12 @@ El diagrama sitúa los bloques por responsabilidad. Las dos rutas de ingeniería
 ```mermaid
 flowchart TD
     C00["C00 · Contexto del activo"]
-    RCM["C01 · Ingeniería RCM<br/>AMEF integrado en RCM"]
-    MSL["C02 · Adopción de estándares<br/>Corporativo / OEM / experiencia"]
-    PMP["C03 · Plan de Mantenimiento<br/>del Proyecto"]
+    RCM["C01 · Ingeniería RCM"]
+    MSL["C02 · Adopción de estándares"]
+    PMP["C03 · Plan de Mantenimiento del Proyecto"]
     GOV["Revisión y publicación<br/>gate humano gobernado"]
-    TRG["C04 · Disparadores y demanda<br/>previsión / ocurrencia / vencimiento"]
-    WM["C05–C07 · Gestión del Trabajo<br/>preparación / programación / ejecución / cierre"]
+    TRG["C04 · Disparadores y demanda"]
+    WM["C05–C07 · Gestión del Trabajo"]
     ACTUALS["Datos reales aceptados<br/>y hallazgos"]
     REVIEW["Revisión humana<br/>y propuesta de cambio"]
 
