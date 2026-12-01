@@ -9,7 +9,7 @@ El [catálogo de pantallas HTML](cmms-screen-set-v0.1.html) contiene 13 láminas
 
 Todos los marcos son diseños conceptuales con datos ilustrativos. No son capturas de la demo funcional, del prototipo existente ni del flujo didáctico preparado para el GC. Sus artefactos y límites ya están inventariados abajo; la selección y captura auténtica de sus estados visibles sigue pendiente para el dossier.
 
-Los labels y la interfaz están en inglés, coherentes con la decisión de producto; los pies y notas editoriales están en español. No se fija una tecnología de implementación.
+Toda la interfaz, las etiquetas y las notas del catálogo están redactadas en español de España. Se mantienen los identificadores y estados canónicos cuando deben conservarse literalmente. No se fija una tecnología de implementación.
 
 ## Activos visuales existentes: demo, prototipo y flujo didáctico
 
@@ -36,16 +36,16 @@ La documentación permite preparar el inventario y los enlaces fuente, pero el r
 
 | Lámina | Cobertura | Qué explica | Estado / límite relevante |
 |---|---|---|---|
-| 01 | OPS-01 Operations Overview | Orientación al trabajo y planes que requieren atención | Propuesta; sin indicador claves ni cifras inventadas |
+| 01 | OPS-01 Resumen de operaciones | Orientación al trabajo y a los planes que requieren atención | Propuesta; sin indicadores clave ni cifras inventadas |
 | 02 | AS-01 Registro de activos · AS-02 Ficha del activo | Búsqueda, jerarquía y contexto del activo | Vistas objetivo; no se afirma implementación |
-| 03 | AS-03 Estructura del activo · AS-04 Historial del activo | Relaciones y trazabilidad del activo | Datos y relaciones deben proceder del dominio Asset |
-| 04 | REL-01 Ingeniería de fiabilidad · WS-01…WS-09 | Ruta interna del análisis de ingeniería y decisiones RCM | Un workbench con espacios de trabajo internos; sin puntuación RCM; wizard AMEF no comprometido |
+| 03 | AS-03 Estructura del activo · AS-04 Historial del activo | Relaciones y trazabilidad del activo | Los datos y las relaciones deben proceder del dominio de activos |
+| 04 | REL-01 Ingeniería de fiabilidad · WS-01…WS-09 | Ruta interna del análisis de ingeniería y decisiones RCM | Un único espacio de trabajo con etapas internas; sin puntuación RCM; el asistente AMEF no constituye un compromiso |
 | 05 | MSL-01 Biblioteca de estándares · MSL-02 Detalle del estándar · MSL-03 Detalle del plan de trabajo | Consulta de fuentes, revisiones y preparación reutilizable | Contratos con puntos de control documentados; adopción por proyecto pendiente |
 | 06 | PMP-01 Planes de mantenimiento aprobados | Cobertura, estado y revisiones del plan | Propuesta de vista |
-| 07 | PMP-02 Plan Review · PMP-T01 Disparadores y previsión | Revisión humana del plan y explicación de previsiones | Publicación/adopción requiere contrato y punto de control; previsión de solo lectura |
+| 07 | PMP-02 Revisión del plan · PMP-T01 Disparadores y previsión | Revisión humana del plan y explicación de previsiones | Publicación/adopción requiere contrato y punto de control; previsión de solo lectura |
 | 08 | WO-01 Centro de gestión de órdenes de trabajo | Búsqueda y priorización por origen, estado y contexto | Validación entorno de ejecución pendiente; se muestran estados canónicos |
 | 09 | WO-02 Detalle de la orden de trabajo | Alcance, origen, paquete de ejecución y restricciones | PTW/LOTO permanece como frontera externa |
-| 10 | SCH-01 Scheduling Board · SCH-T01 Preparación y asignación | Backlog, preparación y asignación | Validación operativa local pendiente; la reprogramación no cambia DueAt ni plan de trabajo (Job Plan) |
+| 10 | SCH-01 Tablero de programación · SCH-T01 Preparación y asignación | Backlog, preparación y asignación | Validación operativa local pendiente; la reprogramación no cambia DueAt ni plan de trabajo (Job Plan) |
 | 11 | WO-03 Ejecución del trabajo · WO-T01 Hoja de comprobación digital | Captura de ejecución, lecturas y hallazgos | hoja de comprobación interno de ejecución; no presupone módulo autónomo ni modo offline |
 | 12 | WO-04 Cierre técnico | Revisión del información de retorno y cierre técnico | Separado del cierre financiero |
 | 13 | INV-01 Repuestos e inventario · INV-02 Detalle del repuesto | Ilustra una posible consulta y detalle de repuestos | Concepto futuro; contratos de inventario no aprobados |
