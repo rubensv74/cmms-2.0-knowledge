@@ -55,7 +55,7 @@ El paquete P-101 que acompaña a este registro es una historia sintética para e
 
 | Paso | Pantalla/vista | Acción o decisión humana | Respuesta/salida | Estado |
 |---|---|---|---|---|
-| 1 | OPS-01 / selección de caso | Abrir P-101 y reconocer el carácter demostrativo | CaseId y sesión activa | C00 propuesto; entorno de ejecución no acreditado |
+| 1 | OPS-01 → Activos | Entrar en Activos desde el resumen del proyecto | Contexto de proyecto y acceso a la búsqueda | La portada orienta; no existe una pantalla independiente de selección de caso |
 | 2 | AS-01 → AS-02 | Localizar el activo y revisar servicio, ubicación y contexto | AssetId, contexto y procedencia | Vista objetivo; paquete de datos sintética |
 | 3 | REL-01, WS-01…WS-09 | Revisar función, fallo, efecto, riesgo configurado, ramas RCM y evidencia; confirmar/devolver recomendación | MaintenanceRecommendation con sourceBasis RCM | Decisión humana; no puntuación RCM ni aprobación corporativa |
 | 4 | PMP-02 | Revisar actividad, aplicabilidad, plan de trabajo (Job Plan), recursos y política | Versión de plan del escenario | PLANNED; aprobación no real |
@@ -66,7 +66,9 @@ El paquete P-101 que acompaña a este registro es una historia sintética para e
 | 9 | WO-04 | Revisar completitud, resultado y hallazgos; cerrar técnicamente el ejemplo | WorkOrderClosure; ocurrencia pasa a FULFILLED en el caso | Cierre técnico separado del financiero |
 | 10 | REL-01 / PMP-02 | Revisar evidencia; decidir si se abre revisión | Elemento de revisión en estado OPEN hasta acordar el criterio y la autoridad | No modifica automáticamente el plan publicado |
 
-**Secuencia resumida:** caso → activo → Ingeniería de fiabilidad → revisión del Plan de Mantenimiento → previsión/ocurrencia → orden de trabajo → preparación/asignación → ejecución/datos reales → cierre técnico → revisión gobernada.
+**Secuencia resumida:** resumen del proyecto → búsqueda y contexto del activo → Ingeniería de fiabilidad → revisión del Plan de Mantenimiento → previsión/ocurrencia → orden de trabajo → preparación/asignación → ejecución/datos reales → cierre técnico → revisión gobernada.
+
+La correspondencia detallada y la secuencia visual están en el [mapa escenario-pantalla E2E-01](SCENARIO_SCREEN_MAP_E2E01_V1.md) y en la [secuencia visual P-101](SECUENCIA_VISUAL_E2E01_P101_V1.html).
 
 **Regla narrativa:** en P-101, el disparador temporal TIEMPO cada 21 días programa la ronda de medición. La estrategia se describe como basada en condición, pero esto no convierte la lectura en una alarma automática ni acredita una política CONDITION aprobada.
 
@@ -126,4 +128,4 @@ El paquete de datos existente permanece intacto para sus consumidores. El nuevo 
 
 Este paquete está listo para revisión funcional cuando se confirme el límite C00–C07 y que P-101 sirve como historia sintética. No autoriza a presentar como hechos una política local, aprobación corporativa o eficacia medida.
 
-**Punto de control siguiente:** revisar el mapa de relación escenario-pantalla de las 13 láminas existentes; identificar marcos faltantes/redundantes y construir la secuencia visual E2E-01 con el paquete único de datos.
+**Punto de control siguiente:** revisar funcionalmente el mapa y la secuencia visual E2E-01; confirmar que P-101 es un caso sintético adecuado y que las decisiones abiertas quedan visibles antes de ensamblar el dossier.
