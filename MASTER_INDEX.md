@@ -5,6 +5,8 @@
 - [Espacio de preparación del dossier CMMS 2.0](09-dossiers/cmms/README.md)
 - [Registro de escenarios CMMS de extremo a extremo](09-dossiers/cmms/scenarios/SCENARIO_REGISTER_V1.md)
 - [Paquete de datos sintéticos P-101 para E2E-01](09-dossiers/cmms/scenarios/cases/P101_SYNTHETIC_CASE_PACK_V1.json)
+- [Mapa escenario-pantalla CMMS-E2E-01](09-dossiers/cmms/scenarios/SCENARIO_SCREEN_MAP_E2E01_V1.md)
+- [Secuencia visual P-101 para E2E-01](09-dossiers/cmms/scenarios/SECUENCIA_VISUAL_E2E01_P101_V1.html)
 
 - [Conjunto de pantallas CMMS — cobertura y límites](09-dossiers/cmms/screens/README.md)
 - [Matriz de narrativa por pantalla CMMS](09-dossiers/cmms/screens/narrative-matrix.md)
