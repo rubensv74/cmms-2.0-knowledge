@@ -22,6 +22,8 @@ La existencia de un documento, mockup o prototipo no acredita por sí sola el co
 
 ## Paquete de contenidos
 
+El [guion editorial provisional](narrative/storyboard-v0.1.md) organiza la historia del dossier y deja explícitamente pendientes la audiencia y la decisión formal.
+
 ### Cuerpo principal
 
 1. **Decisión que debe facilitar el dossier CMMS:** qué se solicita, qué no se solicita y qué salida debe producir la revisión.
