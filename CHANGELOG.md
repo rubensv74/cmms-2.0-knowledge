@@ -1,4 +1,4 @@
-# Changelog
+# Registro de cambios
 
 Todos los cambios relevantes del repositorio documental se registran aquí.
 
@@ -7,7 +7,7 @@ Todos los cambios relevantes del repositorio documental se registran aquí.
 ### Primer paquete de escenarios E2E CMMS
 
 - Añadido un registro de cinco escenarios de extremo a extremo, con E2E-01 desarrollado como recorrido desde ingeniería hasta cierre técnico y revisión.
-- Añadido un paquete de datos sintéticos P-101 coherente con los contratos de triggering, Work Management y feedback; no representa datos ni aprobaciones reales.
+- Añadido un paquete de datos sintéticos P-101 coherente con los contratos de disparadores, gestión del trabajo e información de retorno; no representa datos ni aprobaciones reales.
 - Enlazados ambos artefactos desde el dossier, el índice maestro y el estado del proyecto. El fixture de origen queda intacto y no cambian gates técnicos ni funcionales.
 
 ---
@@ -17,7 +17,7 @@ Todos los cambios relevantes del repositorio documental se registran aquí.
 ### Método reutilizable de escenarios y corrección del dossier CMMS
 
 - Documentado un método general para pasar de capacidades y escenarios de extremo a extremo a secuencias trazables de pantallas, datos sintéticos y narrativa del dossier.
-- Aplicación inicial acotada a CMMS 2.0; no presupone plataforma de implementación ni modifica contratos o gates técnicos.
+- Aplicación inicial acotada a CMMS 2.0; no presupone una plataforma de implementación ni modifica contratos ni puntos de control técnicos.
 - Renombrado el espacio documental del dossier como `09-dossiers/cmms/` y actualizados sus enlaces e índice.
 
 ---
@@ -27,7 +27,7 @@ Todos los cambios relevantes del repositorio documental se registran aquí.
 ### Cierre de inventario de pantallas CMMS
 
 - Actualizado el dossier para reflejar que las fuentes demo/prototipo/flujo didáctico ya están identificadas y enlazadas; siguen pendientes sus capturas genuinas seleccionadas para publicación.
-- Reordenado el trabajo pendiente: captura y validación editorial, revisión funcional del set conceptual y decisión solicitada a la audiencia.
+- Reordenado el trabajo pendiente: captura y validación editorial, revisión funcional del conjunto conceptual y decisión que debe facilitarse a la audiencia.
 - Sin cambios a estados técnicos, contratos ni compromisos de producto.
 
 ---
