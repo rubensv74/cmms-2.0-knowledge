@@ -20,7 +20,7 @@
 - Capturas de demo, prototipo y flujo didáctico del GC siguen pendientes como selección y organización editorial dentro del dossier. No se presupone plataforma.
 - Añadido el [método reutilizable de escenarios de extremo a extremo y secuencias de pantallas](00-governance/SCENARIO_TO_SCREENBOOK_METHOD_V1.md), aplicado inicialmente al dossier CMMS.
 - Preparado el [registro CMMS de cinco escenarios E2E](09-dossiers/cmms/scenarios/SCENARIO_REGISTER_V1.md) y el [paquete sintético P-101 para E2E-01](09-dossiers/cmms/scenarios/cases/P101_SYNTHETIC_CASE_PACK_V1.json). Es material de secuencia documental: no acredita aprobaciones, política local, eficacia ni un entorno de ejecución completo.
-- Preparado el [mapa escenario-pantalla E2E-01](09-dossiers/cmms/screens/scenario-screen-map-e2e-01.md). Detecta discrepancias entre el paquete P-101 y los identificadores visibles de proyecto/activo/órdenes; el siguiente avance es normalizar esos marcos con el paquete sintético como fuente del caso. Los gates técnicos permanecen sin cambio; el próximo gate técnico continúa siendo PA-G01-RUNTIME-MIN.
+- Preparado el [mapa escenario-pantalla E2E-01](09-dossiers/cmms/screens/scenario-screen-map-e2e-01.md) y alineados los marcos del recorrido principal con el paquete sintético P-101, incluidos alias, fechas, asignación y lecturas. El siguiente avance es revisar visualmente la legibilidad y reunir capturas auténticas de la demo y del prototipo. Los puntos de control técnicos permanecen sin cambio; el próximo sigue siendo PA-G01-RUNTIME-MIN.
 - El espacio documental se denomina `09-dossiers/cmms/`; la corrección de nombre no altera los gates técnicos ni funcionales.
 - Los gates técnicos y funcionales existentes no cambian con esta preparación documental.
 
