@@ -5,7 +5,7 @@
 > **Lectura vigente:** el resumen de 2026-10-09 prevalece para *estado de gates y próximos pasos*. Los apartados cronológicos conservados más abajo son registros históricos de los momentos en que se redactaron; no deben reutilizarse como bloqueos o prioridades actuales. Las decisiones de producto se gobiernan por Product Truth y el Decision Register.
 
 
-## Preparación del dossier CMMS 2.0 — 2026-11-30
+## Preparación del dossier CMMS 2.0 — 2026-12-01
 
 - Reservado `09-dossiers/cmms/README.md` como punto de entrada para reunir evidencia, arquitectura funcional, diagramas, pantallas y materiales de ensamblaje.
 - El paquete distingue demo funcional, prototipo, flujo didáctico, capacidades planificadas y conceptos futuros. Aún no contiene narrativa final ni nuevas evidencias de implementación.
