@@ -2,6 +2,17 @@
 
 Todos los cambios relevantes del repositorio documental se registran aquí.
 
+## [1.2.3] - 2026-12-01
+
+### Alineación de las pantallas con el caso sintético P-101
+
+- Ajustados los marcos del recorrido E2E-01 para usar el proyecto «Unidad de demostración A», el activo P-101, la reserva P-102 y las referencias del paquete sintético.
+- Retiradas de la secuencia principal órdenes y planes que no pertenecían al caso; documentado WO-2041 como alias visible de DEMO-WO-P101-2041.
+- Añadidas a las pantallas las fechas, la asignación y las lecturas sintéticas del paquete. Se mantienen explícitos los límites de aprobación, umbrales y revisión de eficacia.
+- Actualizados el mapa escenario-pantalla y el registro E2E-01. No cambian los contratos ni los puntos de control técnicos.
+
+---
+
 ## [1.2.2] - 2026-12-01
 
 ### Mapa escenario-pantalla E2E-01
