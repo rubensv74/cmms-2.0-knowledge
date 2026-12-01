@@ -26,8 +26,8 @@ La secuencia usa diez pasos visibles, con retorno deliberado a Ingeniería de fi
 | 4 | Lámina 07 · PMP-02 | Revisar tarea, intervalo, recursos y versión del plan | Actividad P-101 dentro de una versión de escenario | La publicación de la historia se simula |
 | 5 | Lámina 07 · PMP-T01 | Consultar la previsión y distinguir ReleaseAt de DueAt | Ocurrencia temporal y un único siguiente trabajo | Consultar no crea por sí solo una orden |
 | 6 | Láminas 08–09 · WO-01 → WO-02 | Localizar la orden y verificar su origen y paquete | WO-2041 en PLANNING | Código visible vinculado al identificador sintético; solo una ocurrencia |
-| 7 | Lámina 10 · SCH-01 / SCH-T01 | Revisar preparación y asignar ventana | Asignación 19-oct, 09:00–10:30 | DueAt permanece intacto; readiness no está validada en un entorno real |
-| 8 | Lámina 11 · WO-03 / WO-T01 | Registrar ejecución, lecturas y horas reales | Dos observaciones y cierre de ejecución | No hay threshold; no se crea seguimiento correctivo automáticamente |
+| 7 | Lámina 10 · SCH-01 / SCH-T01 | Revisar preparación y asignar ventana | Asignación 19-oct, 09:00–10:30 | DueAt permanece intacto; preparación operativa no está validada en un entorno real |
+| 8 | Lámina 11 · WO-03 / WO-T01 | Registrar ejecución, lecturas y horas reales | Dos observaciones y cierre de ejecución | No hay umbral; no se crea seguimiento correctivo automáticamente |
 | 9 | Lámina 12 · WO-04 | Revisar y aceptar el cierre técnico del ejemplo | TECHNICALLY_CLOSED; ocurrencia FULFILLED | Simulado; separado del cierre financiero |
 | 10 | Vuelta a láminas 04 y 07 · REL-01 / PMP-02 | Revisar la evidencia y decidir si procede un nuevo análisis | Revisión de eficacia OPEN y plan sin cambios | No existe criterio local ni evidencia suficiente para declarar eficacia |
 
