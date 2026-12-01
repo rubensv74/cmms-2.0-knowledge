@@ -61,10 +61,10 @@ La documentación permite preparar el inventario y los enlaces fuente, pero el r
 
 ## Fuentes funcionales
 
-- [Mapa de pantallas V1 — propuesta de navegación y contratos](../../../07-it-traspaso/05-ui/screen-map.md)
+- [Mapa de pantallas V1 — propuesta de navegación y contratos](../../../07-it-handoff/05-ui/screen-map.md)
 - [CMMS Premium Screen Standard V1](../../../06-ui-ux/CMMS_PREMIUM_SCREEN_STANDARD_V1.md)
 - [CMMS Page Header Hierarchy V1](../../../06-ui-ux/CMMS_PAGE_HEADER_HIERARCHY_V1.md)
-- [Functional recorrido — RCM Engineering Route v1.3](../../../02-functional/process-model/functional-recorrido.md)
+- [Recorrido funcional — ruta de ingeniería RCM v1.3](../../../02-functional/process-model/functional-journey.md)
 - [Preparación del dossier CMMS](../README.md)
 
 ## Revisión antes de ensamblar
