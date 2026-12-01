@@ -10,7 +10,7 @@
 
 Este registro conecta capacidades, recorridos, datos sintéticos, decisiones humanas y pantallas candidatas. Servirá para decidir qué secuencias se prototipan para el dossier y qué afirmaciones necesitan evidencia adicional.
 
-Se cubren caso/activo, decisión de estrategia, plan del proyecto, demanda preventiva, preparación, ejecución, cierre técnico y retorno del información de retorno. Quedan fuera de esta cobertura inicial inventario, costes y facturación, una bandeja completa de solicitudes correctivas, PTW/LOTO como sistema integrado, IoT/streaming y una aplicación independiente de inspecciones.
+Se cubren el caso y el activo, la decisión de estrategia, el plan del proyecto, la demanda preventiva, la preparación, la ejecución, el cierre técnico y la información de retorno. Quedan fuera de esta cobertura inicial inventario, costes y facturación, una bandeja completa de solicitudes correctivas, PTW/LOTO como sistema integrado, IoT/streaming y una aplicación independiente de inspecciones.
 
 | Estado | Significado |
 |---|---|
@@ -28,7 +28,7 @@ El paquete P-101 que acompaña a este registro es una historia sintética para e
 |---|---|---|---|---|
 | CMMS-E2E-01 | De la ingeniería RCM a la ejecución y el aprendizaje | Caso/activo → decisión RCM → plan de escenario → siguiente ocurrencia → orden preventiva → ejecución → cierre técnico → evidencia para revisión | C00, C01, C03–C07 | PLANNED + datos sintéticos; no es un entorno de ejecución integrado. Aprobación y publicación solo se simulan en el caso didáctico. |
 | CMMS-E2E-02 | Adopción de un estándar en el plan del proyecto | Activo → fuente/versión → aplicabilidad → aceptar/adaptar/excluir con motivo → revisión del plan → traspaso al ciclo operacional | C00, C02, C03–C07 | PLANNED / OPEN. La fuente y la adopción por proyecto están pendientes; comparte el tramo operativo de E2E-01. |
-| CMMS-E2E-03 | Demanda por tiempo, contador o condición | Plan/policy → previsión → liberación/vencimiento → ocurrencia → materialización explícita de la siguiente WO | C03–C05 | Contrato TRG-G01; política/calendario/preparación local por validar. P-101 ejemplifica solo TIEMPO. |
+| CMMS-E2E-03 | Demanda por tiempo, contador o condición | Plan/política → previsión → liberación/vencimiento → ocurrencia → materialización explícita de la siguiente orden de trabajo | C03–C05 | Contrato TRG-G01; política/calendario/preparación local por validar. P-101 ejemplifica solo TIEMPO. |
 | CMMS-E2E-04 | Hallazgo con seguimiento correctivo | Ejecución → hallazgo → decisión de seguimiento → vínculo a una orden de trabajo correctiva → ejecución/cierre | C06–C07 | PARCIAL / OPEN. El vínculo entre hallazgo y orden de trabajo está modelado; la recepción, el diagnóstico, la prioridad y la autorización requieren análisis funcional. |
 | CMMS-E2E-05 | Información de retorno y revisión de eficacia | datos reales y hallazgos aceptados → evaluación acordada → propuesta de cambio → revisión gobernada | C06–C07 con retorno a C01/C03 | PLANNED / OPEN. Está definida la semántica de la información de retorno; no hay un criterio local de eficacia ni evidencias suficientes para afirmarla. |
 
@@ -40,7 +40,7 @@ El paquete P-101 que acompaña a este registro es una historia sintética para e
 | C01 · Ingeniería RCM | E2E-01, E2E-05 | recorrido y Centro de experiencia P-101; decisiones del ejemplo no ratificadas |
 | C02 · Adopción de estándares | E2E-02 | Contrato MSL; fuente/adopción de proyecto pendientes |
 | C03 · Plan del proyecto | E2E-01, E2E-02, E2E-03 | Plan versionado objetivo; autoridad de revisión/publicación pendiente |
-| C04 · Triggering y demanda | E2E-01, E2E-03 | Contrato separa previsión, ocurrencia, ReleaseAt, DueAt y WO |
+| C04 · Disparadores y demanda | E2E-01, E2E-03 | El contrato separa la previsión, ocurrencia, ReleaseAt, DueAt y WO |
 | C05 · Preparación/programación | E2E-01, E2E-03 | Contrato contrastado con referencias; calendario/capacidad/preparación local pendientes |
 | C06 · Ejecución y datos reales | E2E-01, E2E-04, E2E-05 | Contrato de información de retorno; validación operativa local pendiente |
 | C07 · Cierre técnico y revisión | E2E-01, E2E-04, E2E-05 | Cierre técnico definido; eficacia y ruta correctiva locales abiertas |
@@ -78,11 +78,11 @@ Activo → consultar fuente y versión identificables → revisar contenido/cobe
 
 **Punto de control:** no inventar una fuente para P-101. Hasta que se seleccione fuente autorizada y se cierre MSL-G03, narrar esta ruta como propuesta/pendiente.
 
-### E2E-03 — Variantes de triggering
+### E2E-03 — Variantes de disparadores
 
 | Variante | Entrada necesaria | Resultado que se debe explicar | Límite |
 |---|---|---|---|
-| TIEMPO | Intervalo, ancla y recurrence basis | Previsión y siguiente ocurrencia temporal | Calendario y release horizon locales pendientes |
+| TIEMPO | Intervalo, ancla y base de recurrencia | Previsión y siguiente ocurrencia temporal | Calendario y horizonte de liberación local pendiente |
 | METER | MeasurementPoint COUNTER, baseline y delta | Ocurrencia al cumplirse delta de uso | Punto, baseline y lectura local por ratificar |
 | CONDITION | Punto de medición GAUGE, operador, unidad y umbral | Evaluación según la política | Umbrales, restablecimiento/histéresis y origen de las señales pendientes |
 | COMPOSITE | Reglas y operador ANY/ALL | Qué regla hace accionable la ocurrencia | ALL y semántica compuesta requieren validación |
@@ -91,7 +91,7 @@ No se utiliza en P-101 un valor ficticio como threshold de alarma ni se afirma c
 
 ### E2E-04 — Hallazgo correctivo
 
-El contrato de execution información de retorno permite relacionar un finding con una WO de seguimiento. No se mostrará como proceso cerrado hasta definir registro/autorización de necesidad, diagnóstico, prioridad y datos mínimos para crear la orden.
+El contrato de ejecución e información de retorno permite relacionar un hallazgo con una orden de trabajo de seguimiento. No se mostrará como proceso cerrado hasta definir registro/autorización de necesidad, diagnóstico, prioridad y datos mínimos para crear la orden.
 
 ### E2E-05 — Eficacia
 
@@ -116,7 +116,7 @@ El paquete de datos existente permanece intacto para sus consumidores. El nuevo 
 | [Disparadores y supervisión por condición](../../../02-functional/process-model/triggering-condition-monitoring-contract-v0.1.md) | TIEMPO/METER/CONDITION, ocurrencia, ReleaseAt y DueAt |
 | [Work Management Discovery](../../../02-functional/process-model/work-management-discovery.md) | Recurrencia, preparación, ejecución y límite correctivo |
 | [Contrato de información de retorno de la ejecución](../../../02-functional/process-model/work-management-execution-feedback-contract-v1.0.md) | Estados de las órdenes de trabajo, datos reales, hallazgos y cierre técnico |
-| [Maintenance Standards Core Contract](../../../02-functional/process-model/maintenance-standards-core-contract-v0.1.md) | Entidades MSL y límites de adopción |
+| [Contrato base de estándares de mantenimiento](../../../02-functional/process-model/maintenance-standards-core-contract-v0.1.md) | Entidades MSL y límites de adopción |
 | [Mapa de pantallas V1](../../../07-it-handoff/05-ui/screen-map.md) | IDs de pantallas y navegación |
 | [Paquete de caso P-101 de origen](../../../06-ui-ux/functional-lab/cases/P101/p101-case.v1.json) | Contexto pedagógico; no aprobación operativa |
 | [Centro de experiencia P-101](../../../06-ui-ux/html-prototypes/amef-rcm-experience-center/index.html) | Demo didáctica, evidencia separada |
