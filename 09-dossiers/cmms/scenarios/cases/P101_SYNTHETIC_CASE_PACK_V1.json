@@ -5,7 +5,7 @@
   "scenarioId": "CMMS-E2E-01",
   "packageStatus": "SYNTHETIC_DEMO_ONLY",
   "sourceFixture": "06-ui-ux/functional-lab/cases/P101/p101-case.v1.json@1.1.0",
-  "disclaimer": "All records, decisions, dates, readings, statuses and approvals in this package are synthetic story data for the CMMS dossier screen sequence. They do not represent approved instructions, operational records, real asset measurements, or a validated CMMS runtime.",
+  "disclaimer": "Todos los registros, decisiones, fechas, lecturas, estados y aprobaciones de este paquete son datos narrativos sintéticos para la secuencia de pantallas del dossier CMMS. No representan instrucciones aprobadas, registros operativos, mediciones reales del activo ni un entorno CMMS validado.",
   "timezone": "Europe/Madrid",
   "scenarioWindow": {
     "planScenarioPublishedAt": "2026-10-01T08:00:00+02:00",
@@ -22,9 +22,9 @@
   "asset": {
     "assetId": "DEMO-ASSET-P101",
     "assetCode": "P-101",
-    "assetName": "Cooling Water Centrifugal Pump",
-    "project": "Demo Unit A",
-    "service": "Transfer cooling water to exchanger E-201",
+    "assetName": "Bomba centrífuga de agua de refrigeración",
+    "project": "Unidad de demostración A",
+    "service": "Transferir agua de refrigeración al intercambiador E-201",
     "duty": {
       "flow": 120,
       "flowUnit": "m3/h",
@@ -33,25 +33,25 @@
     },
     "redundancy": {
       "standbyAssetCode": "P-102",
-      "description": "Standby pump; synthetic context"
+      "description": "Bomba de reserva; contexto sintético"
     },
-    "boundary": "Suction flange through discharge flange, including motor M-101, coupling and guards",
+    "boundary": "Desde la brida de aspiración hasta la de descarga; incluye el motor M-101, el acoplamiento y las protecciones.",
     "provenanceStatus": "SYNTHETIC_CONTEXT_DERIVED_FROM_P101_CASE"
   },
   "engineering": {
     "caseReviewId": "DEMO-REL-P101-R01",
     "modeOfFailureFocus": {
       "code": "FM-03",
-      "label": "Bearing degradation"
+      "label": "Degradación del rodamiento"
     },
     "failureEffect": {
-      "local": "Progressive vibration and bearing temperature increase",
-      "system": "Mechanical instability may affect seal and coupling",
-      "operational": "Reduced capacity and possible unplanned loss of P-101"
+      "local": "Aumento progresivo de la vibración y de la temperatura del rodamiento",
+      "system": "La inestabilidad mecánica puede afectar al sello y al acoplamiento",
+      "operational": "Reducción de capacidad y posible pérdida imprevista de P-101"
     },
     "evidenceReferences": [
       {
-        "label": "Datasheet",
+        "label": "Ficha técnica",
         "status": "ILLUSTRATIVE_REFERENCE_ONLY"
       },
       {
@@ -59,15 +59,15 @@
         "status": "ILLUSTRATIVE_REFERENCE_ONLY"
       },
       {
-        "label": "Work order history",
+        "label": "Historial de órdenes de trabajo",
         "status": "SYNTHETIC_REFERENCE_ONLY"
       },
       {
-        "label": "O&M manual",
+        "label": "Manual de operación y mantenimiento",
         "status": "ILLUSTRATIVE_REFERENCE_ONLY"
       },
       {
-        "label": "Operations interview",
+        "label": "Entrevista con Operaciones",
         "status": "SYNTHETIC_REFERENCE_ONLY"
       }
     ],
@@ -78,18 +78,18 @@
       "matrix": null
     },
     "rcmRecommendation": {
-      "strategy": "Condition-based maintenance",
+      "strategy": "Mantenimiento basado en condición",
       "status": "ILLUSTRATIVE_NOT_APPROVED",
       "decisionAuthorityPlaceholder": [
-        "Reliability",
-        "Maintenance",
-        "Operations"
+        "Fiabilidad",
+        "Mantenimiento",
+        "Operaciones"
       ],
-      "decisionMethod": "Explainable RCM decision branches; no cumulative RCM score",
+      "decisionMethod": "Ramas de decisión RCM explicables; no se calcula una puntuación RCM acumulada",
       "pfIntervalDays": 45,
       "responseWindowDays": 14,
       "activityIntervalDays": 21,
-      "rationale": "Synthetic example: the measurement task interval is shorter than the illustrative P-F interval minus the response window. Values and local rule require validation."
+      "rationale": "Ejemplo sintético: el intervalo de la tarea de medición es menor que el intervalo P-F ilustrativo menos el tiempo de respuesta. Los valores y la regla local requieren validación."
     }
   },
   "maintenancePlan": {
@@ -101,34 +101,34 @@
     "sourceBasis": "RCM",
     "activity": {
       "activityId": "DEMO-MA-P101-VIB-001",
-      "description": "Record overall vibration, spectrum and bearing temperature",
+      "description": "Registrar la vibración global, el espectro y la temperatura del rodamiento",
       "interval": {
         "value": 21,
         "unit": "DAY"
       },
       "jobPlanRevisionId": "DEMO-JP-P101-VIB-R01",
       "scope": [
-        "P-101 pump",
-        "M-101 motor",
-        "CPL-101 coupling"
+        "Bomba P-101",
+        "Motor M-101",
+        "Acoplamiento CPL-101"
       ],
       "resourceRequirements": {
-        "craft": "Predictive maintenance technician",
+        "craft": "Técnico/a de mantenimiento predictivo",
         "crewSize": 1,
         "plannedLaborHours": 1.2,
         "tools": [
-          "Vibration analyzer",
-          "Infrared thermometer",
-          "Marked measurement points"
+          "Analizador de vibraciones",
+          "Termómetro infrarrojo",
+          "Puntos de medición señalizados"
         ]
       },
       "conditionThresholdPolicy": null,
-      "thresholdNote": "No vibration or temperature action threshold is asserted in this pack."
+      "thresholdNote": "Este paquete no establece umbrales de actuación para vibración o temperatura."
     },
     "governance": {
-      "reviewerRolePlaceholder": "Reliability / Maintenance / Operations authority to be confirmed",
+      "reviewerRolePlaceholder": "Autoridad de Fiabilidad, Mantenimiento y Operaciones pendiente de confirmar",
       "reviewerNames": [],
-      "simulatedScenarioDecision": "Published within the illustrative story only",
+      "simulatedScenarioDecision": "Publicado únicamente dentro del relato ilustrativo",
       "localApprovalStatus": "OPEN",
       "publishedMasterMutation": false
     }
@@ -205,11 +205,11 @@
     "readiness": {
       "status": "READY_FOR_SCENARIO",
       "checks": {
-        "materials": "Not required for measurement task in this story",
-        "tools": "Vibration analyzer and IR thermometer listed as available for scenario",
-        "personnel": "One technician assigned for scenario",
-        "operationalWindow": "Illustrative day shift",
-        "permitBoundary": "No PTW/LOTO system modeled; operating procedure remains external"
+        "materials": "No se requiere para la tarea de medición de este relato",
+        "tools": "El analizador de vibraciones y el termómetro infrarrojo constan como disponibles para el escenario",
+        "personnel": "Un técnico asignado al escenario",
+        "operationalWindow": "Turno diurno ilustrativo",
+        "permitBoundary": "No se modela un sistema PTW/LOTO; el procedimiento operativo queda fuera de este alcance"
       }
     },
     "execution": {
@@ -221,13 +221,13 @@
       "actualLaborHours": 1.25,
       "readings": [
         {
-          "measurementPoint": "DE bearing vibration overall",
+          "measurementPoint": "Vibración global del rodamiento del lado acoplado (DE)",
           "value": 4.8,
           "unit": "mm/s",
           "status": "SYNTHETIC_OBSERVATION_NO_GOVERNED_THRESHOLD"
         },
         {
-          "measurementPoint": "DE bearing temperature",
+          "measurementPoint": "Temperatura del rodamiento del lado acoplado (DE)",
           "value": 58,
           "unit": "degC",
           "status": "SYNTHETIC_OBSERVATION_NO_GOVERNED_THRESHOLD"
@@ -235,16 +235,16 @@
       ],
       "findings": [],
       "attachments": [],
-      "humanInterpretation": "No follow-up finding is raised in this illustrative run. This is not a configured acceptance rule."
+      "humanInterpretation": "En este recorrido ilustrativo no se genera ningún hallazgo de seguimiento. Esto no constituye una regla de aceptación configurada."
     },
     "technicalClosure": {
       "closureId": "DEMO-WOC-P101-2041",
       "decision": "ACCEPTED_IN_SCENARIO_ONLY",
       "validatedChecks": [
-        "Execution result present",
-        "Actual start/finish ordered",
-        "Required responses complete for this example",
-        "No unresolved follow-up finding in this example"
+        "Resultado de ejecución registrado",
+        "Horas reales de inicio y fin coherentes",
+        "Respuestas requeridas completas para este ejemplo",
+        "No hay hallazgos de seguimiento pendientes en este ejemplo"
       ],
       "financialClosure": "OUT_OF_SCOPE"
     }
@@ -253,33 +253,33 @@
     "occurrenceStateAfterAcceptedTechnicalClosure": "FULFILLED",
     "lastCompletionAt": "2026-10-19T10:20:00+02:00",
     "nextForecastAt": "2026-11-12T00:00:00+01:00",
-    "note": "Next forecast follows the illustrative fixed anchor; actual local policy and calendar remain open."
+    "note": "La siguiente previsión sigue el anclaje fijo ilustrativo; la política y el calendario locales reales siguen pendientes."
   },
   "effectivenessReview": {
     "reviewId": "DEMO-REVIEW-P101-001",
     "status": "OPEN",
     "availableEvidence": [
-      "One synthetic execution record",
-      "Two synthetic measurement readings",
-      "Illustrative plan revision"
+      "Un registro de ejecución sintético",
+      "Dos lecturas de medición sintéticas",
+      "Revisión ilustrativa del plan"
     ],
     "notAvailable": [
-      "Validated risk profile",
-      "Real operating trend history",
-      "Approved threshold/action policy",
-      "Agreed local effectiveness criteria"
+      "Perfil de riesgo validado",
+      "Historial real de tendencias operativas",
+      "Política aprobada de umbrales y actuaciones",
+      "Criterios locales de eficacia acordados"
     ],
-    "systemOutput": "Evidence pack prepared for human review",
+    "systemOutput": "Paquete de evidencias preparado para revisión humana",
     "humanDecision": null,
     "planMutation": "NONE",
-    "note": "No efficacy, cost reduction, reliability improvement or approved interval change is claimed."
+    "note": "No se afirma eficacia, reducción de costes, mejora de fiabilidad ni cambio aprobado de intervalo."
   },
   "constraints": [
-    "No persistent corporate records are created.",
-    "No real approval, threshold, risk score, KPI, actual failure, cost or savings is represented.",
-    "The time recurrence schedules the measurement activity; it is not a condition alarm policy.",
-    "A recorded measurement does not automatically create corrective work.",
-    "Corrective diagnosis/intake is not demonstrated in this E2E-01 package.",
-    "UI labels in CMMS screen concepts remain English; this fixture is documentation data."
+    "No se crean registros corporativos persistentes.",
+    "No se representa ninguna aprobación real, umbral, puntuación de riesgo, KPI, fallo real, coste ni ahorro.",
+    "La recurrencia temporal programa la actividad de medición; no es una política de alarma por condición.",
+    "Una medición registrada no genera automáticamente trabajo correctivo.",
+    "Este paquete E2E-01 no demuestra el diagnóstico ni la recepción de trabajo correctivo.",
+    "Las etiquetas de interfaz de los conceptos de pantalla CMMS también están en español; este paquete es material documental."
   ]
 }
