@@ -2,6 +2,16 @@
 
 Todos los cambios relevantes del repositorio documental se registran aquí.
 
+## [1.2.2] - 2026-12-01
+
+### Mapa escenario-pantalla E2E-01
+
+- Añadido el mapa de correspondencia entre los diez pasos del escenario CMMS-E2E-01, las láminas existentes y el paquete sintético P-101.
+- Identificadas discrepancias entre proyecto, activo y órdenes mostrados en el catálogo, además del límite del paso de revisión de eficacia.
+- Vinculado el mapa desde el dossier, el índice de pantallas y el índice maestro. No se modifican contratos ni gates técnicos.
+
+---
+
 ## [1.2.1] - 2026-11-30
 
 ### Primer paquete de escenarios E2E CMMS
