@@ -4,6 +4,16 @@ Todos los cambios relevantes del repositorio documental se registran aquí.
 
 ## [1.2.5] - 2026-12-01
 
+### Revisión visual y contraste de coherencia de E2E-01
+
+- Contrastados los diez pasos con el registro del escenario y el paquete sintético P-101: alias, secuencia temporal, estados, lecturas y límites.
+- Inspeccionada en navegador de escritorio la portada y los pasos 4, 7 y 10; corregido el diseño del pie final para que sus enlaces no queden comprimidos.
+- La revisión funcional formal, la lectura móvil/tablet, la salida impresa y las capturas auténticas siguen pendientes. No cambian contratos ni gates técnicos.
+
+---
+
+## [1.2.5] - 2026-12-01
+
 ### Diagramas funcionales para el dossier CMMS
 
 - Añadidos un mapa funcional por bloques y cuatro secuencias: ingeniería a plan, plan a ejecución, hallazgo a seguimiento correctivo y datos reales a revisión de eficacia.
