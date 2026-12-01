@@ -7,7 +7,7 @@
 
 El [catálogo de pantallas HTML](cmms-screen-set-v0.1.html) contiene 13 láminas y 20 marcos de interfaz representativos; la [matriz de narrativa por pantalla](narrative-matrix.md) conecta tarea, explicación, decisión humana, salida, evidencia y madurez; el [mapa escenario-pantalla E2E-01](scenario-screen-map-e2e-01.md) detecta discrepancias antes de preparar la secuencia final. Agrupa pantallas relacionadas para explicar el recorrido sin convertir cada pestaña, panel lateral o espacio de trabajo en una entrada del menú.
 
-Todos los marcos son diseños conceptuales con datos ilustrativos. No son capturas de la demo funcional, del prototipo existente ni del flujo didáctico preparado para el GC. Sus artefactos y límites ya están inventariados abajo; la selección y captura auténtica de sus estados visibles sigue pendiente para el dossier.
+Los marcos siguen siendo diseños conceptuales, no capturas de la demo funcional, del prototipo ni del flujo didáctico para el GC. En las láminas del recorrido E2E-01, los datos se han alineado con el [paquete sintético P-101](../scenarios/cases/P101_SYNTHETIC_CASE_PACK_V1.json); WO-2041 es el alias visible de DEMO-WO-P101-2041. El [mapa escenario-pantalla](scenario-screen-map-e2e-01.md) documenta la correspondencia y sus límites. La selección de capturas auténticas sigue pendiente.
 
 Toda la interfaz, las etiquetas y las notas del catálogo están redactadas en español de España. Se mantienen los identificadores y estados canónicos cuando deben conservarse literalmente. No se fija una tecnología de implementación.
 
