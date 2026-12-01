@@ -2,6 +2,16 @@
 
 Todos los cambios relevantes del repositorio documental se registran aquí.
 
+## [1.2.4] - 2026-12-01
+
+### Secuencia visual del escenario E2E-01
+
+- Añadida una secuencia HTML de diez pasos y 14 marcos conceptuales reutilizados del catálogo, con acción, salida y límites de cada paso.
+- Alineados mapa, registro, paquete sintético, matriz narrativa, índice de pantallas e índice maestro con la nueva secuencia.
+- La revisión funcional y la inspección de renderizado siguen pendientes; las capturas auténticas no se sustituyen. No cambian contratos ni gates técnicos.
+
+---
+
 ## [1.2.3] - 2026-12-01
 
 ### Alineación de las pantallas con el caso sintético P-101
