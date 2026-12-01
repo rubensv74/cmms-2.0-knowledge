@@ -6,6 +6,8 @@
 
 ## Cómo enlaza la evidencia existente con la experiencia objetivo
 
+Para la historia sintética P-101, consultar el [mapa escenario-pantalla CMMS-E2E-01](../scenarios/SCENARIO_SCREEN_MAP_E2E01_V1.md) y su [secuencia visual](../scenarios/SECUENCIA_VISUAL_E2E01_P101_V1.html). El orden de esas vistas documenta una ruta concreta y no convierte el catálogo en una navegación aprobada.
+
 | Material de origen | Recorrido / vistas | Relación con el mapa de pantallas objetivo | Etiqueta que debe usar el dossier |
 |---|---|---|---|
 | AMEF–RCM Centro de experiencia P-101 | 28 etapas agrupadas en cinco bloques | Explica el método que da contexto a AS-02, REL-01 y su traspaso conceptual a PMP-02; información de retorno futuro se conecta con WO-04 y revisión | **Demo funcional y didáctica — caso realista, no decisión corporativa** |
