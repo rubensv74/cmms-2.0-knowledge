@@ -44,7 +44,7 @@ La secuencia usa diez pasos visibles, con retorno deliberado a Ingeniería de fi
 | 07 | PMP-02 Revisión / PMP-T01 Previsión | Usar y volver a usar | Revisión del plan, consulta temporal y revisión final |
 | 08 | WO-01 Centro de órdenes | Usar | Encontrar la única orden materializada del caso |
 | 09 | WO-02 Detalle de orden | Usar | Verificar procedencia, activo y paquete de ejecución |
-| 10 | SCH-01 / SCH-T01 Programación y preparación | Usar | Asignar ventana y mostrar readiness como separado del vencimiento |
+| 10 | SCH-01 / SCH-T01 Programación y preparación | Usar | Asignar ventana y mostrar preparación como concepto separado del vencimiento |
 | 11 | WO-03 / WO-T01 Ejecución | Usar | Registrar resultados, lecturas y datos reales |
 | 12 | WO-04 Cierre técnico | Usar | Aceptar la completitud sin implicar cierre financiero |
 | 13 | INV-01 / INV-02 Inventario | Excluir | Marcado como concepto futuro y no necesario para la orden de medición |
@@ -67,9 +67,9 @@ La secuencia visual adapta las pantallas seleccionadas al [paquete sintético](c
 | Hueco | Tratamiento en esta secuencia | Qué hará falta para cerrarlo |
 |---|---|---|
 | Autoridad y contrato de publicación del plan | Marcar la publicación como simulada | Confirmar autoridad, criterios y evidencia de aprobación |
-| Interpretación de lecturas | Mostrar valores sin alerta ni color de normalidad | Aprobar threshold, unidades, reset/histéresis y regla local |
+| Interpretación de lecturas | Mostrar valores sin alerta ni color de normalidad | Aprobar umbral, unidades, restablecimiento, histéresis y regla local |
 | Revisión de eficacia | Reutilizar REL-01/WS-09 y PMP-02 con estado OPEN; no añadir vista | Definir baseline, criterio, autoridad y estado mínimo antes de diseñar una vista específica |
-| Captura auténtica de la demo/prototipo | Mantenerla separada del screenbook conceptual | Extraerla y registrarla con el plan de capturas; la secuencia visual no la sustituye |
+| Captura auténtica de la demo/prototipo | Mantenerla separada del catálogo conceptual | Extraerla y registrarla con el plan de capturas; la secuencia visual no la sustituye |
 
 ## Criterios de aceptación del artefacto
 
