@@ -2,6 +2,17 @@
 
 Todos los cambios relevantes del repositorio documental se registran aquí.
 
+## [1.2.9] - 2026-12-01
+
+### Fichas de pantalla para el dossier CMMS
+
+- Añadidas fichas editoriales para las 13 láminas y 20 marcos, con tarea, datos de entrada, revisión/acciones, resultado esperado, siguiente paso, madurez, evidencia y límites.
+- Adaptada la estructura de lectura del dossier AssetPlan sin trasladar sus decisiones ni su dominio funcional.
+- Enlazadas las fichas desde el índice del dossier, el storyboard y la matriz narrativa.
+- Conservadas como pendientes la revisión funcional, las capturas auténticas, las decisiones locales de autoridad y la validación en entorno de ejecución.
+
+---
+
 ## [1.2.8] - 2026-12-01
 
 ### Guion editorial del dossier CMMS
