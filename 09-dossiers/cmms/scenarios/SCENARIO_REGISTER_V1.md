@@ -26,11 +26,11 @@ El paquete P-101 que acompaña a este registro es una historia sintética para e
 
 | ID | Escenario | Inicio → resultado | Cobertura | Madurez y límite |
 |---|---|---|---|---|
-| CMMS-E2E-01 | Ingeniería RCM a ejecución y aprendizaje | Caso/activo → decisión RCM → plan de escenario → siguiente ocurrencia → orden preventiva → ejecución → cierre técnico → evidencia para revisión | C00, C01, C03–C07 | PLANNED + datos sintéticos; no es un entorno de ejecución integrado. Aprobación y publicación solo se simulan en el caso didáctico. |
-| CMMS-E2E-02 | Adopción de estándar al plan del proyecto | Activo → fuente/version → aplicabilidad → aceptar/adaptar/excluir con motivo → revisión del plan → traspaso al ciclo operacional | C00, C02, C03–C07 | PLANNED / OPEN. La fuente y la adopción por proyecto están pendientes; comparte el tramo operativo de E2E-01. |
+| CMMS-E2E-01 | De la ingeniería RCM a la ejecución y el aprendizaje | Caso/activo → decisión RCM → plan de escenario → siguiente ocurrencia → orden preventiva → ejecución → cierre técnico → evidencia para revisión | C00, C01, C03–C07 | PLANNED + datos sintéticos; no es un entorno de ejecución integrado. Aprobación y publicación solo se simulan en el caso didáctico. |
+| CMMS-E2E-02 | Adopción de un estándar en el plan del proyecto | Activo → fuente/versión → aplicabilidad → aceptar/adaptar/excluir con motivo → revisión del plan → traspaso al ciclo operacional | C00, C02, C03–C07 | PLANNED / OPEN. La fuente y la adopción por proyecto están pendientes; comparte el tramo operativo de E2E-01. |
 | CMMS-E2E-03 | Demanda por tiempo, contador o condición | Plan/policy → previsión → liberación/vencimiento → ocurrencia → materialización explícita de la siguiente WO | C03–C05 | Contrato TRG-G01; política/calendario/preparación local por validar. P-101 ejemplifica solo TIEMPO. |
-| CMMS-E2E-04 | Hallazgo con seguimiento correctivo | Ejecución → finding → decisión de seguimiento → vínculo a WO correctiva → ejecución/cierre | C06–C07 | PARCIAL / OPEN. El vínculo finding–WorkOrder está modelado; intake, diagnóstico, prioridad y autorización requieren discovery. |
-| CMMS-E2E-05 | Información de retorno y revisión de eficacia | datos reales/hallazgos aceptados → evaluación acordada → propuesta de cambio → revisión gobernada | C06–C07 con retorno a C01/C03 | PLANNED / OPEN. Está definida la semántica de la información de retorno; no hay un criterio local de eficacia ni evidencias suficientes para afirmarla. |
+| CMMS-E2E-04 | Hallazgo con seguimiento correctivo | Ejecución → hallazgo → decisión de seguimiento → vínculo a una orden de trabajo correctiva → ejecución/cierre | C06–C07 | PARCIAL / OPEN. El vínculo entre hallazgo y orden de trabajo está modelado; la recepción, el diagnóstico, la prioridad y la autorización requieren análisis funcional. |
+| CMMS-E2E-05 | Información de retorno y revisión de eficacia | datos reales y hallazgos aceptados → evaluación acordada → propuesta de cambio → revisión gobernada | C06–C07 con retorno a C01/C03 | PLANNED / OPEN. Está definida la semántica de la información de retorno; no hay un criterio local de eficacia ni evidencias suficientes para afirmarla. |
 
 ### Cobertura por capacidad
 
@@ -68,7 +68,7 @@ El paquete P-101 que acompaña a este registro es una historia sintética para e
 
 **Secuencia resumida:** caso → activo → Ingeniería de fiabilidad → revisión del Plan de Mantenimiento → previsión/ocurrencia → orden de trabajo → preparación/asignación → ejecución/datos reales → cierre técnico → revisión gobernada.
 
-**Regla narrativa:** en P-101, el trigger TIEMPO cada 21 días programa la ronda de medición. La estrategia se describe como basada en condición, pero esto no convierte la lectura en alarma automática ni acredita una policy CONDITION aprobada.
+**Regla narrativa:** en P-101, el disparador temporal TIEMPO cada 21 días programa la ronda de medición. La estrategia se describe como basada en condición, pero esto no convierte la lectura en una alarma automática ni acredita una política CONDITION aprobada.
 
 ## 4. Rutas alternativas y abiertas
 
@@ -84,7 +84,7 @@ Activo → consultar fuente y versión identificables → revisar contenido/cobe
 |---|---|---|---|
 | TIEMPO | Intervalo, ancla y recurrence basis | Previsión y siguiente ocurrencia temporal | Calendario y release horizon locales pendientes |
 | METER | MeasurementPoint COUNTER, baseline y delta | Ocurrencia al cumplirse delta de uso | Punto, baseline y lectura local por ratificar |
-| CONDITION | MeasurementPoint GAUGE, operador, unidad y threshold | Evaluación según policy | Umbrales, reset/hysteresis y origen de señales pendientes |
+| CONDITION | Punto de medición GAUGE, operador, unidad y umbral | Evaluación según la política | Umbrales, restablecimiento/histéresis y origen de las señales pendientes |
 | COMPOSITE | Reglas y operador ANY/ALL | Qué regla hace accionable la ocurrencia | ALL y semántica compuesta requieren validación |
 
 No se utiliza en P-101 un valor ficticio como threshold de alarma ni se afirma conexión IoT.
@@ -113,12 +113,12 @@ El paquete de datos existente permanece intacto para sus consumidores. El nuevo 
 |---|---|
 | [Functional recorrido](../../../02-functional/process-model/functional-recorrido.md) | Ruta RCM, ruta MSL y traspaso |
 | [Matriz Persona vs Sistema](../../../02-functional/process-model/human-system-decisions.md) | Cálculo, recomendación y decisión humana |
-| [Triggering & Condition Monitoring](../../../02-functional/process-model/triggering-condition-monitoring-contract-v0.1.md) | TIEMPO/METER/CONDITION, ocurrencia, ReleaseAt y DueAt |
+| [Disparadores y supervisión por condición](../../../02-functional/process-model/triggering-condition-monitoring-contract-v0.1.md) | TIEMPO/METER/CONDITION, ocurrencia, ReleaseAt y DueAt |
 | [Work Management Discovery](../../../02-functional/process-model/work-management-discovery.md) | Recurrencia, preparación, ejecución y límite correctivo |
-| [Execution Feedback Contract](../../../02-functional/process-model/work-management-execution-feedback-contract-v1.0.md) | Estados de las órdenes de trabajo, datos reales, hallazgos y cierre técnico |
+| [Contrato de información de retorno de la ejecución](../../../02-functional/process-model/work-management-execution-feedback-contract-v1.0.md) | Estados de las órdenes de trabajo, datos reales, hallazgos y cierre técnico |
 | [Maintenance Standards Core Contract](../../../02-functional/process-model/maintenance-standards-core-contract-v0.1.md) | Entidades MSL y límites de adopción |
 | [Mapa de pantallas V1](../../../07-it-traspaso/05-ui/screen-map.md) | IDs de pantallas y navegación |
-| [Fixture P-101 de origen](../../../06-ui-ux/functional-lab/cases/P101/p101-case.v1.json) | Contexto pedagógico; no aprobación operativa |
+| [Paquete de caso P-101 de origen](../../../06-ui-ux/functional-lab/cases/P101/p101-case.v1.json) | Contexto pedagógico; no aprobación operativa |
 | [Centro de experiencia P-101](../../../06-ui-ux/html-prototypes/amef-rcm-experience-center/index.html) | Demo didáctica, evidencia separada |
 | [Método Scenario-to-Catálogo de pantallas](../../../00-governance/SCENARIO_TO_SCREENBOOK_METHOD_V1.md) | Proceso y puntos de control documentales |
 
