@@ -1,7 +1,7 @@
 # Mapa escenario-pantalla E2E-01 — CMMS 2.0
 
-**Versión:** 0.3 · 1 de diciembre de 2026  
-**Estado:** coherencia documental contrastada con el registro y P-101; renderizado de escritorio revisado. Pendientes: revisión funcional formal, adaptación responsive/impresión y capturas auténticas.  
+**Versión:** 0.4 · 1 de diciembre de 2026  
+**Estado:** coherencia documental contrastada con el registro y P-101; renderizado de escritorio revisado. Pendientes: revisión funcional formal, impresión y capturas auténticas.  
 **Propósito:** comprobar que el recorrido CMMS-E2E-01 puede explicarse con el catálogo visual existente y un único paquete sintético P-101.
 
 ## Fuentes de referencia
@@ -49,7 +49,7 @@ Este mapa separa:
 
 ## Controles pendientes antes de ensamblar el dossier
 
-- **Revisión visual:** inspeccionados en navegador de escritorio la portada y los pasos 4, 7 y 10. Se detectó y corrigió el pie final, cuyos enlaces quedaban apretados. La lectura en móvil/tablet y la salida impresa siguen pendientes.
+- **Revisión visual:** inspeccionados en navegador de escritorio la portada y los pasos 4, 7 y 10. Se detectó y corrigió el pie final, cuyos enlaces quedaban apretados. La salida impresa sigue pendiente.
 - **Coherencia documental:** contrastados orden, alias, fechas, estados, vencimiento, lecturas y límites con el registro E2E-01 y el paquete sintético. La publicación y el cierre siguen simulados; la aprobación local está OPEN y la revisión de eficacia no tiene criterio aprobado.
 - **Capturas auténticas:** las capturas del Centro de experiencia y del Prototipo 04 siguen pendientes. Este mapa no las sustituye; deben recogerse según el [plan de capturas](capture-plan.md).
 - **Revisión de eficacia:** mantener DEMO-REVIEW-P101-001 en estado OPEN. El paquete contiene evidencia sintética para revisión humana, pero no define criterio local, cálculo de eficacia ni modificación del plan publicado.
@@ -57,7 +57,7 @@ Este mapa separa:
 ## Siguiente punto de control
 
 1. Revisar funcionalmente el recorrido con la persona responsable, manteniendo explícito que la aprobación del plan y la revisión de eficacia no están cerradas.
-2. Comprobar la secuencia en móvil/tablet y en la salida impresa del dossier.
+2. Comprobar la salida impresa del dossier.
 3. Recoger por separado las capturas auténticas del Centro de experiencia P-101 y del Prototipo 04.
 4. Mantener el paso 10 como revisión humana abierta hasta acordar baseline, criterio y autoridad de eficacia.
 
