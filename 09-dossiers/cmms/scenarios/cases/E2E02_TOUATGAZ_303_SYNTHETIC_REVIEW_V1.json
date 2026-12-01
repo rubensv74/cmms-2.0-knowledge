@@ -1,0 +1,57 @@
+{
+  "fixtureId": "CMMS-SYNTH-E2E02-303-KJ-003A",
+  "fixtureVersion": "1.0.0",
+  "scenarioId": "CMMS-E2E-02",
+  "packageStatus": "SYNTHETIC_DECISION_PATH_WITH_REAL_SOURCE_EVIDENCE",
+  "sourceDocument": "02-functional/process-model/maintenance-standards-source-normalization-2026-10-08.md",
+  "disclaimer": "La identidad del Job Plan, el equipo de origen, las operaciones y los recursos citados proceden de la normalización documentada de fuentes TouatGaz. El proyecto de destino, la revisión de aplicabilidad, la interacción y la decisión de devolución son una secuencia didáctica sintética. No se crea una versión corporativa ni una adopción real.",
+  "sourceEvidence": {
+    "sourceUnit": "303",
+    "assetTag": "303-KJ-003A",
+    "sourceJobPlanCode": "303-KJ-003A-MO-6",
+    "sourceJobPlanTitle": "Compressor Functional Verification",
+    "sourceRevision": "No identificada en la evidencia normalizada",
+    "sourceDocument": "APPENDIX 33 07-Job Plan COMPRESSORS.xlsx",
+    "plannedTotalDurationHours": 24,
+    "operationsObserved": [
+      "Inspección visual y observación del funcionamiento",
+      "Comprobación de parámetros anómalos, ruido y vibración",
+      "Registro de datos de funcionamiento y lecturas",
+      "Comprobación de vibración y calentamiento de cojinetes con medidor de vibraciones y termómetro infrarrojo",
+      "Comprobaciones funcionales de válvulas de cambio",
+      "Limpieza exterior",
+      "Registro del informe de actividad en CMMS"
+    ],
+    "resourcesObserved": [
+      {"name": "Maintenance Machinery", "quantity": 2},
+      {"name": "Operation", "quantity": 2}
+    ],
+    "toolsObserved": ["Vibration meter", "Thermometer (IR)"],
+    "triggerSourceFieldsObserved": ["FREQUENCE", "Frequence_Unit", "Job_Plan_Interval", "PM Number", "PM Tag Number", "Job Plan Number"],
+    "triggerValuesStatus": "PRESENT_IN_BINARY_SOURCE_BUT_NOT_STRUCTURALLY_EXTRACTED_OR_VALIDATED"
+  },
+  "syntheticDestination": {
+    "projectId": "DEMO-PROJECT-303",
+    "projectName": "Proyecto demostrativo de compresores",
+    "assetTag": "303-KJ-003A",
+    "reviewId": "DEMO-MSL-REVIEW-303-001",
+    "reviewDecision": "RETURN_FOR_SOURCE_VALIDATION",
+    "returnReason": "No se transfiere la actividad al plan del proyecto hasta extraer y validar la frecuencia/intervalo de la asociación PM.",
+    "corporateStandardVersionCreated": false,
+    "projectAdoptionCreated": false,
+    "projectPlanPublished": false
+  },
+  "screenSequence": [
+    {"step": 1, "screen": "MSL-01", "action": "Localizar la evidencia fuente por equipo y contexto", "result": "Se identifica el Job Plan de verificación funcional del compresor 303-KJ-003A."},
+    {"step": 2, "screen": "MSL-02 / MSL-03", "action": "Revisar procedencia, operaciones, duración y recursos", "result": "Se confirma contenido de ejecución y trazabilidad; la frecuencia no se adivina."},
+    {"step": 3, "screen": "PMP-02 (conceptual)", "action": "Evaluar si la evidencia basta para una propuesta de aplicabilidad", "result": "La revisión detecta que la asociación PM conserva campos de frecuencia cuya cifra aún no está normalizada."},
+    {"step": 4, "screen": "PMP-02 (resultado)", "action": "Devolver la candidata para completar la fuente", "result": "No se crea adopción, actividad de proyecto ni plan publicado; queda una razón trazable de devolución."}
+  ],
+  "explicitBoundaries": [
+    "MSL-G01 pasó con ambigüedades registradas; no equivale a tener un estándar corporativo publicado.",
+    "MSL-G02 define el contrato lógico del maestro y la adopción, pero MSL-G03 sigue siendo trabajo posterior.",
+    "La secuencia ilustra un recorrido de decisión con salida de devolución, no el camino exitoso de adopción.",
+    "No se infiere el significado del sufijo MO-6 ni se inventa una frecuencia a partir del código.",
+    "Los controles visuales y el estado de devolución son conceptuales, no prueban una pantalla implementada."
+  ]
+}
