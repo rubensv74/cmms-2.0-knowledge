@@ -6,7 +6,8 @@ Todos los cambios relevantes del repositorio documental se registran aquí.
 
 ### Secuencia visual del escenario E2E-01
 
-- Añadida una secuencia HTML de diez pasos y 14 marcos conceptuales reutilizados del catálogo, con acción, salida y límites de cada paso.
+- Añadida una [secuencia HTML de diez pasos](09-dossiers/cmms/screens/scenario-screen-sequence-e2e-01.html) y 14 marcos conceptuales reutilizados del catálogo, con acción, salida y límites de cada paso.
+- Representados en la secuencia los estados canónicos de preparación y ejecución, con las fechas del paquete P-101.
 - Alineados mapa, registro, paquete sintético, matriz narrativa, índice de pantallas e índice maestro con la nueva secuencia.
 - La revisión funcional y la inspección de renderizado siguen pendientes; las capturas auténticas no se sustituyen. No cambian contratos ni gates técnicos.
 
