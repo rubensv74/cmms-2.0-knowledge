@@ -80,7 +80,7 @@ Cada ficha de pantalla debe explicar: usuario y tarea; propósito; información 
 
 ## Conjunto visual para el dossier
 
-Se ha preparado un conjunto de **13 láminas y 20 marcos representativos** para explicar la experiencia objetivo y sus límites: [índice de fuentes y cobertura](screens/README.md) · [matriz de narrativa por pantalla](screens/narrative-matrix.md) · [plan de capturas auténticas](screens/capture-plan.md) · [catálogo de pantallas HTML](screens/cmms-screen-set-v0.1.html).
+Se ha preparado un conjunto de **13 láminas y 20 marcos representativos** para explicar la experiencia objetivo y sus límites: [índice de fuentes y cobertura](screens/README.md) · [matriz de narrativa por pantalla](screens/narrative-matrix.md) · [plan de capturas auténticas](screens/capture-plan.md) · [catálogo de pantallas HTML](screens/cmms-screen-set-v0.1.html). Para E2E-01 ya están disponibles el [mapa escenario-pantalla](scenarios/SCENARIO_SCREEN_MAP_E2E01_V1.md) y la [secuencia visual con datos sintéticos P-101](scenarios/SECUENCIA_VISUAL_E2E01_P101_V1.html).
 
 El [índice del catálogo de pantallas](screens/README.md) ahora distingue las fuentes existentes: Centro de experiencia P-101 (demo funcional/pedagógica según su validación documentada), Prototipo 04 AMEF–RCM y flujo didáctico del GC. La colección de capturas genuinas para el dossier sigue pendiente. Las 13 láminas nuevas son **conceptos de experiencia objetivo**, no capturas. Inventario se marca como futuro; el wizard AMEF no se presenta como compromiso. Textos de interfaz y contenido del dossier en español de España; se conservan identificadores, estados canónicos y nombres de artefactos cuando son necesarios para la trazabilidad. No se presupone ninguna plataforma.
 
@@ -102,6 +102,8 @@ Añadir los materiales cuando existan, conservando fuentes editables y exportaci
 ├── README.md
 ├── scenarios/
 │   ├── SCENARIO_REGISTER_V1.md
+│   ├── SCENARIO_SCREEN_MAP_E2E01_V1.md
+│   ├── SECUENCIA_VISUAL_E2E01_P101_V1.html
 │   └── cases/
 │       └── P101_SYNTHETIC_CASE_PACK_V1.json
 ├── evidence/
@@ -121,7 +123,7 @@ No crear archivos vacíos ni duplicar los documentos canónicos. Guardar aquí �
 ## Secuencia de preparación
 
 1. Revisar funcionalmente el registro de escenarios y aprobar el límite del recorrido E2E-01 y la idoneidad de P-101 como caso sintético.
-2. Mapear el escenario aprobado contra las 13 láminas; corregir vacíos o redundancias antes de ampliar pantallas.
+2. Revisar funcionalmente el mapa y la secuencia visual de E2E-01; resolver los ajustes del caso antes de ampliar la cobertura.
 3. Ejecutar el plan de capturas auténticas y documentar evidencias sin confundirlas con conceptos.
 4. Cerrar audiencia y decisión que debe facilitar el dossier.
 5. Preparar arquitectura funcional y diagramas de secuencia.
