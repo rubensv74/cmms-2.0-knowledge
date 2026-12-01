@@ -1,7 +1,7 @@
 # Registro maestro de escenarios CMMS 2.0
 
 **ID:** CMMS-SCENARIOS-01  
-**Versión:** 1.1 · 1 de diciembre de 2026  
+**Versión:** 1.2 · 1 de diciembre de 2026  
 **Estado:** baseline documental inicial; pendiente de revisión funcional.  
 **Ámbito:** capacidades C00–C07 del dossier CMMS; no representa cobertura total de un CMMS empresarial.  
 **Método aplicado:** [escenarios de extremo a extremo y secuencias de pantallas](../../../00-governance/SCENARIO_TO_SCREENBOOK_METHOD_V1.md).
@@ -28,7 +28,7 @@ El paquete P-101 que acompaña a este registro es una historia sintética para e
 |---|---|---|---|---|
 | CMMS-E2E-01 | De la ingeniería RCM a la ejecución y el aprendizaje | Caso/activo → decisión RCM → plan de escenario → siguiente ocurrencia → orden preventiva → ejecución → cierre técnico → evidencia para revisión | C00, C01, C03–C07 | PLANNED + datos sintéticos; no es un entorno de ejecución integrado. Aprobación y publicación solo se simulan en el caso didáctico. |
 | CMMS-E2E-02 | Revisar una fuente y decidir si puede pasar al plan | Evidencia de origen → revisión de procedencia/contenido → aplicabilidad → devolución justificada → fuente pendiente de completar | C00, C02, C03 | PLANNED / OPEN. Fuente real TouatGaz normalizada; la cifra de frecuencia de la candidata no está validada y MSL-G03 sigue abierto. La secuencia documenta la rama de devolución, no la adopción exitosa. |
-| CMMS-E2E-03 | Demanda por tiempo, contador o condición | Plan/política → previsión → liberación/vencimiento → ocurrencia → materialización explícita de la siguiente orden de trabajo | C03–C05 | Contrato TRG-G01; política/calendario/preparación local por validar. P-101 ejemplifica solo TIEMPO. |
+| CMMS-E2E-03 | Materialización de demanda temporal sin duplicados | Política TIME → previsión → liberación de ocurrencia → materialización de orden → reintento idempotente → evento DueAt | C03–C04 | Basado en TRG-G01 y caso totalmente sintético. No acredita runtime local. METER y CONDITION quedan pendientes de fuentes e integración validadas. |
 | CMMS-E2E-04 | Hallazgo con seguimiento correctivo | Ejecución → hallazgo → decisión de seguimiento → vínculo a una orden de trabajo correctiva → ejecución/cierre | C06–C07 | PARCIAL / OPEN. El vínculo entre hallazgo y orden de trabajo está modelado; la recepción, el diagnóstico, la prioridad y la autorización requieren análisis funcional. |
 | CMMS-E2E-05 | Información de retorno y revisión de eficacia | datos reales y hallazgos aceptados → evaluación acordada → propuesta de cambio → revisión gobernada | C06–C07 con retorno a C01/C03 | PLANNED / OPEN. Está definida la semántica de la información de retorno; no hay un criterio local de eficacia ni evidencias suficientes para afirmarla. |
 
@@ -41,7 +41,7 @@ El paquete P-101 que acompaña a este registro es una historia sintética para e
 | C02 · Adopción de estándares | E2E-02 | Fuente real normalizada y contrato MSL-G02; frecuencia parcial y adopción por proyecto pendientes (MSL-G03) |
 | C03 · Plan del proyecto | E2E-01, E2E-02, E2E-03 | Plan versionado objetivo; autoridad de revisión/publicación pendiente |
 | C04 · Disparadores y demanda | E2E-01, E2E-03 | El contrato separa la previsión, ocurrencia, ReleaseAt, DueAt y WO |
-| C05 · Preparación/programación | E2E-01, E2E-03 | Contrato contrastado con referencias; calendario/capacidad/preparación local pendientes |
+| C05 · Preparación/programación | E2E-01 | Contrato contrastado con referencias; calendario/capacidad/preparación local pendientes |
 | C06 · Ejecución y datos reales | E2E-01, E2E-04, E2E-05 | Contrato de información de retorno; validación operativa local pendiente |
 | C07 · Cierre técnico y revisión | E2E-01, E2E-04, E2E-05 | Cierre técnico definido; eficacia y ruta correctiva locales abiertas |
 
@@ -80,16 +80,21 @@ Evidencia real de origen → revisión de procedencia, operaciones y recursos �
 
 **Punto de control:** no presentar el Job Plan TouatGaz de Unit 303 como estándar corporativo publicado ni como fuente de P-101. MSL-G03 sigue abierto; la secuencia disponible ilustra la rama de devolución, no el camino exitoso de adopción.
 
-### E2E-03 — Variantes de disparadores
+### E2E-03 — Demanda temporal, ocurrencia y materialización idempotente
 
-| Variante | Entrada necesaria | Resultado que se debe explicar | Límite |
-|---|---|---|---|
-| TIEMPO | Intervalo, ancla y base de recurrencia | Previsión y siguiente ocurrencia temporal | Calendario y horizonte de liberación local pendiente |
-| METER | MeasurementPoint COUNTER, baseline y delta | Ocurrencia al cumplirse delta de uso | Punto, baseline y lectura local por ratificar |
-| CONDITION | Punto de medición GAUGE, operador, unidad y umbral | Evaluación según la política | Umbrales, restablecimiento/histéresis y origen de las señales pendientes |
-| COMPOSITE | Reglas y operador ANY/ALL | Qué regla hace accionable la ocurrencia | ALL y semántica compuesta requieren validación |
+**Objetivo:** explicar el recorrido de Triggering desde una política temporal hasta una única orden de trabajo, mostrando también el evento independiente de vencimiento.
 
-No se utiliza en P-101 un valor ficticio como threshold de alarma ni se afirma conexión IoT.
+El recorrido visual de cinco pasos está en la [secuencia E2E-03](../screens/scenario-screen-sequence-e2e-03.html), el [mapa de correspondencia](../screens/scenario-screen-map-e2e-03.md) y el [paquete sintético](cases/E2E03_TIME_SYNTHETIC_CASE_PACK_V1.json). El ejemplo muestra que una ForecastOccurrence es una previsión derivada; al alcanzarse ReleaseAt se conserva una MaintenanceOccurrence; WorkOrder puede materializarse antes de DueAt; una reevaluación del mismo episodio no duplica la orden; y DueAt se registra como MaintenanceDueEvent.
+
+**Límites:** intervalos, fechas, identificadores y estados son sintéticos; no representan una política local aprobada ni ejecución de flows. Esta secuencia solo desarrolla la variante TIME. METER, CONDITION y COMPOSITE no se presentan como recorridos locales validados.
+
+| Variante aún pendiente de secuencia local | Entrada necesaria | Límite actual |
+|---|---|---|
+| METER | MeasurementPoint COUNTER, baseline, delta y autoridad de lectura | Fuente de datos y baseline local por ratificar |
+| CONDITION | Punto de medición GAUGE, operador, unidad, umbrales y regla de reset | Umbrales, reset/histéresis y origen de señales pendientes |
+| COMPOSITE | Reglas y operador ANY/ALL | ALL y semántica compuesta requieren validación |
+
+No se afirma conexión IoT ni se introducen umbrales de vibración/temperatura en P-101.
 
 ### E2E-04 — Hallazgo correctivo
 
