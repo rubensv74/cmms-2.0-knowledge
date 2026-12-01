@@ -43,17 +43,13 @@ La existencia de un documento, mockup o prototipo no acredita por sí sola el co
 
 Mantener la arquitectura funcional separada de cualquier decisión de implementación. Incorporar arquitectura técnica solo si la audiencia debe decidirla y existe una propuesta respaldada.
 
-## Diagramas que conviene preparar
+## Diagramas funcionales preparados
 
-Preparar un diagrama de bloques y tres secuencias, no una secuencia por pantalla o módulo:
+Se han creado cinco borradores —un mapa de bloques y cuatro secuencias— en el [índice de diagramas funcionales](diagrams/README.md). Se etiquetan como modelos funcionales: no describen una arquitectura técnica aprobada ni acreditan integraciones desplegadas.
 
-1. **Ingeniería → Plan de Mantenimiento Aprobado:** ruta RCM y ruta de adopción de estándares/OEM/experiencia, con revisión y autoridad humana.
-2. **Plan publicado → siguiente vencimiento → orden → ejecución → información de retorno:** diferenciar previsión, ocurrencia, vencimiento y orden de trabajo.
-3. **Observación o señal de condición → valoración → solicitud/trabajo correctivo → ejecución → aprendizaje:** separar señal, recomendación, decisión y orden.
+La secuencia prevista de hallazgo correctivo y la revisión de eficacia se han separado en dos diagramas. Sus contratos tienen distinta madurez: el enlace del hallazgo es parcial y abierto; el criterio y la autoridad locales de eficacia siguen pendientes. Mantenerlos separados evita narrar como cerrado un proceso que aún no está definido.
 
-Etiquetar los diagramas como modelo funcional cuando no representen integraciones implementadas.
-
-El mapa y la secuencia son material documental sintético. La secuencia reutiliza marcos conceptuales del catálogo; aún no ha pasado una revisión funcional ni una inspección de renderizado en navegador. Las capturas auténticas siguen pendientes.
+El mapa de escenarios y la secuencia visual E2E-01 son material documental sintético. La secuencia visual reutiliza marcos conceptuales del catálogo; aún no ha pasado una revisión funcional ni una inspección de renderizado en navegador. El navegador del entorno utilizado bloqueó la apertura local del HTML, por lo que su revisión visual sigue pendiente. Las capturas auténticas de la demo y del prototipo también siguen pendientes.
 
 ## Inventario inicial de pantallas
 
@@ -127,7 +123,7 @@ No crear archivos vacíos ni duplicar los documentos canónicos. Guardar aquí �
 2. Revisar funcionalmente el mapa y la secuencia visual E2E-01; confirmar que los diez pasos, las transiciones y los límites reflejan el escenario antes de ampliar pantallas.
 3. Ejecutar el plan de capturas auténticas y documentar evidencias sin confundirlas con conceptos.
 4. Cerrar audiencia y decisión que debe facilitar el dossier.
-5. Preparar arquitectura funcional y diagramas de secuencia.
+5. Revisar funcionalmente los borradores de arquitectura y secuencias del [índice de diagramas](diagrams/README.md); corregirlos antes de tratarlos como baseline.
 6. Revisar funcionalmente las narrativas de pantalla y aprobar qué conceptos futuros se incluirán; contrastar la selección visual con las capturas reales.
 7. Redactar y ensamblar el dossier, manteniendo DOCX y PDF sincronizados.
 8. Revisar las afirmaciones y el PDF renderizado antes de distribuir.
