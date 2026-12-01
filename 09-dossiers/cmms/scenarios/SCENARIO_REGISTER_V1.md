@@ -61,9 +61,9 @@ El paquete P-101 que acompaña a este registro es una historia sintética para e
 | 4 | PMP-02 | Revisar actividad, aplicabilidad, plan de trabajo (Job Plan), recursos y política | Plan DEMO-PMP-P101-001, versión DEMO-PMP-P101-001-V01 | PLANNED; publicación simulada para el caso, aprobación real no acreditada |
 | 5 | PMP-T01 | Consultar la previsión y distinguir liberación y vencimiento | ReleaseAt 08/10/2026 00:00; DueAt 22/10/2026 23:59; previsión 22/10/2026 00:00 | No crea una orden de trabajo por abrir la vista |
 | 6 | WO-01 → WO-02 | Inspeccionar la orden materializada y su origen | DEMO-WO-P101-2041, visible como WO-2041; estado PLANNING | Registro simulado; no se crean órdenes para toda la vida útil |
-| 7 | SCH-01 / SCH-T01 | Comprobar preparación y asignar una ventana | Asignación DEMO-SA-P101-2041-R01, separada del estado de la orden; 19/10/2026 09:00–10:30 | Datos sintéticos; reglas locales pendientes |
-| 8 | WO-02 → WO-03 / WO-T01 | Ejecutar y registrar lecturas, datos reales y resultado | Registro de ejecución DEMO-EX-P101-2041; 4,8 mm/s y 58 °C | Contrato WM-G05; lecturas sintéticas y sin umbral corporativo |
-| 9 | WO-04 | Revisar completitud, resultado y hallazgos; cerrar técnicamente el ejemplo | Cierre de orden DEMO-WOC-P101-2041; ocurrencia pasa a FULFILLED en el caso | Cierre técnico simulado y separado del financiero |
+| 7 | SCH-01 / SCH-T01 | Comprobar preparación y asignar una ventana | Asignación DEMO-SA-P101-2041-R01, separada del estado de la orden; 19/10/2026 09:00–10:30; READY → RELEASED_TO_EXECUTION | Datos sintéticos; reglas locales pendientes |
+| 8 | WO-02 → WO-03 / WO-T01 | Ejecutar y registrar lecturas, datos reales y resultado | Registro DEMO-EX-P101-2041; 4,8 mm/s y 58 °C; IN_PROGRESS → EXECUTION_COMPLETE | Contrato WM-G05; lecturas sintéticas y sin umbral corporativo |
+| 9 | WO-04 | Revisar completitud, resultado y hallazgos; cerrar técnicamente el ejemplo | Cierre DEMO-WOC-P101-2041; TECHNICALLY_CLOSED; ocurrencia FULFILLED | Cierre técnico simulado y separado del financiero |
 | 10 | REL-01 / PMP-02 | Dejar evidencia para revisión humana de eficacia | Revisión DEMO-REVIEW-P101-001 en estado OPEN | No se define criterio local ni se modifica automáticamente el plan publicado |
 
 **Secuencia resumida:** caso → activo → Ingeniería de fiabilidad → revisión del Plan de Mantenimiento → previsión/ocurrencia → orden de trabajo → preparación/asignación → ejecución/datos reales → cierre técnico → revisión gobernada.
