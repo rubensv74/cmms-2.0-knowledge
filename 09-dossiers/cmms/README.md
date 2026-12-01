@@ -82,7 +82,7 @@ Cada ficha de pantalla debe explicar: usuario y tarea; propósito; información 
 
 Se ha preparado un conjunto de **13 láminas y 20 marcos representativos** para explicar la experiencia objetivo y sus límites: [índice de fuentes y cobertura](screens/README.md) · [matriz de narrativa por pantalla](screens/narrative-matrix.md) · [plan de capturas auténticas](screens/capture-plan.md) · [catálogo de pantallas HTML](screens/cmms-screen-set-v0.1.html).
 
-El [índice del catálogo de pantallas](screens/README.md) ahora distingue las fuentes existentes: Centro de experiencia P-101 (demo funcional/pedagógica según su validación documentada), Prototipo 04 AMEF–RCM y flujo didáctico del GC. La colección de capturas genuinas para el dossier sigue pendiente. Las 13 láminas nuevas son **conceptos de experiencia objetivo**, no capturas. Inventario se marca como futuro; el wizard AMEF no se presenta como compromiso. Labels de interfaz en inglés y ninguna plataforma presupuesta.
+El [índice del catálogo de pantallas](screens/README.md) ahora distingue las fuentes existentes: Centro de experiencia P-101 (demo funcional/pedagógica según su validación documentada), Prototipo 04 AMEF–RCM y flujo didáctico del GC. La colección de capturas genuinas para el dossier sigue pendiente. Las 13 láminas nuevas son **conceptos de experiencia objetivo**, no capturas. Inventario se marca como futuro; el wizard AMEF no se presenta como compromiso. Textos de interfaz y contenido del dossier en español de España; se conservan identificadores, estados canónicos y nombres de artefactos cuando son necesarios para la trazabilidad. No se presupone ninguna plataforma.
 
 ## Evidencia que falta reunir
 
@@ -123,10 +123,10 @@ No crear archivos vacíos ni duplicar los documentos canónicos. Guardar aquí �
 1. Revisar funcionalmente el registro de escenarios y aprobar el límite del recorrido E2E-01 y la idoneidad de P-101 como caso sintético.
 2. Mapear el escenario aprobado contra las 13 láminas; corregir vacíos o redundancias antes de ampliar pantallas.
 3. Ejecutar el plan de capturas auténticas y documentar evidencias sin confundirlas con conceptos.
-4. Cerrar audiencia y decisión solicitada a la audiencia.
+4. Cerrar audiencia y decisión que debe facilitar el dossier.
 5. Preparar arquitectura funcional y diagramas de secuencia.
 6. Revisar funcionalmente las narrativas de pantalla y aprobar qué conceptos futuros se incluirán; contrastar la selección visual con las capturas reales.
 7. Redactar y ensamblar el dossier, manteniendo DOCX y PDF sincronizados.
 8. Revisar las afirmaciones y el PDF renderizado antes de distribuir.
 
-El dossier se considera listo para revisión cuando cada afirmación de capacidad y madurez tiene fuente, cada concepto futuro está etiquetado, los diagramas coinciden con las decisiones vigentes y la decisión solicitada a CMMS se entiende sin explicación adicional.
+El dossier se considera listo para revisión cuando cada afirmación de capacidad y madurez tiene fuente, cada concepto futuro está etiquetado, los diagramas coinciden con las decisiones vigentes y la decisión que se solicita a la audiencia se entiende sin explicación adicional.
