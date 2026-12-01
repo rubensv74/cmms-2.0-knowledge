@@ -6,7 +6,7 @@
 
 ## Cómo enlaza la evidencia existente con la experiencia objetivo
 
-Para la secuencia E2E-01, los identificadores y valores de pantalla siguen el [paquete sintético P-101](../scenarios/cases/P101_SYNTHETIC_CASE_PACK_V1.json). El [mapa escenario-pantalla](scenario-screen-map-e2e-01.md) detalla cada paso, alias y límite.
+Para la secuencia E2E-01, los identificadores y valores de pantalla siguen el [paquete sintético P-101](../scenarios/cases/P101_SYNTHETIC_CASE_PACK_V1.json). El [mapa escenario-pantalla](scenario-screen-map-e2e-01.md) detalla la correspondencia, los alias y los límites; la [secuencia visual E2E-01](scenario-screen-sequence-e2e-01.html) muestra los diez pasos y las acciones del usuario.
 
 | Material de origen | Recorrido / vistas | Relación con el mapa de pantallas objetivo | Etiqueta que debe usar el dossier |
 |---|---|---|---|
