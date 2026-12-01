@@ -6,7 +6,7 @@
 
 ## Criterio editorial
 
-Para el método repetible, consultar [Método de escenarios de extremo a extremo y secuencias de pantallas](../../00-governance/SCENARIO_TO_SCREENBOOK_METHOD_V1.md). La primera aplicación está documentada en el [registro de escenarios CMMS](scenarios/SCENARIO_REGISTER_V1.md) y su [paquete de datos sintéticos P-101](scenarios/cases/P101_SYNTHETIC_CASE_PACK_V1.json). Estos documentos guían el catálogo de pantallas; no sustituyen contratos ni decisiones de CMMS.
+Para el método repetible, consultar [Método de escenarios de extremo a extremo y secuencias de pantallas](../../00-governance/SCENARIO_TO_SCREENBOOK_METHOD_V1.md). Las aplicaciones iniciales están documentadas en el [registro de escenarios CMMS](scenarios/SCENARIO_REGISTER_V1.md): E2E-01 usa el [paquete sintético P-101](scenarios/cases/P101_SYNTHETIC_CASE_PACK_V1.json), y E2E-02 dispone de un [paquete de revisión de fuente](scenarios/cases/E2E02_TOUATGAZ_303_SYNTHETIC_REVIEW_V1.json) que separa evidencia TouatGaz normalizada de decisiones sintéticas. Sus [secuencias visuales](screens/README.md) guían el catálogo; no sustituyen contratos ni decisiones de CMMS.
 
 Tomar como referencia el dossier de AssetPlan: un cuerpo principal que explique el caso y la decisión, seguido de anexos que permitan revisar bloques funcionales, diagramas y pantallas. Adaptar su profundidad a CMMS y evitar ampliar el alcance por acumulación de ideas.
 
