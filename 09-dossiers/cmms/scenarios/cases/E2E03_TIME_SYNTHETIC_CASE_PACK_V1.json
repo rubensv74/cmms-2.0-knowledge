@@ -1,0 +1,84 @@
+{
+  "fixtureId": "CMMS-SYNTH-E2E03-TIME-001",
+  "fixtureVersion": "1.0.0",
+  "scenarioId": "CMMS-E2E-03",
+  "packageStatus": "SYNTHETIC_CONTRACT_EXPLANATION_ONLY",
+  "disclaimer": "Todos los activos, políticas, fechas, identificadores, evaluaciones, ocurrencias y órdenes de este paquete son sintéticos. El recorrido ilustra el contrato TRG-G01; no acredita configuración local, integración ejecutada ni política aprobada.",
+  "asset": {
+    "assetId": "DEMO-ASSET-TIME-001",
+    "assetCode": "B-204",
+    "assetName": "Bomba auxiliar de refrigeración",
+    "project": "Unidad de demostración B",
+    "provenanceStatus": "SYNTHETIC_CASE_ONLY"
+  },
+  "projectPlanItem": {
+    "projectPlanItemId": "DEMO-PMPI-TIME-001",
+    "planVersionId": "DEMO-PMP-TIME-001-V01",
+    "assetId": "DEMO-ASSET-TIME-001",
+    "activityId": "DEMO-MA-TIME-001",
+    "activityLabel": "Inspección preventiva periódica",
+    "jobPlanRevisionId": "DEMO-JP-TIME-001-R01",
+    "status": "PUBLISHED_FOR_SCENARIO_ONLY"
+  },
+  "triggerPolicy": {
+    "policyId": "DEMO-TRIGGER-TIME-001",
+    "policyVersion": "R01",
+    "ruleType": "TIME",
+    "intervalValue": 30,
+    "intervalUnitCode": "DAY",
+    "recurrenceBasisCode": "FIXED_SCHEDULE",
+    "anchorAt": "2026-11-10T00:00:00+01:00",
+    "releaseLeadDays": 9,
+    "approvedLocally": false,
+    "releaseAt": "2026-12-01T00:00:00+01:00",
+    "dueAt": "2026-12-10T23:59:00+01:00",
+    "forecastAt": "2026-12-10T00:00:00+01:00"
+  },
+  "episode": {
+    "episodeId": "DEMO-EPISODE-TIME-001",
+    "evaluationAtRelease": "2026-12-01T00:00:00+01:00",
+    "forecastOccurrenceId": "DEMO-FO-TIME-001",
+    "maintenanceOccurrenceId": "DEMO-MO-TIME-001",
+    "initialState": "FORECAST",
+    "stateAtRelease": "RELEASED",
+    "releaseBoundaryAt": "2026-12-01T00:00:00+01:00",
+    "sameEpisodeReevaluatedAt": "2026-12-01T00:05:00+01:00",
+    "idempotencyInvariant": "At most one open occurrence per ProjectMaintenancePlanItem + TriggerPolicyVersion + recurrence episode."
+  },
+  "workOrder": {
+    "workOrderId": "DEMO-WO-TIME-001",
+    "workOrderCode": "WO-3204",
+    "type": "PREVENTIVE",
+    "statusAtMaterialization": "PLANNING",
+    "materializedAt": "2026-12-01T00:02:00+01:00",
+    "sourceOccurrenceId": "DEMO-MO-TIME-001",
+    "sourcePolicyVersion": "R01",
+    "releaseAt": "2026-12-01T00:00:00+01:00",
+    "dueAt": "2026-12-10T23:59:00+01:00",
+    "triggerReevaluationResult": "SAME_OCCURRENCE_AND_SAME_WORK_ORDER; NO_DUPLICATE"
+  },
+  "dueEvent": {
+    "eventId": "DEMO-DUE-TIME-001",
+    "eventType": "MaintenanceDueEvent",
+    "recordedAt": "2026-12-10T23:59:00+01:00",
+    "occurrenceId": "DEMO-MO-TIME-001",
+    "workOrderId": "DEMO-WO-TIME-001",
+    "appendOnly": true,
+    "createsSecondWorkOrder": false
+  },
+  "screenSequence": [
+    {"step": 1, "screen": "PMP-02", "action": "Revisar el elemento de plan y su política temporal publicada para el caso", "result": "Se leen por separado intervalo, anclaje, ReleaseAt, DueAt y ForecastAt."},
+    {"step": 2, "screen": "PMP-T01", "action": "Consultar la previsión de la siguiente ocurrencia", "result": "La previsión es informativa; aún no existe MaintenanceOccurrence ni WorkOrder."},
+    {"step": 3, "screen": "PMP-T01", "action": "Evaluar la política al alcanzar ReleaseAt", "result": "Se crea una única MaintenanceOccurrence con la revisión de política y el episodio como origen."},
+    {"step": 4, "screen": "WO-01 / WO-02", "action": "Materializar la ocurrencia y repetir la evaluación", "result": "Se mantiene una orden preventiva; el reintento devuelve los mismos registros sin duplicidad."},
+    {"step": 5, "screen": "WO-02 / auditoría de ocurrencia", "action": "Alcanzar DueAt y registrar el evento de vencimiento", "result": "Se añade un MaintenanceDueEvent; no se crea una segunda orden de trabajo."}
+  ],
+  "explicitBoundaries": [
+    "La secuencia profundiza el tramo Triggering → WorkOrder y no repite la ejecución/cierre completos de E2E-01.",
+    "ForecastOccurrence es derivada y no autoritativa; MaintenanceOccurrence es la demanda persistente.",
+    "Una orden puede materializarse en ReleaseAt antes de DueAt.",
+    "MaintenanceDueEvent aporta evidencia de cruce del límite DueAt; no es la orden de trabajo.",
+    "Los valores de política y los estados de este caso son sintéticos y no están aprobados localmente.",
+    "Las variantes METER y CONDITION no se representan aquí; necesitan sus fuentes e integraciones de medida validadas."
+  ]
+}
