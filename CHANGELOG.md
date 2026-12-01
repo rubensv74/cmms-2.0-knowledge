@@ -2,6 +2,16 @@
 
 Todos los cambios relevantes del repositorio documental se registran aquí.
 
+## [1.2.8] - 2026-12-01
+
+### Guion editorial del dossier CMMS
+
+- Añadido un storyboard del cuerpo principal y anexos, con hilo narrativo, visuales, estado de madurez y límites editoriales.
+- Dejadas expresamente pendientes la audiencia y la decisión que debe facilitar el dossier; se propone un candidato para contrastar, no como aprobación.
+- Vinculado el storyboard desde el índice del espacio de preparación.
+
+---
+
 ## [1.2.7] - 2026-12-01
 
 ### Matriz de afirmaciones y evidencias del dossier CMMS
@@ -9,6 +19,7 @@ Todos los cambios relevantes del repositorio documental se registran aquí.
 - Añadida una matriz que vincula afirmaciones candidatas, fuentes, estado de madurez, alcance de lo que respaldan y validación pendiente.
 - Incluidos límites explícitos para demo, prototipo, caso sintético, conceptos futuros, integraciones y afirmaciones económicas.
 - Enlazada desde el índice del dossier para utilizarla durante la redacción y el ensamblado.
+- Corregidos dos términos de la matriz narrativa para alinearlos con los nombres canónicos del contrato de disparadores y con la redacción española.
 
 ---
 
