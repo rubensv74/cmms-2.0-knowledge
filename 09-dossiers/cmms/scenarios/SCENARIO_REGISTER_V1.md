@@ -26,17 +26,17 @@ El paquete P-101 que acompaña a este registro es una historia sintética para e
 
 | ID | Escenario | Inicio → resultado | Cobertura | Madurez y límite |
 |---|---|---|---|---|
-| CMMS-E2E-01 | Ingeniería RCM a ejecución y aprendizaje | Caso/activo → decisión RCM → plan de escenario → siguiente ocurrencia → orden preventiva → ejecución → cierre técnico → evidencia para revisión | C00, C01, C03–C07 | PLANNED + sintético; no es entorno de ejecución integrado. Aprobación y publicación solo se simulan en el caso didáctico. |
-| CMMS-E2E-02 | Adopción de estándar al plan del proyecto | Activo → fuente/version → aplicabilidad → aceptar/adaptar/excluir con motivo → revisión del plan → traspaso al ciclo operacional | C00, C02, C03–C07 | PLANNED / OPEN. Fuente y adopción por proyecto pendientes; comparte el tramo operacional de E2E-01. |
+| CMMS-E2E-01 | Ingeniería RCM a ejecución y aprendizaje | Caso/activo → decisión RCM → plan de escenario → siguiente ocurrencia → orden preventiva → ejecución → cierre técnico → evidencia para revisión | C00, C01, C03–C07 | PLANNED + datos sintéticos; no es un entorno de ejecución integrado. Aprobación y publicación solo se simulan en el caso didáctico. |
+| CMMS-E2E-02 | Adopción de estándar al plan del proyecto | Activo → fuente/version → aplicabilidad → aceptar/adaptar/excluir con motivo → revisión del plan → traspaso al ciclo operacional | C00, C02, C03–C07 | PLANNED / OPEN. La fuente y la adopción por proyecto están pendientes; comparte el tramo operativo de E2E-01. |
 | CMMS-E2E-03 | Demanda por tiempo, contador o condición | Plan/policy → previsión → liberación/vencimiento → ocurrencia → materialización explícita de la siguiente WO | C03–C05 | Contrato TRG-G01; política/calendario/preparación local por validar. P-101 ejemplifica solo TIEMPO. |
 | CMMS-E2E-04 | Hallazgo con seguimiento correctivo | Ejecución → finding → decisión de seguimiento → vínculo a WO correctiva → ejecución/cierre | C06–C07 | PARCIAL / OPEN. El vínculo finding–WorkOrder está modelado; intake, diagnóstico, prioridad y autorización requieren discovery. |
-| CMMS-E2E-05 | Feedback y revisión de eficacia | datos reales/hallazgos aceptados → evaluación acordada → propuesta de cambio → revisión gobernada | C06–C07 con retorno a C01/C03 | PLANNED / OPEN. Hay semántica de información de retorno; no hay criterio local de eficacia ni evidencia suficiente para afirmar eficacia. |
+| CMMS-E2E-05 | Información de retorno y revisión de eficacia | datos reales/hallazgos aceptados → evaluación acordada → propuesta de cambio → revisión gobernada | C06–C07 con retorno a C01/C03 | PLANNED / OPEN. Está definida la semántica de la información de retorno; no hay un criterio local de eficacia ni evidencias suficientes para afirmarla. |
 
 ### Cobertura por capacidad
 
 | Capacidad | Escenario(s) | Evidencia y límite |
 |---|---|---|
-| C00 · Caso y contexto de activo | E2E-01, E2E-02 | Fixture de demostración candidata; no registro productivo de Asset Master |
+| C00 · Caso y contexto de activo | E2E-01, E2E-02 | Caso sintético candidato para demostración; no es un registro productivo del maestro de activos |
 | C01 · Ingeniería RCM | E2E-01, E2E-05 | recorrido y Centro de experiencia P-101; decisiones del ejemplo no ratificadas |
 | C02 · Adopción de estándares | E2E-02 | Contrato MSL; fuente/adopción de proyecto pendientes |
 | C03 · Plan del proyecto | E2E-01, E2E-02, E2E-03 | Plan versionado objetivo; autoridad de revisión/publicación pendiente |
@@ -64,7 +64,7 @@ El paquete P-101 que acompaña a este registro es una historia sintética para e
 | 7 | SCH-01 / SCH-T01 | Comprobar preparación y asignar ventana | ScheduleAsignación separado del estado WO | Datos sintéticos; reglas locales pendientes |
 | 8 | WO-02 → WO-03 / WO-T01 | Ejecutar y registrar lectura, datos reales y resultado | ExecutionRecord, lecturas y datos reales | Contrato WM-G05; sin umbral corporativo |
 | 9 | WO-04 | Revisar completitud, resultado y hallazgos; cerrar técnicamente el ejemplo | WorkOrderClosure; ocurrencia pasa a FULFILLED en el caso | Cierre técnico separado del financiero |
-| 10 | REL-01 / PMP-02 | Revisar evidencia; decidir si se abre revisión | Review item OPEN hasta acordar criterio y autoridad | No modifica automáticamente el plan publicado |
+| 10 | REL-01 / PMP-02 | Revisar evidencia; decidir si se abre revisión | Elemento de revisión en estado OPEN hasta acordar el criterio y la autoridad | No modifica automáticamente el plan publicado |
 
 **Secuencia resumida:** caso → activo → Ingeniería de fiabilidad → revisión del Plan de Mantenimiento → previsión/ocurrencia → orden de trabajo → preparación/asignación → ejecución/datos reales → cierre técnico → revisión gobernada.
 
@@ -115,7 +115,7 @@ El paquete de datos existente permanece intacto para sus consumidores. El nuevo 
 | [Matriz Persona vs Sistema](../../../02-functional/process-model/human-system-decisions.md) | Cálculo, recomendación y decisión humana |
 | [Triggering & Condition Monitoring](../../../02-functional/process-model/triggering-condition-monitoring-contract-v0.1.md) | TIEMPO/METER/CONDITION, ocurrencia, ReleaseAt y DueAt |
 | [Work Management Discovery](../../../02-functional/process-model/work-management-discovery.md) | Recurrencia, preparación, ejecución y límite correctivo |
-| [Execution Feedback Contract](../../../02-functional/process-model/work-management-execution-información de retorno-contract-v1.0.md) | Estados WO, datos reales, hallazgos y cierre técnico |
+| [Execution Feedback Contract](../../../02-functional/process-model/work-management-execution-feedback-contract-v1.0.md) | Estados de las órdenes de trabajo, datos reales, hallazgos y cierre técnico |
 | [Maintenance Standards Core Contract](../../../02-functional/process-model/maintenance-standards-core-contract-v0.1.md) | Entidades MSL y límites de adopción |
 | [Mapa de pantallas V1](../../../07-it-traspaso/05-ui/screen-map.md) | IDs de pantallas y navegación |
 | [Fixture P-101 de origen](../../../06-ui-ux/functional-lab/cases/P101/p101-case.v1.json) | Contexto pedagógico; no aprobación operativa |
