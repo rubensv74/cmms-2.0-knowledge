@@ -2,6 +2,18 @@
 
 Todos los cambios relevantes del repositorio documental se registran aquí.
 
+## [1.2.5] - 2026-12-01
+
+### Diagramas funcionales para el dossier CMMS
+
+- Añadidos un mapa funcional por bloques y cuatro secuencias: ingeniería a plan, plan a ejecución, hallazgo a seguimiento correctivo y datos reales a revisión de eficacia.
+- Separados el seguimiento correctivo parcial y la revisión de eficacia abierta para no dar por cerrado ninguno de esos procesos.
+- Vinculados los diagramas a los contratos y escenarios fuente; todos permanecen como borradores pendientes de revisión funcional.
+- La inspección visual del catálogo sigue pendiente: el navegador de esta sesión bloqueó la apertura del HTML local. Las capturas auténticas del Centro de experiencia y del Prototipo 04 también siguen pendientes.
+
+---
+
+
 ## [1.2.4] - 2026-12-01
 
 ### Secuencia visual del escenario E2E-01
