@@ -1,7 +1,7 @@
 # Mapa escenario-pantalla E2E-01 — CMMS 2.0
 
-**Versión:** 0.1 · 1 de diciembre de 2026  
-**Estado:** datos del recorrido principal alineados con el paquete sintético P-101; pendiente de revisión visual y de reunir capturas auténticas.  
+**Versión:** 0.2 · 1 de diciembre de 2026  
+**Estado:** secuencia visual preparada; pendiente de revisión funcional, revisión visual y capturas auténticas.  
 **Propósito:** comprobar que el recorrido CMMS-E2E-01 puede explicarse con el catálogo visual existente y un único paquete sintético P-101.
 
 ## Fuentes de referencia
@@ -11,10 +11,11 @@
 - [Catálogo visual de pantallas](cmms-screen-set-v0.1.html)
 - [Matriz de narrativa por pantalla](narrative-matrix.md)
 - [Plan de capturas auténticas](capture-plan.md)
+- [Secuencia visual E2E-01 · P-101](scenario-screen-sequence-e2e-01.html)
 
 ## Resultado de la revisión
 
-Las láminas del recorrido principal ya se han ajustado al paquete P-101: proyecto «Unidad de demostración A», activo P-101, reserva P-102, orden WO-2041 y valores de ejecución sintéticos. Se retiraron de la secuencia los registros ajenos al caso. El catálogo sigue siendo conceptual; la revisión de eficacia solo se representa como abierta y no como una función aprobada.
+Las láminas del recorrido principal se han ajustado al paquete P-101 y se han ordenado en una secuencia visual de diez pasos. El artefacto reutiliza 14 marcos del catálogo actual y añade las acciones, salidas y datos sintéticos del escenario. El paso 10 es deliberadamente un punto de revisión sin pantalla propia: la eficacia queda abierta y no se presenta como función aprobada. La secuencia sigue siendo conceptual, no sustituye capturas auténticas y no acredita un entorno de ejecución.
 
 Este mapa separa:
 
@@ -46,17 +47,17 @@ Este mapa separa:
 | 05 | MSL-01 / MSL-02 / MSL-03 | Ruta E2E-02 de adopción de estándares. No introducirla en E2E-01, cuyo origen es RCM. |
 | 13 | INV-01 / INV-02 | Concepto futuro de inventario; fuera del alcance del recorrido y sin contrato aprobado. |
 
-## Controles pendientes antes de ensamblar las imágenes finales
+## Controles pendientes antes de ensamblar el dossier
 
-- **Revisión visual:** comprobar la legibilidad y el ajuste de las etiquetas y valores en los marcos modificados. No se ha revisado su renderizado final en navegador.
+- **Revisión visual:** comprobar legibilidad y ajuste en el navegador y en la salida destinada al dossier. El HTML se ha validado estáticamente, pero no se ha inspeccionado su renderizado en navegador.
 - **Capturas auténticas:** las capturas del Centro de experiencia y del Prototipo 04 siguen pendientes. Este mapa no las sustituye; deben recogerse según el [plan de capturas](capture-plan.md).
 - **Revisión de eficacia:** mantener DEMO-REVIEW-P101-001 en estado OPEN. El paquete contiene evidencia sintética para revisión humana, pero no define criterio local, cálculo de eficacia ni modificación del plan publicado.
 
-## Orden recomendado para cerrar el mapa
+## Siguiente punto de control
 
-1. Revisar visualmente las láminas 01, 02 y 04, 06–12 con los nuevos datos, cuidando legibilidad y consistencia.
-2. Recoger las capturas auténticas del Centro de experiencia P-101 y del Prototipo 04, separándolas de los conceptos.
-3. Confirmar que el paso 10 solo presenta evidencia para revisión humana y mantiene abierto el criterio de eficacia.
-4. Actualizar pies y selección de capturas; conservar la etiqueta de madurez en cada imagen.
+1. Revisar funcionalmente el orden del recorrido y confirmar que P-101 es un caso adecuado para el dossier.
+2. Inspeccionar visualmente la secuencia en navegador y a tamaño de lectura; corregir cualquier desbordamiento o pérdida de legibilidad.
+3. Recoger las capturas auténticas del Centro de experiencia P-101 y del Prototipo 04 por separado.
+4. Mantener el paso 10 como revisión humana abierta hasta acordar baseline, criterio y autoridad de eficacia.
 
 **Criterio de salida:** un lector puede recorrer los diez pasos, distinguir el material demostrado de las pantallas objetivo y seguir el mismo caso sin cambios inexplicados de activo, orden, fecha o valor.
