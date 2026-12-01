@@ -22,6 +22,9 @@ sequenceDiagram
     Triggering-->>Planificador: Devuelve ForecastAt, ReleaseAt y DueAt
     Note over Triggering,Planificador: Consultar la previsión no crea una orden
     Triggering->>Triggering: Al alcanzar ReleaseAt, crea ocurrencia idempotente
+    opt Al alcanzar DueAt
+        Triggering->>Triggering: Registra MaintenanceDueEvent como evidencia de auditoría
+    end
     Triggering->>OT: Entrega ocurrencia, activo, actividad, revisión de Job Plan y fechas
     OT->>OT: Crea orden en PLANNING con origen trazable
     Planificador->>OT: Completa preparación y asigna ventana cuando corresponda
