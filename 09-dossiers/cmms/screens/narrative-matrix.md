@@ -6,6 +6,8 @@
 
 ## Cómo enlaza la evidencia existente con la experiencia objetivo
 
+Para la secuencia E2E-01, los identificadores y valores de pantalla siguen el [paquete sintético P-101](../scenarios/cases/P101_SYNTHETIC_CASE_PACK_V1.json). El [mapa escenario-pantalla](scenario-screen-map-e2e-01.md) detalla cada paso, alias y límite.
+
 | Material de origen | Recorrido / vistas | Relación con el mapa de pantallas objetivo | Etiqueta que debe usar el dossier |
 |---|---|---|---|
 | AMEF–RCM Centro de experiencia P-101 | 28 etapas agrupadas en cinco bloques | Explica el método que da contexto a AS-02, REL-01 y su traspaso conceptual a PMP-02; información de retorno futuro se conecta con WO-04 y revisión | **Demo funcional y didáctica — caso realista, no decisión corporativa** |
