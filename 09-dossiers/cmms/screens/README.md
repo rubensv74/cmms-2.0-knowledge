@@ -9,6 +9,8 @@ El [catálogo de pantallas HTML](cmms-screen-set-v0.1.html) contiene 13 láminas
 
 Todos los marcos son diseños conceptuales con datos ilustrativos. No son capturas de la demo funcional, del prototipo existente ni del flujo didáctico preparado para el GC. Sus artefactos y límites ya están inventariados abajo; la selección y captura auténtica de sus estados visibles sigue pendiente para el dossier.
 
+El recorrido CMMS-E2E-01 cuenta ahora con un [mapa escenario-pantalla](../scenarios/SCENARIO_SCREEN_MAP_E2E01_V1.md) y una [secuencia visual P-101](../scenarios/SECUENCIA_VISUAL_E2E01_P101_V1.html), basada en las láminas seleccionadas y el paquete de datos sintéticos.
+
 Toda la interfaz, las etiquetas y las notas del catálogo están redactadas en español de España. Se mantienen los identificadores y estados canónicos cuando deben conservarse literalmente. No se fija una tecnología de implementación.
 
 ## Activos visuales existentes: demo, prototipo y flujo didáctico
