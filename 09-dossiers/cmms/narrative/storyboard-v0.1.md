@@ -1,6 +1,6 @@
 # Guion editorial del dossier CMMS 2.0
 
-**Versión:** 0.1 · 1 de diciembre de 2026  
+**Versión:** 0.2 · 1 de diciembre de 2026  
 **Estado:** storyboard provisional para preparar la narrativa; audiencia y decisión formal pendientes.  
 **Hipótesis de lectura:** Dirección y representantes funcionales. No es un dossier de venta externa ni una especificación técnica para IT.
 
@@ -37,7 +37,7 @@ Esta formulación es un hilo de trabajo, no una afirmación de que exista un CMM
 |---|---|---|
 | A · Bloques y funcionalidades | Responsabilidad, entradas, decisiones humanas, salidas, madurez y fuente. | [Arquitectura funcional por bloques](../diagrams/arquitectura-funcional-cmms-v0.1.md) y registro C00–C07. |
 | B · Diagramas de proceso | Ingeniería → plan; plan → ejecución; hallazgo → seguimiento; actuals → revisión de eficacia. | [Índice de diagramas funcionales](../diagrams/README.md). |
-| C · Pantallas | Demo, prototipo, flujo didáctico para el GC y experiencia objetivo en secciones diferenciadas. | [Índice y límites del catálogo](../screens/README.md), [matriz narrativa](../screens/narrative-matrix.md) y [plan de capturas](../screens/capture-plan.md). |
+| C · Pantallas | Demo, prototipo, flujo didáctico para el GC y experiencia objetivo en secciones diferenciadas; cada lámina se explica con una ficha de tarea, entradas, revisión, resultado y evidencia. | [Índice y límites del catálogo](../screens/README.md), [matriz narrativa](../screens/narrative-matrix.md), [fichas de las 13 láminas](../screens/fichas-pantalla-v0.1.md) y [plan de capturas](../screens/capture-plan.md). |
 | D · Afirmaciones y evidencias | Fuente, madurez, alcance de lo que respalda y evidencia/decisión pendiente. | [Matriz de afirmaciones y evidencias](../evidence/matriz-afirmaciones-y-evidencias-v0.1.md). |
 | E · Decisiones y glosario | Términos, roles/autoridades pendientes, límites y decisiones por cerrar. | Registro de escenarios, contratos y decisiones del proyecto. |
 
