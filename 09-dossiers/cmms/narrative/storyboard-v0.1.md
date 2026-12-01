@@ -41,6 +41,10 @@ Esta formulación es un hilo de trabajo, no una afirmación de que exista un CMM
 | D · Afirmaciones y evidencias | Fuente, madurez, alcance de lo que respalda y evidencia/decisión pendiente. | [Matriz de afirmaciones y evidencias](../evidence/matriz-afirmaciones-y-evidencias-v0.1.md). |
 | E · Decisiones y glosario | Términos, roles/autoridades pendientes, límites y decisiones por cerrar. | Registro de escenarios, contratos y decisiones del proyecto. |
 
+## Borrador narrativo
+
+El [borrador narrativo del dossier CMMS 2.0](dossier-cmms-2.0-borrador-v0.1.md) convierte este guion en un primer texto continuo. Conserva abiertas la audiencia y la decisión ejecutiva, e identifica las afirmaciones que requieren evidencia adicional.
+
 ## Secuencia de trabajo para pasar del storyboard al dossier
 
 1. Confirmar destinatarios y decisión esperada.
