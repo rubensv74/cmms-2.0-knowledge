@@ -38,7 +38,7 @@ La existencia de un documento, mockup o prototipo no acredita por sí sola el co
 - **A. Bloques y funcionalidades:** catálogo compacto con capacidad, usuario, entradas, salida, madurez y fuente.
 - **B. Diagramas:** contexto y límites del sistema; arquitectura funcional; secuencias de los recorridos decisivos.
 - **C. Pantallas:** fichas visuales de la demo existente y del prototipo; sección separada para conceptos futuros.
-- **D. Evidencia y trazabilidad:** afirmación → fuente/captura → estado → pantalla/capacidad → validación pendiente.
+- **D. Evidencia y trazabilidad:** afirmación → fuente/captura → estado → pantalla/capacidad → validación pendiente. La [matriz de afirmaciones y evidencias](evidence/matriz-afirmaciones-y-evidencias-v0.1.md) fija qué puede sostenerse y con qué límite.
 - **E. Decisiones abiertas, glosario y referencias.**
 
 Mantener la arquitectura funcional separada de cualquier decisión de implementación. Incorporar arquitectura técnica solo si la audiencia debe decidirla y existe una propuesta respaldada.
