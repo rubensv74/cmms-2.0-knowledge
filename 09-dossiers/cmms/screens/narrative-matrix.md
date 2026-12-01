@@ -1,8 +1,10 @@
 # Matriz de narrativa por pantalla — dossier CMMS
 
-**Versión:** 0.1 · 30 de noviembre de 2026  
+**Versión:** 0.2 · 1 de diciembre de 2026  
 **Propósito:** convertir el conjunto visual en explicaciones breves, trazables y utilizables al redactar el dossier.  
 **Límite:** describe la intención funcional de pantallas objetivo. No afirma que estas pantallas estén implementadas.
+
+Para la explicación editorial completa de cada lámina —tarea, entradas, revisión/acciones, resultado esperado, evidencia y límites— consultar las [fichas de pantalla del dossier](fichas-pantalla-v0.1.md). Esta matriz conserva el mapeo funcional entre los marcos individuales, las decisiones humanas, las salidas y la madurez.
 
 ## Cómo enlaza la evidencia existente con la experiencia objetivo
 
