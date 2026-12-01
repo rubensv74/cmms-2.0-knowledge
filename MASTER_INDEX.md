@@ -9,7 +9,7 @@
 - [Conjunto de pantallas CMMS — cobertura y límites](09-dossiers/cmms/screens/README.md)
 - [Matriz de narrativa por pantalla CMMS](09-dossiers/cmms/screens/narrative-matrix.md)
 - [Plan de capturas auténticas CMMS](09-dossiers/cmms/screens/capture-plan.md)
-- [Screenbook conceptual CMMS v0.1](09-dossiers/cmms/screens/cmms-screen-set-v0.1.html)
+- [Catálogo visual conceptual de pantallas CMMS v0.1](09-dossiers/cmms/screens/cmms-screen-set-v0.1.html)
 
 ## Gobierno
 
@@ -32,7 +32,7 @@
 
 ## Modelo funcional
 
-- [Functional Journey — RCM Engineering Route v1.3](02-functional/process-model/functional-journey.md)
+- [Recorrido funcional — ruta de ingeniería RCM v1.3](02-functional/process-model/functional-journey.md)
 - [Matriz persona vs sistema v1.2](02-functional/process-model/human-system-decisions.md)
 - [Maintenance Standards Library — Functional Model](02-functional/process-model/maintenance-standards-library.md)
 - [Maintenance Standards Source Normalization — TouatGaz](02-functional/process-model/maintenance-standards-source-normalization-2026-10-08.md)
