@@ -8,6 +8,7 @@
 
 - [Conjunto de pantallas CMMS — cobertura y límites](09-dossiers/cmms/screens/README.md)
 - [Matriz de narrativa por pantalla CMMS](09-dossiers/cmms/screens/narrative-matrix.md)
+- [Mapa escenario-pantalla E2E-01](09-dossiers/cmms/screens/scenario-screen-map-e2e-01.md)
 - [Plan de capturas auténticas CMMS](09-dossiers/cmms/screens/capture-plan.md)
 - [Catálogo visual conceptual de pantallas CMMS v0.1](09-dossiers/cmms/screens/cmms-screen-set-v0.1.html)
 
