@@ -36,7 +36,7 @@ El [catálogo de pantallas CMMS](cmms-screen-set-v0.1.html) no requiere captura 
 Guardar una ficha junto a cada captura con:
 
 - ID de captura, fecha y persona que la tomó;
-- artefacto fuente, versión/release y ruta;
+- artefacto fuente, versión/publicación y ruta;
 - etapa, vista y escenario/estado seleccionado;
 - interacción observable que la imagen respalda;
 - campos o datos simulados que podrían parecer reales;
