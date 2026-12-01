@@ -53,11 +53,13 @@ Preparar un diagrama de bloques y tres secuencias, no una secuencia por pantalla
 
 Etiquetar los diagramas como modelo funcional cuando no representen integraciones implementadas.
 
+El mapa y la secuencia son material documental sintético. La secuencia reutiliza marcos conceptuales del catálogo; aún no ha pasado una revisión funcional ni una inspección de renderizado en navegador. Las capturas auténticas siguen pendientes.
+
 ## Inventario inicial de pantallas
 
 ### Demo funcional, prototipo y flujo didáctico para el GC
 
-La primera catalogación está en [índice de fuentes y cobertura](screens/README.md), complementada por la [matriz de narrativa](screens/narrative-matrix.md), el [mapa escenario-pantalla E2E-01](screens/scenario-screen-map-e2e-01.md) y el [plan de capturas](screens/capture-plan.md):
+La primera catalogación está en [índice de fuentes y cobertura](screens/README.md), complementada por la [matriz de narrativa](screens/narrative-matrix.md), el [mapa escenario-pantalla E2E-01](screens/scenario-screen-map-e2e-01.md), la [secuencia visual E2E-01](screens/scenario-screen-sequence-e2e-01.html) y el [plan de capturas](screens/capture-plan.md):
 
 - **Demo funcional/pedagógica:** Centro de experiencia P-101, 28 etapas. La validación del propio repositorio la considera apta para demostración pedagógica; sus decisiones y valores de ejemplo no son instrucciones ni configuración corporativa aprobada.
 - **Prototipo de detalle:** Prototipo 04 AMEF–RCM, con siete familias de vistas descritas en su inventario y cierre P04.6 documentado. Usa datos/reglas simulados.
@@ -82,7 +84,7 @@ Cada ficha de pantalla debe explicar: usuario y tarea; propósito; información 
 
 Se ha preparado un conjunto de **13 láminas y 20 marcos representativos** para explicar la experiencia objetivo y sus límites: [índice de fuentes y cobertura](screens/README.md) · [matriz de narrativa por pantalla](screens/narrative-matrix.md) · [mapa escenario-pantalla E2E-01](screens/scenario-screen-map-e2e-01.md) · [plan de capturas auténticas](screens/capture-plan.md) · [catálogo de pantallas HTML](screens/cmms-screen-set-v0.1.html).
 
-El [índice del catálogo de pantallas](screens/README.md) ahora distingue las fuentes existentes: Centro de experiencia P-101 (demo funcional/pedagógica según su validación documentada), Prototipo 04 AMEF–RCM y flujo didáctico del GC. La colección de capturas genuinas para el dossier sigue pendiente. Los marcos del recorrido E2E-01 ya están alineados con el paquete sintético P-101, según el [mapa escenario-pantalla](screens/scenario-screen-map-e2e-01.md). Las 13 láminas nuevas son **conceptos de experiencia objetivo**, no capturas. El inventario se marca como futuro; el asistente AMEF no se presenta como compromiso. Textos de interfaz y contenido del dossier en español de España; se conservan identificadores, estados canónicos y nombres de artefactos cuando son necesarios para la trazabilidad. No se presupone ninguna plataforma.
+El [índice del catálogo de pantallas](screens/README.md) ahora distingue las fuentes existentes: Centro de experiencia P-101 (demo funcional/pedagógica según su validación documentada), Prototipo 04 AMEF–RCM y flujo didáctico del GC. La colección de capturas genuinas para el dossier sigue pendiente. Los marcos del recorrido E2E-01 ya están alineados con el paquete sintético P-101. El [mapa escenario-pantalla](screens/scenario-screen-map-e2e-01.md) documenta la correspondencia y la [secuencia visual E2E-01](screens/scenario-screen-sequence-e2e-01.html) presenta sus diez pasos con las acciones, salidas y límites. Las 13 láminas nuevas son **conceptos de experiencia objetivo**, no capturas. El inventario se marca como futuro; el asistente AMEF no se presenta como compromiso. Textos de interfaz y contenido del dossier en español de España; se conservan identificadores, estados canónicos y nombres de artefactos cuando son necesarios para la trazabilidad. No se presupone ninguna plataforma.
 
 ## Evidencia que falta reunir
 
@@ -107,6 +109,7 @@ Añadir los materiales cuando existan, conservando fuentes editables y exportaci
 ├── evidence/
 ├── diagrams/
 ├── screens/
+│   ├── scenario-screen-sequence-e2e-01.html
 │   ├── current-demo/
 │   ├── didactic-lab/
 │   ├── prototypes/
@@ -121,7 +124,7 @@ No crear archivos vacíos ni duplicar los documentos canónicos. Guardar aquí �
 ## Secuencia de preparación
 
 1. Revisar funcionalmente el registro de escenarios y aprobar el límite del recorrido E2E-01 y la idoneidad de P-101 como caso sintético.
-2. Mapear el escenario aprobado contra las 13 láminas; corregir vacíos o redundancias antes de ampliar pantallas.
+2. Revisar funcionalmente el mapa y la secuencia visual E2E-01; confirmar que los diez pasos, las transiciones y los límites reflejan el escenario antes de ampliar pantallas.
 3. Ejecutar el plan de capturas auténticas y documentar evidencias sin confundirlas con conceptos.
 4. Cerrar audiencia y decisión que debe facilitar el dossier.
 5. Preparar arquitectura funcional y diagramas de secuencia.

@@ -17,7 +17,9 @@
     "actualFinishAt": "2026-10-19T10:20:00+02:00",
     "feedbackCapturedAt": "2026-10-19T10:35:00+02:00",
     "technicalClosedAt": "2026-10-20T11:00:00+02:00",
-    "nextForecastAt": "2026-11-12T00:00:00+01:00"
+    "nextForecastAt": "2026-11-12T00:00:00+01:00",
+    "engineeringDecisionAt": "2026-09-28T15:00:00+02:00",
+    "planReviewAt": "2026-09-30T16:00:00+02:00"
   },
   "asset": {
     "assetId": "DEMO-ASSET-P101",
@@ -247,7 +249,8 @@
         "No hay hallazgos de seguimiento pendientes en este ejemplo"
       ],
       "financialClosure": "OUT_OF_SCOPE"
-    }
+    },
+    "workOrderCode": "WO-2041"
   },
   "completionFeedback": {
     "occurrenceStateAfterAcceptedTechnicalClosure": "FULFILLED",
