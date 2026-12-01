@@ -49,7 +49,7 @@ Se han creado cinco borradores —un mapa de bloques y cuatro secuencias— en e
 
 La secuencia prevista de hallazgo correctivo y la revisión de eficacia se han separado en dos diagramas. Sus contratos tienen distinta madurez: el enlace del hallazgo es parcial y abierto; el criterio y la autoridad locales de eficacia siguen pendientes. Mantenerlos separados evita narrar como cerrado un proceso que aún no está definido.
 
-El mapa de escenarios y la secuencia visual E2E-01 son material documental sintético. La secuencia visual reutiliza marcos conceptuales del catálogo; aún no ha pasado una revisión funcional ni una inspección de renderizado en navegador. El navegador del entorno utilizado bloqueó la apertura local del HTML, por lo que su revisión visual sigue pendiente. Las capturas auténticas de la demo y del prototipo también siguen pendientes.
+El mapa de escenarios y la secuencia visual E2E-01 son material documental sintético. La secuencia reutiliza marcos conceptuales del catálogo. Se inspeccionó en navegador de escritorio la portada y los pasos 4, 7 y 10, y se corrigió el pie final; siguen pendientes la revisión funcional formal, la comprobación responsive/impresión y las capturas auténticas de la demo y del prototipo.
 
 ## Inventario inicial de pantallas
 
