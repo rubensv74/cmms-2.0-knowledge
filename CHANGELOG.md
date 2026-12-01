@@ -2,6 +2,27 @@
 
 Todos los cambios relevantes del repositorio documental se registran aquí.
 
+## [1.2.7] - 2026-12-01
+
+### Matriz de afirmaciones y evidencias del dossier CMMS
+
+- Añadida una matriz que vincula afirmaciones candidatas, fuentes, estado de madurez, alcance de lo que respaldan y validación pendiente.
+- Incluidos límites explícitos para demo, prototipo, caso sintético, conceptos futuros, integraciones y afirmaciones económicas.
+- Enlazada desde el índice del dossier para utilizarla durante la redacción y el ensamblado.
+
+---
+
+## [1.2.6] - 2026-12-01
+
+### Diagramas funcionales para el dossier CMMS
+
+- Añadidos un mapa funcional por bloques y cuatro secuencias: ingeniería a plan, plan a ejecución, hallazgo a seguimiento correctivo y datos reales a revisión de eficacia.
+- Separados el seguimiento correctivo parcial y la revisión de eficacia abierta para no dar por cerrado ninguno de esos procesos.
+- Vinculados los diagramas a los contratos y escenarios fuente; todos permanecen como borradores pendientes de revisión funcional.
+- La documentación registra una inspección visual parcial de escritorio (portada y pasos 4, 7 y 10). Siguen pendientes la revisión funcional formal, la comprobación responsive/impresión y las capturas auténticas del Centro de experiencia y del Prototipo 04.
+
+---
+
 ## [1.2.5] - 2026-12-01
 
 ### Revisión visual y contraste de coherencia de E2E-01
@@ -11,18 +32,6 @@ Todos los cambios relevantes del repositorio documental se registran aquí.
 - La revisión funcional formal, la lectura móvil/tablet, la salida impresa y las capturas auténticas siguen pendientes. No cambian contratos ni gates técnicos.
 
 ---
-
-## [1.2.5] - 2026-12-01
-
-### Diagramas funcionales para el dossier CMMS
-
-- Añadidos un mapa funcional por bloques y cuatro secuencias: ingeniería a plan, plan a ejecución, hallazgo a seguimiento correctivo y datos reales a revisión de eficacia.
-- Separados el seguimiento correctivo parcial y la revisión de eficacia abierta para no dar por cerrado ninguno de esos procesos.
-- Vinculados los diagramas a los contratos y escenarios fuente; todos permanecen como borradores pendientes de revisión funcional.
-- La inspección visual del catálogo sigue pendiente: el navegador de esta sesión bloqueó la apertura del HTML local. Las capturas auténticas del Centro de experiencia y del Prototipo 04 también siguen pendientes.
-
----
-
 
 ## [1.2.4] - 2026-12-01
 
