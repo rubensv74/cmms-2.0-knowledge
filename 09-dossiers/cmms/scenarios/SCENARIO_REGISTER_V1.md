@@ -89,7 +89,7 @@ Activo → consultar fuente y versión identificables → revisar contenido/cobe
 | CONDITION | Punto de medición GAUGE, operador, unidad y umbral | Evaluación según la política | Umbrales, restablecimiento/histéresis y origen de las señales pendientes |
 | COMPOSITE | Reglas y operador ANY/ALL | Qué regla hace accionable la ocurrencia | ALL y semántica compuesta requieren validación |
 
-No se utiliza en P-101 un valor ficticio como threshold de alarma ni se afirma conexión IoT.
+No se utiliza en P-101 un valor ficticio como umbral de alarma ni se afirma conexión IoT.
 
 ### E2E-04 — Hallazgo correctivo
 
@@ -106,7 +106,7 @@ El paquete de datos existente permanece intacto para sus consumidores. El nuevo 
 - El perfil de riesgo figura como pendiente; no se reutiliza un score numérico ni una matriz como regla aprobada.
 - El origen incluye aprobaciones “Aprobado”, pero también exige resolver una advertencia y marca el traspaso como conceptual. El paquete nuevo no convierte esas etiquetas en aprobaciones reales.
 - Costes, detección real, fallos reales y decisión de change request carecen de trazabilidad suficiente para esta historia; se excluyen.
-- No se fija threshold de vibración/temperatura. Las lecturas del paquete son observaciones sintéticas, sin regla universal de alarma.
+- No se fija un umbral de vibración o temperatura. Las lecturas del paquete son observaciones sintéticas, sin regla universal de alarma.
 - Agrupación, materiales, calendario, thresholds y criterio de eficacia siguen pendientes; no se vuelven decisiones implícitas.
 
 ## 6. Fuentes de autoridad
