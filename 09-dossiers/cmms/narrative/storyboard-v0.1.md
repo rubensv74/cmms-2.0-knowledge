@@ -49,6 +49,7 @@ Esta formulación es un hilo de trabajo, no una afirmación de que exista un CMM
 4. Vincular cada afirmación del cuerpo a una fila de la matriz de evidencia.
 5. Completar la sección de necesidad con fuentes internas comprobables y definir qué valor puede validarse.
 6. Redactar el cuerpo principal y anexos; conservar la diferencia entre demo, prototipo, planificado, futuro y abierto.
-7. Renderizar y revisar Word/PDF finales, enlaces y legibilidad antes de distribuir.
+7. Seguir la [propuesta de validación funcional](../evidence/propuesta-validacion-funcional-v0.1.md) antes de ensamblar; separar revisión documental de un eventual piloto operativo.
+8. Renderizar y revisar Word/PDF finales, enlaces y legibilidad antes de distribuir.
 
 **Condición para cerrar el storyboard:** la audiencia y la decisión están definidas, las fuentes de necesidad y valor están identificadas, y cada visual tiene propósito, fuente, estado y límite. Hasta entonces, este archivo guía la preparación; no es la narrativa final.
