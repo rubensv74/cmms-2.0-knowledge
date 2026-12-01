@@ -1,7 +1,7 @@
 # Registro maestro de escenarios CMMS 2.0
 
 **ID:** CMMS-SCENARIOS-01  
-**Versión:** 1.0 · 30 de noviembre de 2026  
+**Versión:** 1.1 · 1 de diciembre de 2026  
 **Estado:** baseline documental inicial; pendiente de revisión funcional.  
 **Ámbito:** capacidades C00–C07 del dossier CMMS; no representa cobertura total de un CMMS empresarial.  
 **Método aplicado:** [escenarios de extremo a extremo y secuencias de pantallas](../../../00-governance/SCENARIO_TO_SCREENBOOK_METHOD_V1.md).
@@ -27,7 +27,7 @@ El paquete P-101 que acompaña a este registro es una historia sintética para e
 | ID | Escenario | Inicio → resultado | Cobertura | Madurez y límite |
 |---|---|---|---|---|
 | CMMS-E2E-01 | De la ingeniería RCM a la ejecución y el aprendizaje | Caso/activo → decisión RCM → plan de escenario → siguiente ocurrencia → orden preventiva → ejecución → cierre técnico → evidencia para revisión | C00, C01, C03–C07 | PLANNED + datos sintéticos; no es un entorno de ejecución integrado. Aprobación y publicación solo se simulan en el caso didáctico. |
-| CMMS-E2E-02 | Adopción de un estándar en el plan del proyecto | Activo → fuente/versión → aplicabilidad → aceptar/adaptar/excluir con motivo → revisión del plan → traspaso al ciclo operacional | C00, C02, C03–C07 | PLANNED / OPEN. La fuente y la adopción por proyecto están pendientes; comparte el tramo operativo de E2E-01. |
+| CMMS-E2E-02 | Revisar una fuente y decidir si puede pasar al plan | Evidencia de origen → revisión de procedencia/contenido → aplicabilidad → devolución justificada → fuente pendiente de completar | C00, C02, C03 | PLANNED / OPEN. Fuente real TouatGaz normalizada; la cifra de frecuencia de la candidata no está validada y MSL-G03 sigue abierto. La secuencia documenta la rama de devolución, no la adopción exitosa. |
 | CMMS-E2E-03 | Demanda por tiempo, contador o condición | Plan/política → previsión → liberación/vencimiento → ocurrencia → materialización explícita de la siguiente orden de trabajo | C03–C05 | Contrato TRG-G01; política/calendario/preparación local por validar. P-101 ejemplifica solo TIEMPO. |
 | CMMS-E2E-04 | Hallazgo con seguimiento correctivo | Ejecución → hallazgo → decisión de seguimiento → vínculo a una orden de trabajo correctiva → ejecución/cierre | C06–C07 | PARCIAL / OPEN. El vínculo entre hallazgo y orden de trabajo está modelado; la recepción, el diagnóstico, la prioridad y la autorización requieren análisis funcional. |
 | CMMS-E2E-05 | Información de retorno y revisión de eficacia | datos reales y hallazgos aceptados → evaluación acordada → propuesta de cambio → revisión gobernada | C06–C07 con retorno a C01/C03 | PLANNED / OPEN. Está definida la semántica de la información de retorno; no hay un criterio local de eficacia ni evidencias suficientes para afirmarla. |
@@ -38,7 +38,7 @@ El paquete P-101 que acompaña a este registro es una historia sintética para e
 |---|---|---|
 | C00 · Caso y contexto de activo | E2E-01, E2E-02 | Caso sintético candidato para demostración; no es un registro productivo del maestro de activos |
 | C01 · Ingeniería RCM | E2E-01, E2E-05 | recorrido y Centro de experiencia P-101; decisiones del ejemplo no ratificadas |
-| C02 · Adopción de estándares | E2E-02 | Contrato MSL; fuente/adopción de proyecto pendientes |
+| C02 · Adopción de estándares | E2E-02 | Fuente real normalizada y contrato MSL-G02; frecuencia parcial y adopción por proyecto pendientes (MSL-G03) |
 | C03 · Plan del proyecto | E2E-01, E2E-02, E2E-03 | Plan versionado objetivo; autoridad de revisión/publicación pendiente |
 | C04 · Disparadores y demanda | E2E-01, E2E-03 | El contrato separa la previsión, ocurrencia, ReleaseAt, DueAt y WO |
 | C05 · Preparación/programación | E2E-01, E2E-03 | Contrato contrastado con referencias; calendario/capacidad/preparación local pendientes |
