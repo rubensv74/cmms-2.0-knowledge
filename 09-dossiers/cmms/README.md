@@ -22,7 +22,7 @@ La existencia de un documento, mockup o prototipo no acredita por sí sola el co
 
 ## Paquete de contenidos
 
-El [guion editorial provisional](narrative/storyboard-v0.1.md) organiza la historia para los recorridos E2E-01 a E2E-05 y deja pendientes la audiencia y la decisión formal. Ya está redactado el [borrador narrativo del dossier CMMS 2.0](narrative/dossier-cmms-2.0-borrador-v0.1.md), aún sujeto a revisión funcional y editorial.
+El [guion editorial provisional](narrative/storyboard-v0.1.md) organiza la historia para los recorridos E2E-01 a E2E-05 y deja pendientes la audiencia y la decisión formal. Ya está redactado el [borrador narrativo del dossier CMMS 2.0](narrative/dossier-cmms-2.0-borrador-v0.2.md), aún sujeto a revisión funcional y editorial.
 
 ### Cuerpo principal
 
