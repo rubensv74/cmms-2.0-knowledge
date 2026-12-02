@@ -44,7 +44,7 @@
     "linkId": "DEMO-FOLLOWUP-LINK-P101-001",
     "executionFindingId": "DEMO-FIND-P101-001",
     "correctiveWorkOrderId": "DEMO-WO-P101-CORR-3301",
-    "linkStatusCode": "LINKED_FOR_SCENARIO_ONLY"
+    "linkStateLabel": "Relación didáctica registrada; el contrato no define estados del vínculo"
   },
   "correctiveWorkOrder": {
     "workOrderId": "DEMO-WO-P101-CORR-3301",
