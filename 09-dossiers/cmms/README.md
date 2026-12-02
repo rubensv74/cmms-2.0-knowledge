@@ -1,6 +1,9 @@
 # Dossier CMMS 2.0 — espacio de preparación
 
-**Estado:** primer borrador narrativo creado; pendiente de revisión funcional, evidencias visuales y ensamblado editorial.  
+> **Estado vigente — 2 de diciembre de 2026.** El dossier narrativo previo fue rechazado y no es baseline. La preparación nueva se ha reservado en [`gerencia/`](gerencia/README.md) y parte del documento funcional hacia un recorrido de pantallas conceptuales con datos sintéticos. No se desarrollará en Canvas. El material que sigue describe trabajo previo y solo podrá reutilizarse tras cotejarlo con la fuente funcional; sus pantallas no están aprobadas como dossier para Gerencia.
+
+
+**Estado anterior (superado):** el borrador narrativo y el enfoque visual de esta etapa fueron rechazados; se conservan como material histórico, no como baseline.  
 **Uso:** reunir evidencia y materiales visuales antes de construir la narrativa.  
 **Audiencia:** dirección y representantes funcionales por confirmar; decisión esperada del dossier pendiente de concretar.
 
