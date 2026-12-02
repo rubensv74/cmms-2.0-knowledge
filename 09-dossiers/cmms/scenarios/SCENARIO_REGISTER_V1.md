@@ -1,7 +1,7 @@
 # Registro maestro de escenarios CMMS 2.0
 
 **ID:** CMMS-SCENARIOS-01  
-**Versión:** 1.3 · 2 de diciembre de 2026  
+**Versión:** 1.4 · 2 de diciembre de 2026  
 **Estado:** baseline documental inicial; pendiente de revisión funcional.  
 **Ámbito:** capacidades C00–C07 del dossier CMMS; no representa cobertura total de un CMMS empresarial.  
 **Método aplicado:** [escenarios de extremo a extremo y secuencias de pantallas](../../../00-governance/SCENARIO_TO_SCREENBOOK_METHOD_V1.md).
@@ -104,9 +104,17 @@ La secuencia conceptual de cinco pasos está en la [secuencia E2E-04](../screens
 
 **Límites:** el paquete original E2E-01 mantiene findings vacío; E2E-04 es una variante narrativa separada. El ejemplo no establece diagnóstico, prioridad, autorización, roles, criterios de agrupación ni workflow local. La secuencia representa una experiencia conceptual, no una operación aprobada o implementada.
 
-### E2E-05 — Eficacia
+### E2E-05 — Información de retorno y revisión de eficacia
 
-El ciclo puede terminar en revisión solicitada o propuesta de cambio. No debe aparecer como mejora confirmada o nueva versión publicada sin baseline, historial, criterio y autoridad.
+**Objetivo:** reunir el feedback aceptado de una orden preventiva y comprobar si existe evidencia suficiente para una revisión humana de eficacia, sin inventar una conclusión ni cambiar el plan automáticamente.
+
+La [secuencia E2E-05](../screens/scenario-screen-sequence-e2e-05.html), el [mapa de pantallas](../screens/scenario-screen-map-e2e-05.md) y el [paquete sintético de revisión](cases/E2E05_P101_SYNTHETIC_EFFECTIVENESS_REVIEW_V1.json) reutilizan como fuente los datos didácticos de E2E-01. No modifican su paquete original.
+
+**Recorrido:** abrir la revisión asociada a WO-2041 → reunir resultado, tiempos, esfuerzo, lecturas y hallazgos → comprobar baseline, tendencia, umbrales, perfil de riesgo y criterio local → registrar la solicitud de evidencia pendiente y mantener la revisión OPEN.
+
+**Resultado del ejemplo:** el paquete muestra una ejecución, dos lecturas sin umbral gobernado, cero hallazgos y una revisión OPEN. La interacción de solicitar más evidencia es una propuesta didáctica, no una decisión registrada en el paquete fuente. No se afirma eficacia, ineficacia, cambio de intervalo o mejora. El plan permanece sin cambios.
+
+**Límites:** la revisión funcional local debe definir baseline, fuentes e historial, indicadores y reglas de cálculo, criterios/umbrales de decisión, periodicidad y autoridad. Hasta acordarlos, el recorrido termina correctamente con evidencia preparada y decisión de eficacia pendiente.
 
 ## 5. Reconciliación del paquete de datos P-101 de origen
 
