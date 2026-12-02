@@ -2,6 +2,17 @@
 
 Todos los cambios relevantes del repositorio documental se registran aquí.
 
+## [1.3.2] - 2026-12-02
+
+### Revisión del dossier con E2E-04
+
+- Actualizado el borrador narrativo para incluir la variante sintética P-101 con hallazgo correctivo y sus límites contractuales/operativos.
+- Ampliada la propuesta de validación para revisar E2E-03 y E2E-04, incluida la idempotencia temporal y la separación de la orden correctiva.
+- Alineados storyboard, fichas de pantalla e índice del dossier con el registro actualizado de escenarios.
+- Confirmado que el caso original P-101 de E2E-01 sigue sin hallazgos y no se sobrescribe con la variante de E2E-04.
+
+---
+
 ## [1.3.1] - 2026-12-01
 
 ### Primer borrador narrativo del dossier CMMS 2.0
