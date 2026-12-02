@@ -23,6 +23,8 @@
     "workOrderId": "DEMO-WO-P101-2041-FINDING-VAR",
     "assetId": "DEMO-ASSET-P101",
     "findingTypeCode": "DEMO_OBSERVATION",
+    "jobPlanOperationId": null,
+    "operationReferenceNote": "No se asigna una operación concreta en este ejemplo; el campo solo aplica cuando es pertinente.",
     "findingTypeLabel": "Observación de ejecución (código sintético, sin catálogo aprobado)",
     "description": "Se observa acumulación de lubricante en la base del soporte del rodamiento.",
     "foundAt": "2026-10-19T10:12:00+02:00",
@@ -81,6 +83,7 @@
       "closureId": "DEMO-WOC-P101-CORR-3301",
       "technicalClosedAt": "2026-10-22T10:00:00+02:00",
       "closedBy": "Planner de demostración (actor funcional provisional)",
+      "closureResultCode": null,
       "closureResultLabel": "Aceptado en el caso didáctico; catálogo local no definido",
       "validationNotes": "Resultado y actuales sintéticos comprobados; vínculo al hallazgo de origen conservado.",
       "dataQualityStatusCode": "COMPLETE",
@@ -96,7 +99,13 @@
     }
   },
   "preventiveClosure": {
+    "closureId": "DEMO-WOC-P101-2041-FINDING-VAR",
     "technicalClosedAt": "2026-10-19T11:00:00+02:00",
+    "closedBy": "Planner de demostración (actor funcional provisional)",
+    "closureResultCode": null,
+    "closureResultLabel": "Cierre sintético con hallazgo ya vinculado a seguimiento",
+    "validationNotes": "La relación a la WO correctiva se confirma antes del cierre; la preventiva no absorbe la reparación.",
+    "dataQualityStatusCode": "COMPLETE_WITH_WARNINGS",
     "openFollowUpCount": 1,
     "condition": "El hallazgo de reparación queda vinculado a la orden correctiva WO-3301 antes del cierre técnico de la preventiva."
   },
