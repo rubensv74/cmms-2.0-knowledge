@@ -25,7 +25,7 @@ El dossier no atribuirá patrocinio, aprobación, resultados ni decisiones a per
 
 La preparación se realizará en esta secuencia:
 
-1. Fijar la edición del documento funcional que gobierna el trabajo.
+1. Fijar la base de fuentes: la v0.20 es la última especificación consolidada localizada, pero su baseline se declara en borrador. Contrastar su alcance con Product Truth, Decision Register, journey y contratos funcionales vigentes; usar la precedencia documental del repositorio y registrar los asuntos abiertos.
 2. Traducir su alcance completo a una matriz interna de cobertura, sin trasladar sus identificadores ni jerga al dossier.
 3. Definir uno o más recorridos sintéticos que expliquen el ciclo de mantenimiento y sus rutas alternativas.
 4. Diseñar una secuencia de pantallas que cubra esas tareas y decisiones. El número de pantallas se decidirá por la experiencia necesaria, no por el número de requisitos.
@@ -49,7 +49,7 @@ La matriz interna tendrá que comprobar que la secuencia representa todo el alca
 - revisión de resultados y propuesta de cambios gobernados, sin modificar silenciosamente una versión publicada;
 - decisiones que corresponden a una persona, respuesta del sistema, bloqueos y asuntos que quedan pendientes.
 
-La secuencia deberá cubrir todo el alcance aprobado o identificar explícitamente, en la matriz interna, cualquier elemento que no pueda representarse y la razón. No se añadirá alcance por intuición.
+La secuencia deberá cubrir el alcance confirmado por las fuentes vigentes o identificar explícitamente, en la matriz interna, cualquier detalle abierto, límite o elemento que no pueda representarse y la razón. No se añadirá alcance por intuición. La copia v0.20 incluye preparación específica para Canvas; esa parte de implementación no gobierna este encargo y no aparecerá como una decisión del dossier.
 
 ## 5. Límites obligatorios
 
@@ -106,4 +106,4 @@ Una candidata estará preparada para revisión de Gerencia solo si:
 
 ## 9. Estado y siguiente paso
 
-Este encargo no autoriza a saltar directamente al diseño de pantallas. La siguiente etapa es fijar la edición funcional de referencia y producir la matriz de cobertura. El storyboard se presentará como siguiente gate cuando permita verificar el recorrido completo antes de la composición visual.
+Este encargo no autoriza a saltar directamente al diseño de pantallas. La revisión de fuentes ya identificó que la v0.20 es la última especificación consolidada localizada, no una baseline aprobada; el paquete canónico del repositorio es modular y contiene aspectos aún abiertos. La siguiente etapa es registrar esa base de fuentes y producir la matriz de cobertura, diferenciando lo confirmado de lo pendiente. El storyboard será el siguiente gate antes de la composición visual.
