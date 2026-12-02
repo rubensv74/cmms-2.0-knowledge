@@ -1,7 +1,7 @@
 # Registro maestro de escenarios CMMS 2.0
 
 **ID:** CMMS-SCENARIOS-01  
-**Versión:** 1.4 · 2 de diciembre de 2026  
+**Versión:** 1.5 · 2 de diciembre de 2026  
 **Estado:** baseline documental inicial; pendiente de revisión funcional.  
 **Ámbito:** capacidades C00–C07 del dossier CMMS; no representa cobertura total de un CMMS empresarial.  
 **Método aplicado:** [escenarios de extremo a extremo y secuencias de pantallas](../../../00-governance/SCENARIO_TO_SCREENBOOK_METHOD_V1.md).
@@ -30,7 +30,7 @@ El paquete P-101 que acompaña a este registro es una historia sintética para e
 | CMMS-E2E-02 | Revisar una fuente y decidir si puede pasar al plan | Evidencia de origen → revisión de procedencia/contenido → aplicabilidad → devolución justificada → fuente pendiente de completar | C00, C02, C03 | PLANNED / OPEN. Fuente real TouatGaz normalizada; la cifra de frecuencia de la candidata no está validada y MSL-G03 sigue abierto. La secuencia documenta la rama de devolución, no la adopción exitosa. |
 | CMMS-E2E-03 | Materialización de demanda temporal sin duplicados | Política TIME → previsión → liberación de ocurrencia → materialización de orden → reintento idempotente → evento DueAt | C03–C04 | Basado en TRG-G01 y caso totalmente sintético. No acredita runtime local. METER y CONDITION quedan pendientes de fuentes e integración validadas. |
 | CMMS-E2E-04 | Hallazgo con seguimiento correctivo | Ejecución preventiva → hallazgo → decisión explícita → FollowUpWorkOrderLink → WO correctiva → ejecución → cierre técnico | C06–C07 | PLANNED / OPEN. WM-G05 define hallazgo, vínculo y separación de scope; la secuencia usa una variante sintética. Diagnóstico, prioridad, autorización y workflow local siguen pendientes. |
-| CMMS-E2E-05 | Información de retorno y revisión de eficacia | datos reales y hallazgos aceptados → evaluación acordada → propuesta de cambio → revisión gobernada | C06–C07 con retorno a C01/C03 | PLANNED / OPEN. Está definida la semántica de la información de retorno; no hay un criterio local de eficacia ni evidencias suficientes para afirmarla. |
+| CMMS-E2E-05 | Preparar información de retorno para una revisión de eficacia | feedback de ejecución sintético → comprobar evidencia disponible → identificar brechas → mantener la revisión OPEN y solicitar referencias | C06–C07 con retorno a C01/C03 | PLANNED / OPEN. No hay baseline, tendencia, umbrales, criterio ni autoridad local; no se concluye eficacia ni se propone un cambio del plan. |
 
 ### Cobertura por capacidad
 
