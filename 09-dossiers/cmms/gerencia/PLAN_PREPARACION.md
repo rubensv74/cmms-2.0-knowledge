@@ -13,6 +13,13 @@ Este plan gobierna la nueva preparación. Sigue el ciclo de versiones de AssetPl
 | 6. Revisión adversarial y no regresión | Contrastar afirmaciones, visuales, datos y estados con la fuente congelada. Comparar la candidata con el storyboard/matriz y con la versión candidata anterior; justificar cada cambio, traslado, fusión u omisión. Leerla como Gerencia, no como equipo de repositorio. | Registro de cambios actualizado y lista de hallazgos resueltos o pendientes. | No avanzar con pérdidas inexplicadas, inconsistencias críticas o falsas afirmaciones. |
 | 7. Publicación de candidata | Generar Word y PDF sincronizados desde una única fuente editable. Revisar todas las páginas renderizadas, títulos, captions, enlaces, secuencia, legibilidad y marcadores disponibles. | Pareja de archivos con idéntica versión y estado «Candidata para revisión». | Rubén revisa y decide si se corrige, se aprueba o se descarta. |
 
+## Estado de ejecución — 2 de diciembre de 2026
+
+- **Fase 0 — Base de fuentes:** completada como base de trabajo. Se determinó que v0.20 es la última especificación consolidada localizada, con alcance confirmado y baseline aún en borrador; se contrastará con las fuentes canónicas del repositorio y no se presentará como release funcional aprobado.
+- **Fase 1 — Matriz de cobertura:** borrador v0.1 creado y revisado de forma independiente. Cubre los requisitos NAPP-FR-001…026 y las capacidades C00…C07, e incorpora los límites de datos, estados abiertos y exclusiones.
+- **Fase 2 — Caso sintético y storyboard:** siguiente. Se recomienda crear un caso sintético coherente con linaje propio; no se reutilizarán datos P-101 contradictorios sin conciliación.
+- **Composición visual:** aún no iniciada.
+
 ## Reglas de versionado
 
 - La nueva línea comienza sin baseline aprobada. El dossier anterior rechazado no ocupa la versión 0.1 de esta línea ni se usa como referencia de no regresión.
