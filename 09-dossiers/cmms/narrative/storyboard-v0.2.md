@@ -38,7 +38,7 @@ Esta formulación es un hilo de trabajo, no una afirmación de que exista un CMM
 | A · Bloques y funcionalidades | Responsabilidad, entradas, decisiones humanas, salidas, madurez y fuente. | [Arquitectura funcional por bloques](../diagrams/arquitectura-funcional-cmms-v0.1.md) y registro C00–C07. |
 | B · Diagramas de proceso | Ingeniería → plan; plan → ejecución; hallazgo → seguimiento; actuals → revisión de eficacia. | [Índice de diagramas funcionales](../diagrams/README.md). |
 | C · Pantallas | Demo, prototipo, flujo didáctico para el GC y experiencia objetivo en secciones diferenciadas; cada lámina se explica con una ficha de tarea, entradas, revisión, resultado y evidencia. | [Índice y límites del catálogo](../screens/README.md), [matriz narrativa](../screens/narrative-matrix.md), [fichas de las 13 láminas](../screens/fichas-pantalla-v0.1.md) y [plan de capturas](../screens/capture-plan.md). |
-| D · Afirmaciones y evidencias | Fuente, madurez, alcance de lo que respalda y evidencia/decisión pendiente. | [Matriz de afirmaciones y evidencias](../evidence/matriz-afirmaciones-y-evidencias-v0.1.md). |
+| D · Afirmaciones y evidencias | Fuente, madurez, alcance de lo que respalda y evidencia/decisión pendiente. | [Matriz de afirmaciones y evidencias](../evidence/matriz-afirmaciones-y-evidencias-v0.2.md). |
 | E · Decisiones y glosario | Términos, roles/autoridades pendientes, límites y decisiones por cerrar. | Registro de escenarios, contratos y decisiones del proyecto. |
 
 ## Borrador narrativo
@@ -53,7 +53,7 @@ El [borrador narrativo del dossier CMMS 2.0](dossier-cmms-2.0-borrador-v0.3.md) 
 4. Vincular cada afirmación del cuerpo a una fila de la matriz de evidencia.
 5. Completar la sección de necesidad con fuentes internas comprobables y definir qué valor puede validarse.
 6. Redactar el cuerpo principal y anexos; conservar la diferencia entre demo, prototipo, planificado, futuro y abierto.
-7. Seguir la [propuesta de validación funcional](../evidence/propuesta-validacion-funcional-v0.1.md) antes de ensamblar; separar revisión documental de un eventual piloto operativo.
+7. Seguir la [propuesta de validación funcional](../evidence/propuesta-validacion-funcional-v0.2.md) antes de ensamblar; separar revisión documental de un eventual piloto operativo.
 8. Renderizar y revisar Word/PDF finales, enlaces y legibilidad antes de distribuir.
 
 **Condición para cerrar el storyboard:** la audiencia y la decisión están definidas, las fuentes de necesidad y valor están identificadas, y cada visual tiene propósito, fuente, estado y límite. Hasta entonces, este archivo guía la preparación; no es la narrativa final.
