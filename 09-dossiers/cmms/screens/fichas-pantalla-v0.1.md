@@ -130,7 +130,7 @@ Las entradas nombran información que la pantalla necesitaría según los contra
 - **Revisión y acciones:** el ejecutor registra lo observado y el resultado real por operación. El sistema conserva la relación con la orden y el paquete/revisión; la hoja de comprobación es un espacio interno de ejecución, no un módulo autónomo asumido. El tratamiento sin conexión no está comprometido.
 - **Resultado esperado:** información de retorno asociada a la orden, lista para comprobación y cierre técnico; un hallazgo puede enlazar con trabajo correctivo separado sujeto a proceso gobernado.
 - **Siguiente paso:** WO-04; si hay hallazgo, proceso correctivo definido por su contrato y autoridad.
-- **Estado y evidencia:** conceptos apoyados por contratos de ejecución/feedback; validación operativa local pendiente. La pantalla no es captura de runtime.
+- **Estado y evidencia:** conceptos apoyados por contratos de ejecución/feedback; validación operativa local pendiente. La pantalla no es captura de runtime. E2E-04 usa una variante sintética del P-101 con hallazgo; el paquete original E2E-01 permanece intacto y sin hallazgos.
 - **Límite y pie sugerido:** «La pantalla ilustra la captura prevista de resultados. El flujo correctivo está parcialmente abierto y no se presume funcionamiento sin conexión».
 
 ### 12 · WO-04 — Cierre técnico
