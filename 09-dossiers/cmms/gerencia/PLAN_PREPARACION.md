@@ -17,8 +17,11 @@ Este plan gobierna la nueva preparación. Sigue el ciclo de versiones de AssetPl
 
 - **Fase 0 — Base de fuentes:** completada como base de trabajo. Se determinó que v0.20 es la última especificación consolidada localizada, con alcance confirmado y baseline aún en borrador; se contrastará con las fuentes canónicas del repositorio y no se presentará como release funcional aprobado.
 - **Fase 1 — Matriz de cobertura:** borrador v0.1 creado y revisado de forma independiente. Cubre los requisitos NAPP-FR-001…026 y las capacidades C00…C07, e incorpora los límites de datos, estados abiertos y exclusiones.
-- **Fase 2 — Caso sintético y storyboard:** siguiente. Se recomienda crear un caso sintético coherente con linaje propio; no se reutilizarán datos P-101 contradictorios sin conciliación.
-- **Composición visual:** aún no iniciada.
+- **Fase 2 — Caso sintético y storyboard:** completada como propuesta v0.1. Se usa P-204 ficticia con linaje propio; no se reutilizan datos P-101.
+- **Fase 3 — Pantallas conceptuales:** primera secuencia completa creada en 12 pantallas; incorporada a un cuaderno editable y a su PDF. El primer render se corrigió para mantener cada explicación en la misma página que su pantalla.
+- **Revisión funcional y visual:** se contrastó el recorrido con la matriz y el storyboard. Se añadió la cadena función–fallo funcional–modo de fallo y se deja el criterio de riesgo como pendiente; no se inventa una puntuación.
+- **Gate actual:** candidata visual v0.1 preparada para revisión de Rubén. La revisión del render confirmó 15 páginas, índice interno con 12 enlaces y 14 marcadores de navegación. La candidata no está aprobada.
+- **Fase 4 — Narrativa y dossier completo:** pendiente; se construirá después de incorporar las observaciones sobre el recorrido.
 
 ## Reglas de versionado
 
