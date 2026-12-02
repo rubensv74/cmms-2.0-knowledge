@@ -66,6 +66,13 @@
       "actualStartAt": "2026-10-21T09:00:00+02:00",
       "actualFinishAt": "2026-10-21T11:00:00+02:00",
       "feedbackCapturedAt": "2026-10-21T11:10:00+02:00",
+      "performedBy": "Ejecutor de demostración (actor no asociado a un rol aprobado)",
+      "executionSubmittedAt": "2026-10-21T11:10:00+02:00",
+      "submittedBy": "Ejecutor de demostración (actor no asociado a un rol aprobado)",
+      "validationStatusCode": null,
+      "validationStatusLabel": "Validado en el caso didáctico; catálogo local pendiente",
+      "validatedAt": "2026-10-22T10:00:00+02:00",
+      "validatedBy": "Planner de demostración (actor funcional provisional)",
       "executionResultCode": "COMPLETED_AS_PLANNED",
       "actualLaborHours": 2.0,
       "repairDescription": "Actuación correctiva de ejemplo completada según un paquete de ejecución didáctico; no se especifican instrucciones técnicas."
