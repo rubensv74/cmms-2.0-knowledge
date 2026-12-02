@@ -6,7 +6,7 @@
 
 ## Criterio editorial
 
-Para el método repetible, consultar [Método de escenarios de extremo a extremo y secuencias de pantallas](../../00-governance/SCENARIO_TO_SCREENBOOK_METHOD_V1.md). Las aplicaciones iniciales están documentadas en el [registro de escenarios CMMS](scenarios/SCENARIO_REGISTER_V1.md): E2E-01 usa el [paquete sintético P-101](scenarios/cases/P101_SYNTHETIC_CASE_PACK_V1.json), y E2E-02 dispone de un [paquete de revisión de fuente](scenarios/cases/E2E02_TOUATGAZ_303_SYNTHETIC_REVIEW_V1.json) que separa evidencia TouatGaz normalizada de decisiones sintéticas. Sus [secuencias visuales](screens/README.md) guían el catálogo; E2E-03 ilustra la demanda temporal idempotente y queda conectado a su [caso sintético](scenarios/cases/E2E03_TIME_SYNTHETIC_CASE_PACK_V1.json). E2E-04 se apoya en una variante P-101 con hallazgo sintético, disponible en su [paquete de caso](scenarios/cases/E2E04_P101_SYNTHETIC_FINDING_V1.json). No sustituyen contratos ni decisiones de CMMS.
+Para el método repetible, consultar [Método de escenarios de extremo a extremo y secuencias de pantallas](../../00-governance/SCENARIO_TO_SCREENBOOK_METHOD_V1.md). Las aplicaciones iniciales están documentadas en el [registro de escenarios CMMS](scenarios/SCENARIO_REGISTER_V1.md): E2E-01 usa el [paquete sintético P-101](scenarios/cases/P101_SYNTHETIC_CASE_PACK_V1.json), y E2E-02 dispone de un [paquete de revisión de fuente](scenarios/cases/E2E02_TOUATGAZ_303_SYNTHETIC_REVIEW_V1.json) que separa evidencia TouatGaz normalizada de decisiones sintéticas. Sus [secuencias visuales](screens/README.md) guían el catálogo; E2E-03 ilustra la demanda temporal idempotente y queda conectado a su [caso sintético](scenarios/cases/E2E03_TIME_SYNTHETIC_CASE_PACK_V1.json). E2E-04 se apoya en una variante P-101 con hallazgo sintético, disponible en su [paquete de caso](scenarios/cases/E2E04_P101_SYNTHETIC_FINDING_V1.json); E2E-05 prepara una revisión de eficacia con el [paquete sintético de evidencia](scenarios/cases/E2E05_P101_SYNTHETIC_EFFECTIVENESS_REVIEW_V1.json). No sustituyen contratos ni decisiones de CMMS.
 
 Tomar como referencia el dossier de AssetPlan: un cuerpo principal que explique el caso y la decisión, seguido de anexos que permitan revisar bloques funcionales, diagramas y pantallas. Adaptar su profundidad a CMMS y evitar ampliar el alcance por acumulación de ideas.
 
@@ -22,7 +22,7 @@ La existencia de un documento, mockup o prototipo no acredita por sí sola el co
 
 ## Paquete de contenidos
 
-El [guion editorial provisional](narrative/storyboard-v0.1.md) organiza la historia para los recorridos E2E-01 a E2E-04 y deja pendientes la audiencia y la decisión formal. Ya está redactado el [borrador narrativo del dossier CMMS 2.0](narrative/dossier-cmms-2.0-borrador-v0.1.md), aún sujeto a revisión funcional y editorial.
+El [guion editorial provisional](narrative/storyboard-v0.1.md) organiza la historia para los recorridos E2E-01 a E2E-05 y deja pendientes la audiencia y la decisión formal. Ya está redactado el [borrador narrativo del dossier CMMS 2.0](narrative/dossier-cmms-2.0-borrador-v0.1.md), aún sujeto a revisión funcional y editorial.
 
 ### Cuerpo principal
 
@@ -57,7 +57,7 @@ El mapa de escenarios y la secuencia visual E2E-01 son material documental sint�
 
 ### Demo funcional, prototipo y flujo didáctico para el GC
 
-La catalogación está en [índice de fuentes y cobertura](screens/README.md), complementada por las [fichas de pantalla](screens/fichas-pantalla-v0.1.md), los mapas y secuencias visuales E2E-01 a E2E-04 y el [plan de capturas](screens/capture-plan.md):
+La catalogación está en [índice de fuentes y cobertura](screens/README.md), complementada por las [fichas de pantalla](screens/fichas-pantalla-v0.1.md), los mapas y secuencias visuales E2E-01 a E2E-05 y el [plan de capturas](screens/capture-plan.md):
 
 - **Demo funcional/pedagógica:** Centro de experiencia P-101, 28 etapas. La validación del propio repositorio la considera apta para demostración pedagógica; sus decisiones y valores de ejemplo no son instrucciones ni configuración corporativa aprobada.
 - **Prototipo de detalle:** Prototipo 04 AMEF–RCM, con siete familias de vistas descritas en su inventario y cierre P04.6 documentado. Usa datos/reglas simulados.
