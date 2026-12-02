@@ -1,8 +1,8 @@
 # Storyboard v0.1 — Recorrido visual del CMMS para Gerencia
 
-**Estado:** propuesta de storyboard para preparar la primera secuencia completa de pantallas.  
+**Estado:** storyboard v0.1 utilizado como base de la candidata visual v0.1; pendiente de revisión de Rubén.  
 **Base:** matriz de cobertura funcional v0.1 y fuentes funcionales localizadas a 2 de diciembre de 2026.  
-**Uso:** revisión interna antes de componer las maquetas visuales.  
+**Uso:** referencia interna de la secuencia, los datos sintéticos y los límites incorporados en las maquetas.  
 **Idioma previsto para las pantallas y el dossier:** español de España.
 
 ## 1. Idea narrativa
@@ -23,9 +23,9 @@ Todo el caso y los datos descritos aquí son inventados para la maqueta. No repr
 - **Ruta de ingeniería:** el especialista revisa evidencia sintética y recibe una recomendación explicable de seguimiento basado en condición; la decisión final sigue siendo humana.
 - **Ruta alternativa/complementaria:** una guía de bombas creada expresamente para la demostración aporta actividades de ejemplo. La persona revisa su contenido, determina aplicabilidad y justifica cualquier adaptación. La guía no se presenta como estándar corporativo ni OEM real.
 - **Plan del proyecto:** reúne actividades del ejemplo procedentes de una o ambas rutas; la revisión y publicación mostradas son simuladas.
-- **Triggering:** frecuencia y fechas demostrativas se etiquetan como regla y datos sintéticos. No se extrapolan a una política aprobada.
+- **Demanda preventiva:** frecuencia y fechas demostrativas se etiquetan como regla y datos sintéticos. No se extrapolan a una política aprobada.
 - **Ejecución:** lecturas y observaciones inventadas; sin umbrales de aceptación aprobados. Una lectura no se convierte automáticamente en diagnóstico o alarma.
-- **Eficacia:** el ejemplo termina «No evaluable» si no hay baseline o criterio suficiente. La pantalla muestra qué evidencia falta y permite proponer una revisión, sin cambiar el plan publicado.
+- **Eficacia:** el ejemplo termina «No evaluable» si no hay referencia inicial o criterio suficiente. La pantalla muestra qué evidencia falta y permite proponer una revisión, sin cambiar el plan publicado.
 
 **Control de datos:** no se reutilizarán valores de las fixtures candidatas P-101 hasta reconciliar sus inconsistencias. Los datos del caso P-204 tendrán una ficha propia, todos los campos numéricos llevarán etiqueta sintética y cada regla numérica tendrá un pie que aclare que no es una política aprobada.
 

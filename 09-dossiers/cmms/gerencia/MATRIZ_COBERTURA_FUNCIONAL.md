@@ -1,7 +1,7 @@
 # Matriz de cobertura funcional — Dossier CMMS para Gerencia
 
-**Versión:** 0.1 · 2 de diciembre de 2026  
-**Estado:** matriz interna v0.1 revisada de forma independiente; preparada para el storyboard. No es material del dossier para Gerencia.  
+**Versión:** 0.2 · 2 de diciembre de 2026  
+**Estado:** matriz interna v0.2 revisada de forma independiente y contrastada con el cuaderno visual v0.1. No es material del dossier para Gerencia.  
 **Uso:** asegurar que el futuro conjunto de pantallas explica el alcance funcional sin convertirlo en especificación técnica ni presentar como aprobado lo que sigue abierto.  
 **No incluir en el dossier de Gerencia:** esta matriz contiene IDs, referencias y estados internos para trazabilidad.
 
@@ -101,7 +101,7 @@ Una pantalla de preparación puede señalar con una nota sencilla que los permis
 
 Regla visual: una duda no se rellenará con una respuesta plausible. La pantalla puede mostrar el dato ausente, el bloqueo, la decisión requerida o el estado «pendiente/no evaluable».
 
-## 6. Recorrido visual propuesto para revisar antes del diseño
+## 6. Recorrido visual materializado en la candidata v0.1
 
 Sin fijar cantidad final de pantallas, la lectura debería seguir este hilo:
 
@@ -115,7 +115,22 @@ Sin fijar cantidad final de pantallas, la lectura debería seguir este hilo:
 8. Registrar ejecución, resultado y posible hallazgo; validar el cierre técnico.
 9. Revisar qué se ha aprendido y cómo proponer un cambio sin alterar el plan publicado.
 
-**Criterio de continuidad:** utilizar un caso principal para la ruta de ingeniería y una variante de fuente/actividad para explicar la ruta de estándares. No mezclar versiones ni hechos de paquetes distintos. La fixture P-101 disponible es candidata y contiene un antecedente con valores conflictivos; no reutilizarla sin reconciliación. Para el dossier se recomienda construir un caso sintético con linaje propio, o validar primero qué campos de la fixture actual son utilizables. Aún no se autorizan valores numéricos concretos.
+**Criterio de continuidad:** utilizar un caso principal para la ruta de ingeniería y una variante de fuente/actividad para explicar la ruta de estándares. No mezclar versiones ni hechos de paquetes distintos. La fixture P-101 disponible es candidata y contiene un antecedente con valores conflictivos; no reutilizarla sin reconciliación. Para el dossier se recomienda construir un caso sintético con linaje propio, o validar primero qué campos de la fixture actual son utilizables. Se permiten valores exclusivamente sintéticos en la maqueta, con rotulación visible y sin presentarlos como política aprobada.
+
+### Trazabilidad de las pantallas creadas
+
+| Tarea del recorrido | Pantallas del cuaderno v0.1 | Límite que queda visible |
+|---|---|---|
+| Caso y contexto del activo | 01–02 | Caso sintético; no completa jerarquías ni datos ausentes. |
+| Ingeniería RCM con AMEF integrado | 03–04 | Se muestra función, fallo funcional, modo y efectos. El criterio de riesgo del proyecto queda pendiente; no se calcula una puntuación. |
+| Ruta de estándares | 05 | Fuente inventada para la demostración, sin conexión a una biblioteca corporativa. |
+| Plan del Proyecto | 06 | Revisión y publicación simuladas; roles y aprobación local no validados. |
+| Demanda preventiva | 07 | Una ocurrencia sintética; previsión, vencimiento y orden se distinguen. |
+| Preparación y programación | 08–09 | Instrucciones, recursos y ventana sintéticos; sin permisos, inventario, turnos ni optimización automática. |
+| Ejecución, hallazgo y cierre técnico | 10–11 | Mediciones y hallazgo sintéticos; seguimiento correctivo separado y no desarrollado como flujo completo. |
+| Revisión y eficacia | 12 | «No evaluable» sin referencia inicial y criterios suficientes; el plan publicado no se altera. |
+
+Las 12 pantallas reparten los 26 requisitos de trabajo entre tareas y reglas transversales; no pretenden que cada requisito tenga una pantalla propia. Las imágenes son maquetas estáticas y el caso está inventado. Esta tabla es control interno y no se trasladará al cuaderno de Gerencia.
 
 ## 7. Revisión independiente
 
@@ -133,4 +148,4 @@ La matriz podrá darse por preparada para storyboard cuando:
 - una revisión independiente no detecta omisiones materiales;
 - el dossier sigue sin introducir códigos ni referencias internas en su cuerpo para Gerencia.
 
-**Siguiente entregable:** storyboard de lectura página/pantalla: pregunta del lector, mensaje, ejemplo visible, acción/decisión, respuesta, resultado y transición. La composición visual empieza únicamente después de revisar ese storyboard.
+**Estado del recorrido:** storyboard v0.1 y cuaderno visual v0.1 creados. La candidata queda pendiente de revisión de Rubén; no se considera aprobada ni lista para distribución como dossier final. El siguiente trabajo es incorporar las observaciones y redactar la narrativa de Gerencia.
