@@ -14,6 +14,8 @@ No se solicita aprobar ahora presupuesto, calendario, tecnología, arquitectura 
 
 - [Dossier completo en PDF](01-dossier/CMMS_Tecnicas_Reunidas_Dossier_revision_gerencia_v1.0_CANDIDATA.pdf)
 - [Dossier editable en Word](01-dossier/CMMS_Tecnicas_Reunidas_Dossier_revision_gerencia_v1.0_CANDIDATA.docx)
+- [Infografía del recorrido completo en PDF](01-dossier/Infografia_Recorrido_Completo_CMMS_v1.0.pdf)
+- [Infografía del recorrido completo en PNG](01-dossier/Infografia_Recorrido_Completo_CMMS_v1.0.png)
 - [Cuaderno de las 12 pantallas conceptuales](02-pantallas/CMMS_2.0_Recorrido_Visual_Gerencia_v0.1_CANDIDATA.pdf)
 - [Pantallas conceptuales individuales v1.0 (ZIP)](02-pantallas/Pantallas_Conceptuales_CMMS_v1.0.zip)
 

@@ -44,6 +44,14 @@ La última especificación consolidada localizada es `CMMS_NEW_APPLICATION_FUNCT
 - Se añade un mapa interno de fidelidad y fuentes para registrar qué criterio se muestra en cada bloque sin trasladar referencias internas a la versión gerencial.
 - Siguiente gate: contraste de Gerencia, registro de observaciones, corrección acordada y revisión posterior a Navidad.
 
+### Infografía del recorrido completo v1.0 — 02/12/2026
+
+- Se crea una infografía A3 apaisada de una página, en PDF y PNG, para mostrar las 12 pantallas de principio a fin.
+- El diagrama representa la bifurcación entre análisis RCM y revisión de una fuente de mantenimiento alternativa o complementaria, su convergencia en el plan del proyecto y la secuencia de previsión, preparación, programación, ejecución, cierre y aprendizaje.
+- Se añade un retorno discontinuo hacia una posible revisión versionada, con la aclaración de que el plan publicado no cambia automáticamente.
+- La infografía se incorpora como complemento visual del dossier; no sustituye las explicaciones por pantalla ni modifica el alcance funcional.
+- Inspección realizada sobre el PDF de una página y el PNG exportado.
+
 ## Plantilla de entrada futura
 
 | Fecha | Versión / elemento | Disposición (conservar/revisar/rediseñar/mover/proponer retirar) | Cambio realizado | Motivo | Fuente/evidencia | Aprobación requerida/estado | Impacto en texto, cobertura o diseño |

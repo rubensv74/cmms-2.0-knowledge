@@ -559,3 +559,9 @@ En paralelo, el journey P-101/RCM puede continuar siguiendo sus gates propios si
 - Word/PDF sincronizados; el PDF apaisado se revisó completo (20 páginas). Cada pantalla es conceptual, ficticia y no implementada.
 - La candidata no aprueba una solución tecnológica, presupuesto, calendario ni implantación. Los comentarios de Gerencia son el siguiente gate.
 - Archivos en `09-dossiers/cmms/gerencia/01-dossier/`; mapa interno de fidelidad y fuentes en `03-trazabilidad/`.
+
+
+### Infografía del recorrido completo (2026-12-02)
+
+- Añadida infografía de una página en A3 apaisado (PDF y PNG), con las 12 pantallas, rutas de ingeniería, convergencia en el plan del proyecto y ciclo de feedback gobernado por una decisión humana.
+- Es un complemento visual de la candidata v1.0; no cambia el estado técnico de la aplicación ni convierte la propuesta en una implementación.

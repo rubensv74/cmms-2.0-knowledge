@@ -57,3 +57,8 @@ Esta relación describe el conjunto de fuentes localizadas y contrastadas para l
 - Los datos numéricos, fechas y decisiones del caso están etiquetados como sintéticos; estrategia por condición aparece como ejemplo.
 - Se conserva distinción entre criterios consolidados, asuntos por confirmar y detalles todavía abiertos.
 - El dossier invita expresamente a Gerencia a identificar acuerdos omitidos y deja espacio de decisión y observaciones.
+
+
+## Infografía compañera del dossier
+
+La infografía A3 de una página traduce el recorrido de 12 pantallas a un flujo visual. Distingue la ruta RCM de la consulta de otra fuente, muestra la convergencia de ambas en el plan del proyecto y conecta el cierre con una posible revisión versionada, controlada por personas. Se revisó que los 12 números y las direcciones de flujo sean visibles y que las fechas, reglas y lecturas del caso sigan identificadas como ficticias.
