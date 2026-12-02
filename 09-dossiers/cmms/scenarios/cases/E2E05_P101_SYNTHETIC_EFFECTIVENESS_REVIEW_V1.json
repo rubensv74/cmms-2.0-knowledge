@@ -1,6 +1,6 @@
 {
   "fixtureId": "CMMS-SYNTH-E2E05-P101-REVIEW-001",
-  "fixtureVersion": "1.0.0",
+  "fixtureVersion": "1.1.0",
   "scenarioId": "CMMS-E2E-05",
   "packageStatus": "SYNTHETIC_REVIEW_VARIANT",
   "scenarioVariantOf": "CMMS-SYNTH-P101-E2E01",
@@ -71,5 +71,31 @@
     "La secuencia no calcula un KPI de eficacia ni establece umbral de vibración o temperatura.",
     "La recomendación de estrategia y la publicación del plan son ilustrativas y no constan aprobadas localmente.",
     "El siguiente paso depende de disponer de baseline, historial/tendencia, criterio acordado y autoridad de revisión."
+  ],
+  "screenSequence": [
+    {
+      "step": 1,
+      "screen": "WO-04 → REL-01",
+      "action": "Abrir la revisión pendiente desde una orden técnicamente cerrada y comprobar el origen de la información",
+      "result": "Paquete asociado a WO-2041, su cierre técnico y la revisión DEMO-REVIEW-P101-001."
+    },
+    {
+      "step": 2,
+      "screen": "REL-01 · Evidencia de ejecución",
+      "action": "Reunir estrategia/versión del plan, resultado, horas, lecturas y hallazgos",
+      "result": "75 min transcurridos, 1,25 h de esfuerzo, 15 min de demora del feedback, dos lecturas y ningún hallazgo."
+    },
+    {
+      "step": 3,
+      "screen": "PMP-02 · Evaluación de evidencia",
+      "action": "Comprobar si existen baseline, tendencia, perfil de riesgo validado, umbrales y criterio local",
+      "result": "La evidencia disponible es insuficiente para concluir eficacia."
+    },
+    {
+      "step": 4,
+      "screen": "Punto de control de revisión · decisión humana",
+      "action": "Solicitar referencias y criterios pendientes; mantener la revisión abierta",
+      "result": "Estado OPEN, sin conclusión de eficacia y sin mutación del plan publicado."
+    }
   ]
 }
