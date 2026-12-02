@@ -2,6 +2,7 @@
 
 ## Dossier CMMS 2.0
 
+- [Guion maestro narrativo y puente a definición de producto v0.1](09-dossiers/cmms/narrative/master-storyboard-candidate-v0.1.md)
 - [Espacio de preparación del dossier CMMS 2.0](09-dossiers/cmms/README.md)
 - [Registro de escenarios CMMS de extremo a extremo](09-dossiers/cmms/scenarios/SCENARIO_REGISTER_V1.md)
 - [Paquete de datos sintéticos P-101 para E2E-01](09-dossiers/cmms/scenarios/cases/P101_SYNTHETIC_CASE_PACK_V1.json)

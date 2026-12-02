@@ -2,6 +2,17 @@
 
 Todos los cambios relevantes del repositorio documental se registran aquí.
 
+## [1.3.4] - 2026-12-02
+
+### Guion maestro narrativo como puente entre Gerencia y definición de producto
+
+- Añadida una candidata de storyboard que cuenta la propuesta CMMS desde un caso conductor y genera dos salidas trazables: relato visual para Gerencia y paquete funcional-técnico con script de pantallas.
+- Acotado P-101 al fixture v0.20 C00–C01; explicitada la diferencia con el paquete documental E2E sintético de alcance posterior.
+- Mapeadas capacidades IAP candidatas y gaps visuales reutilizables sin declarar componentes aprobados ni Studio validados.
+- Actualizados estado e índice del proyecto. No se modifica la aplicación ni sus gates técnicos.
+
+---
+
 ## [1.3.3] - 2026-12-02
 
 ### Revisión narrativa y alineación con E2E-04

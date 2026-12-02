@@ -5,6 +5,16 @@
 > **Lectura vigente:** el resumen de 2026-10-09 prevalece para *estado de gates y próximos pasos*. Los apartados cronológicos conservados más abajo son registros históricos de los momentos en que se redactaron; no deben reutilizarse como bloqueos o prioridades actuales. Las decisiones de producto se gobiernan por Product Truth y el Decision Register.
 
 
+
+
+## Guion maestro narrativo y puente a definición de producto — 2026-12-02
+
+- Preparada la candidata [Guion maestro narrativo v0.1](09-dossiers/cmms/narrative/master-storyboard-candidate-v0.1.md) tras el nuevo enfoque de relato visual y doble salida: historia para Gerencia y paquete funcional-técnico con script de pantallas.
+- P-101 queda seleccionado provisionalmente solo para contexto del activo y decisión RCM (C00–C01), porque el fixture de la nueva aplicación v0.20 no contiene plan publicado, triggering, órdenes ni actuals. El paquete E2E anterior sigue siendo un artefacto sintético distinto; la candidata no mezcla sus datos en el fixture actual.
+- La continuidad C02–C07 se presenta como mapa de preguntas contractuales con brechas, no como recorrido ya ejecutado. Unit 303/TouatGaz se mantiene como ejemplo lateral de devolución por evidencia incompleta, independiente de P-101.
+- Se revisaron las fuentes IAP: el catálogo orienta candidatos y patrones, pero no demuestra adopción ni Studio PASS en CMMS. Fichas de evidencia/decisión y traspasos quedan como gaps reutilizables a evaluar, no componentes aprobados.
+- El documento es candidato; audiencia/decisión de Gerencia, reconciliación de fixtures, revisión funcional y selección de componentes permanecen como gates abiertos. Sin cambio en el estado técnico de la aplicación.
+
 ## Replanteamiento del dossier para Gerencia — 2026-12-02
 
 - Rubén rechazó el dossier narrativo anterior por referencias internas y falta de representación visual de la aplicación. Esa candidata no constituye baseline y no se distribuirá.
