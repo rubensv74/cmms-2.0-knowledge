@@ -1,17 +1,19 @@
 # CMMS 2.0 — conjunto de pantallas para el dossier CMMS
 
-**Versión:** 0.4 · 2 de diciembre de 2026  
+**Versión:** 0.5 · 2 de diciembre de 2026  
 **Estado:** propuesta visual conceptual, pendiente de revisión funcional; no evidencia de entorno de ejecución.
 
 ## Cómo leer este conjunto
 
-El [catálogo de pantallas HTML](cmms-screen-set-v0.1.html) contiene 13 láminas y 20 marcos conceptuales; la [matriz de narrativa por pantalla](narrative-matrix.md) conecta cada superficie con su tarea, decisión, salida, evidencia y madurez. Los [mapas de recorrido E2E-01](scenario-screen-map-e2e-01.md), [E2E-02](scenario-screen-map-e2e-02.md), [E2E-03](scenario-screen-map-e2e-03.md) y [E2E-04](scenario-screen-map-e2e-04.md) explican la correspondencia; las [secuencias visuales E2E-01](scenario-screen-sequence-e2e-01.html), [E2E-02](scenario-screen-sequence-e2e-02.html), [E2E-03](scenario-screen-sequence-e2e-03.html) y [E2E-04](scenario-screen-sequence-e2e-04.html) ordenan los pasos del usuario. Hay diez pasos en E2E-01, cuatro en E2E-02 y cinco en cada una de E2E-03 y E2E-04. Agrupa superficies relacionadas sin convertir cada pestaña, panel o espacio de trabajo en una entrada del menú.
+El [catálogo de pantallas HTML](cmms-screen-set-v0.1.html) contiene 13 láminas y 20 marcos conceptuales; la [matriz de narrativa por pantalla](narrative-matrix.md) conecta cada superficie con su tarea, decisión, salida, evidencia y madurez. Los [mapas de recorrido E2E-01](scenario-screen-map-e2e-01.md), [E2E-02](scenario-screen-map-e2e-02.md), [E2E-03](scenario-screen-map-e2e-03.md), [E2E-04](scenario-screen-map-e2e-04.md) y [E2E-05](scenario-screen-map-e2e-05.md) explican la correspondencia; las [secuencias visuales E2E-01](scenario-screen-sequence-e2e-01.html), [E2E-02](scenario-screen-sequence-e2e-02.html), [E2E-03](scenario-screen-sequence-e2e-03.html), [E2E-04](scenario-screen-sequence-e2e-04.html) y [E2E-05](scenario-screen-sequence-e2e-05.html) ordenan los pasos del usuario. Hay diez pasos en E2E-01, cuatro en E2E-02 y cinco en E2E-03 y E2E-04; E2E-05 contiene cuatro. Agrupa superficies relacionadas sin convertir cada pestaña, panel o espacio de trabajo en una entrada del menú.
 
 
 La [secuencia E2E-03](scenario-screen-sequence-e2e-03.html) profundiza en la previsión temporal, el límite de liberación, la materialización idempotente y el evento DueAt. Su política y sus datos son sintéticos; no acredita ejecución de flows ni valida las variantes METER/CONDITION.
 
 
 La [secuencia E2E-04](scenario-screen-sequence-e2e-04.html) muestra una variante sintética del P-101 con hallazgo y seguimiento correctivo. El caso original E2E-01 permanece sin hallazgos; el mapa E2E-04 explicita los límites locales abiertos.
+
+La secuencia [E2E-05](scenario-screen-sequence-e2e-05.html) prepara la revisión humana de eficacia con feedback sintético P-101; mantiene la revisión OPEN y el plan sin cambios porque faltan baseline, tendencia, umbrales y criterios locales.
 
 Los marcos siguen siendo diseños conceptuales, no capturas de la demo funcional, del prototipo ni del flujo didáctico para el GC. En las láminas del recorrido E2E-01, los datos se han alineado con el [paquete sintético P-101](../scenarios/cases/P101_SYNTHETIC_CASE_PACK_V1.json); WO-2041 es el alias visible de DEMO-WO-P101-2041. El [mapa escenario-pantalla](scenario-screen-map-e2e-01.md) documenta la correspondencia y sus límites; la [secuencia visual](scenario-screen-sequence-e2e-01.html) explica la acción del usuario, el resultado y la limitación en cada paso. Reutiliza marcos conceptuales: no es una captura auténtica ni una navegación implementada. La revisión funcional formal, la comprobación de impresión y las capturas auténticas siguen pendientes. Ya se inspeccionó en navegador de escritorio la portada y los pasos 4, 7 y 10 de E2E-01; se corrigió el pie final.
 
