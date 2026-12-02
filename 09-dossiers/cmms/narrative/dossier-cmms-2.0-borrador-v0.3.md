@@ -36,7 +36,7 @@ La oportunidad que explora CMMS 2.0 es dar continuidad funcional a decisiones qu
 
 La documentación del proyecto aporta un modelo de estas capacidades y recorridos didácticos. **No contiene todavía una línea base validada del proceso actual, una evaluación cuantitativa del impacto ni una medición de resultados.** Por tanto, este dossier no atribuye a la organización pérdidas, ineficiencias, ahorros, mejoras de disponibilidad o retorno económico.
 
-Antes de presentar una necesidad organizativa como hecho, habrá que vincularla a evidencia verificable: proceso actual, fuentes de trabajo, incidencias observadas, entrevistas o acuerdos documentados. La [matriz de afirmaciones y evidencias](../evidence/matriz-afirmaciones-y-evidencias-v0.1.md) identifica qué puede sostenerse hoy y con qué límites.
+Antes de presentar una necesidad organizativa como hecho, habrá que vincularla a evidencia verificable: proceso actual, fuentes de trabajo, incidencias observadas, entrevistas o acuerdos documentados. La [matriz de afirmaciones y evidencias](../evidence/matriz-afirmaciones-y-evidencias-v0.2.md) identifica qué puede sostenerse hoy y con qué límites.
 
 ### Objetivo funcional
 
@@ -211,7 +211,7 @@ La revisión propuesta contrasta:
 5. las capturas auténticas con sus pies y afirmaciones;
 6. la necesidad, el valor esperado y las decisiones ejecutivas con evidencia comprobable.
 
-La [propuesta de validación funcional](../evidence/propuesta-validacion-funcional-v0.1.md) contiene los gates, la ficha de observaciones y los criterios para permitir el ensamblado. No fija fechas, personas ni aprobadores. Un posible piloto operativo debe considerarse después de definir su emplazamiento, alcance, participantes, información autorizada, autoridad y criterios de salida.
+La [propuesta de validación funcional](../evidence/propuesta-validacion-funcional-v0.2.md) contiene los gates, la ficha de observaciones y los criterios para permitir el ensamblado. No fija fechas, personas ni aprobadores. Un posible piloto operativo debe considerarse después de definir su emplazamiento, alcance, participantes, información autorizada, autoridad y criterios de salida.
 
 ---
 
@@ -229,6 +229,6 @@ CMMS 2.0 tiene un modelo funcional documentado para relacionar ingeniería, plan
 - [Registro de escenarios y casos](../scenarios/SCENARIO_REGISTER_V1.md)
 - [Índice y secuencias de pantallas](../screens/README.md)
 - [Fichas de las 13 láminas](../screens/fichas-pantalla-v0.1.md)
-- [Matriz de afirmaciones y evidencias](../evidence/matriz-afirmaciones-y-evidencias-v0.1.md)
-- [Propuesta de validación funcional](../evidence/propuesta-validacion-funcional-v0.1.md)
+- [Matriz de afirmaciones y evidencias](../evidence/matriz-afirmaciones-y-evidencias-v0.2.md)
+- [Propuesta de validación funcional](../evidence/propuesta-validacion-funcional-v0.2.md)
 - [Plan de capturas auténticas](../screens/capture-plan.md)
