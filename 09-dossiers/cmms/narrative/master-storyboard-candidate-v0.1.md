@@ -110,6 +110,8 @@ Cada escena tendrá una ficha interna con estos campos:
 
 ### Recursos visuales propuestos para la historia
 
+- Usar la [infografía del recorrido completo CMMS v1.0](../gerencia/01-dossier/Infografia_Recorrido_Completo_CMMS_v1.0.pdf) como mapa general de orientación, no como prueba de que todo el recorrido esté implementado ni como sustituto del relato por escenas. La historia debe marcar en qué tramos hay fixture, contrato o preguntas abiertas.
+
 - Ilustración del activo y su contexto, para situar al lector.
 - Diagrama de función → fallo → efecto → decisión, con procedencia de cada dato.
 - Ficha de evidencia y fuente, separando dato conocido, dato sintético y dato pendiente.
