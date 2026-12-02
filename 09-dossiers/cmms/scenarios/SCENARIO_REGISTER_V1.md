@@ -1,7 +1,7 @@
 # Registro maestro de escenarios CMMS 2.0
 
 **ID:** CMMS-SCENARIOS-01  
-**Versión:** 1.2 · 1 de diciembre de 2026  
+**Versión:** 1.3 · 2 de diciembre de 2026  
 **Estado:** baseline documental inicial; pendiente de revisión funcional.  
 **Ámbito:** capacidades C00–C07 del dossier CMMS; no representa cobertura total de un CMMS empresarial.  
 **Método aplicado:** [escenarios de extremo a extremo y secuencias de pantallas](../../../00-governance/SCENARIO_TO_SCREENBOOK_METHOD_V1.md).
@@ -29,7 +29,7 @@ El paquete P-101 que acompaña a este registro es una historia sintética para e
 | CMMS-E2E-01 | De la ingeniería RCM a la ejecución y el aprendizaje | Caso/activo → decisión RCM → plan de escenario → siguiente ocurrencia → orden preventiva → ejecución → cierre técnico → evidencia para revisión | C00, C01, C03–C07 | PLANNED + datos sintéticos; no es un entorno de ejecución integrado. Aprobación y publicación solo se simulan en el caso didáctico. |
 | CMMS-E2E-02 | Revisar una fuente y decidir si puede pasar al plan | Evidencia de origen → revisión de procedencia/contenido → aplicabilidad → devolución justificada → fuente pendiente de completar | C00, C02, C03 | PLANNED / OPEN. Fuente real TouatGaz normalizada; la cifra de frecuencia de la candidata no está validada y MSL-G03 sigue abierto. La secuencia documenta la rama de devolución, no la adopción exitosa. |
 | CMMS-E2E-03 | Materialización de demanda temporal sin duplicados | Política TIME → previsión → liberación de ocurrencia → materialización de orden → reintento idempotente → evento DueAt | C03–C04 | Basado en TRG-G01 y caso totalmente sintético. No acredita runtime local. METER y CONDITION quedan pendientes de fuentes e integración validadas. |
-| CMMS-E2E-04 | Hallazgo con seguimiento correctivo | Ejecución → hallazgo → decisión de seguimiento → vínculo a una orden de trabajo correctiva → ejecución/cierre | C06–C07 | PARCIAL / OPEN. El vínculo entre hallazgo y orden de trabajo está modelado; la recepción, el diagnóstico, la prioridad y la autorización requieren análisis funcional. |
+| CMMS-E2E-04 | Hallazgo con seguimiento correctivo | Ejecución preventiva → hallazgo → decisión explícita → FollowUpWorkOrderLink → WO correctiva → ejecución → cierre técnico | C06–C07 | PLANNED / OPEN. WM-G05 define hallazgo, vínculo y separación de scope; la secuencia usa una variante sintética. Diagnóstico, prioridad, autorización y workflow local siguen pendientes. |
 | CMMS-E2E-05 | Información de retorno y revisión de eficacia | datos reales y hallazgos aceptados → evaluación acordada → propuesta de cambio → revisión gobernada | C06–C07 con retorno a C01/C03 | PLANNED / OPEN. Está definida la semántica de la información de retorno; no hay un criterio local de eficacia ni evidencias suficientes para afirmarla. |
 
 ### Cobertura por capacidad
@@ -96,9 +96,13 @@ El recorrido visual de cinco pasos está en la [secuencia E2E-03](../screens/sce
 
 No se afirma conexión IoT ni se introducen umbrales de vibración/temperatura en P-101.
 
-### E2E-04 — Hallazgo correctivo
+### E2E-04 — Hallazgo con seguimiento correctivo
 
-El contrato de ejecución e información de retorno permite relacionar un hallazgo con una orden de trabajo de seguimiento. No se mostrará como proceso cerrado hasta definir registro/autorización de necesidad, diagnóstico, prioridad y datos mínimos para crear la orden.
+**Objetivo:** explicar cómo una observación durante una orden preventiva puede generar, por decisión explícita del planner, una orden correctiva independiente y trazable hasta su cierre técnico.
+
+La secuencia conceptual de cinco pasos está en la [secuencia E2E-04](../screens/scenario-screen-sequence-e2e-04.html), el [mapa de correspondencia](../screens/scenario-screen-map-e2e-04.md) y el [paquete de caso alternativo sintético](cases/E2E04_P101_SYNTHETIC_FINDING_V1.json). WM-G05 respalda el registro del hallazgo, el vínculo a una WO CORRECTIVE, la prohibición de ampliar silenciosamente la preventiva y las validaciones de cierre.
+
+**Límites:** el paquete original E2E-01 mantiene findings vacío; E2E-04 es una variante narrativa separada. El ejemplo no establece diagnóstico, prioridad, autorización, roles, criterios de agrupación ni workflow local. La secuencia representa una experiencia conceptual, no una operación aprobada o implementada.
 
 ### E2E-05 — Eficacia
 
