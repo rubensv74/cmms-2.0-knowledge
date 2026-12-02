@@ -43,7 +43,7 @@ La observación se limita a “acumulación de lubricante” y no atribuye causa
 ## Límites de afirmación y dependencias abiertas
 
 - Diagnóstico/triage, prioridad, requisitos obligatorios de creación, autoridad de autorización y estados de intake requieren definición local.
-- El modelo conceptual de FollowUpWorkOrderLink no define aquí catálogo de códigos ni ciclo de estados del propio vínculo.
+- Los códigos DEMO_OBSERVATION y DEMO_REQUIRES_FOLLOW_UP del paquete son etiquetas de fixture; no existe un catálogo local aprobado de tipos/estados de hallazgo. El catálogo local de ClosureResultCode y el ciclo de estados del FollowUpWorkOrderLink tampoco están definidos.
 - El ciclo general de WorkOrder está respaldado por contrato; preparación/capacidad/calendarios y permisos operativos locales no están validados.
 - No se incluyen instrucciones de reparación, materiales, costes, PTW/LOTO ni integración de permisos.
 - HTML y datos del caso son prototipos documentales; no demuestran una app, flow o integración ejecutada.
