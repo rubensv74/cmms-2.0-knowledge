@@ -109,6 +109,13 @@
     "openFollowUpCount": 1,
     "condition": "El hallazgo de reparación queda vinculado a la orden correctiva WO-3301 antes del cierre técnico de la preventiva."
   },
+  "screenSequence": [
+    {"step": 1, "screen": "WO-03 / WO-T01", "action": "Registrar una observación durante la ejecución preventiva", "result": "ExecutionFinding asociado a la orden preventiva y al activo."},
+    {"step": 2, "screen": "Revisión del hallazgo", "action": "El planner decide explícitamente si requiere seguimiento separado", "result": "Decisión de crear una WO correctiva; diagnóstico, prioridad y autorización quedan abiertos."},
+    {"step": 3, "screen": "WO-01 / WO-02", "action": "Crear y vincular la orden correctiva", "result": "FollowUpWorkOrderLink trazable; la preventiva no absorbe el scope correctivo."},
+    {"step": 4, "screen": "WO-02 / WO-03", "action": "Preparar, ejecutar y enviar feedback de la correctiva", "result": "Estados y datos reales sintéticos, según el contrato WM-G05."},
+    {"step": 5, "screen": "WO-04", "action": "Validar y cerrar técnicamente el ejemplo", "result": "WorkOrderClosure sintético; vínculo a la observación conservado y cierre financiero excluido."}
+  ],
   "explicitBoundaries": [
     "La secuencia usa una variante sintética del caso P-101; el paquete E2E-01 original mantiene findings vacío.",
     "El contrato WM-G05 define ExecutionFinding y FollowUpWorkOrderLink y prohíbe ampliar silenciosamente la preventiva.",
