@@ -1,0 +1,75 @@
+{
+  "fixtureId": "CMMS-SYNTH-E2E05-P101-REVIEW-001",
+  "fixtureVersion": "1.0.0",
+  "scenarioId": "CMMS-E2E-05",
+  "packageStatus": "SYNTHETIC_REVIEW_VARIANT",
+  "scenarioVariantOf": "CMMS-SYNTH-P101-E2E01",
+  "sourceCaseFile": "P101_SYNTHETIC_CASE_PACK_V1.json",
+  "disclaimer": "Este paquete deriva únicamente de los datos narrativos sintéticos de E2E-01 para ilustrar la preparación de una revisión. No altera el caso original ni aporta evidencia operativa, criterio local de eficacia, decisión real de una persona o cambio aprobado del plan.",
+  "asset": {
+    "assetId": "DEMO-ASSET-P101",
+    "assetCode": "P-101",
+    "assetName": "Bomba centrífuga de agua de refrigeración"
+  },
+  "sourceWorkOrder": {
+    "workOrderId": "DEMO-WO-P101-2041",
+    "workOrderCode": "WO-2041",
+    "type": "PREVENTIVE",
+    "technicalClosureId": "DEMO-WOC-P101-2041",
+    "technicalClosureStatus": "ACCEPTED_IN_SCENARIO_ONLY"
+  },
+  "evidenceSnapshot": {
+    "executionRecordId": "DEMO-EX-P101-2041",
+    "planVersionId": "DEMO-PMP-P101-001-V01",
+    "strategyLabel": "Mantenimiento basado en condición (recomendación ilustrativa, no aprobada)",
+    "actualStartAt": "2026-10-19T09:05:00+02:00",
+    "actualFinishAt": "2026-10-19T10:20:00+02:00",
+    "feedbackCapturedAt": "2026-10-19T10:35:00+02:00",
+    "executionResultCode": "COMPLETED_AS_PLANNED",
+    "actualElapsedMinutes": 75,
+    "actualLaborHours": 1.25,
+    "feedbackLagMinutes": 15,
+    "readings": [
+      {
+        "measurementPoint": "Vibración global del rodamiento del lado acoplado (DE)",
+        "value": 4.8,
+        "unit": "mm/s",
+        "status": "SYNTHETIC_OBSERVATION_NO_GOVERNED_THRESHOLD"
+      },
+      {
+        "measurementPoint": "Temperatura del rodamiento del lado acoplado (DE)",
+        "value": 58,
+        "unit": "degC",
+        "status": "SYNTHETIC_OBSERVATION_NO_GOVERNED_THRESHOLD"
+      }
+    ],
+    "findings": [],
+    "reviewId": "DEMO-REVIEW-P101-001",
+    "reviewSourceStatus": "OPEN"
+  },
+  "effectivenessReadiness": {
+    "baselineValidated": false,
+    "trendHistoryAvailable": false,
+    "approvedMeasurementThresholdsAvailable": false,
+    "localEffectivenessCriteriaAgreed": false,
+    "validatedRiskProfileAvailable": false,
+    "realFailureOrDetectionHistoryAvailable": false,
+    "canClaimEffectiveness": false,
+    "explanation": "Una ejecución sintética con dos lecturas sin umbrales gobernados no permite concluir si la estrategia es eficaz."
+  },
+  "illustrativeInteraction": {
+    "proposedUserAction": "Solicitar los datos de referencia y los criterios locales; mantener la revisión OPEN hasta poder evaluar.",
+    "isSyntheticInteraction": true,
+    "isRecordedDecisionFromSourceCase": false,
+    "reviewStatusAfterIllustration": "OPEN",
+    "planMutation": "NONE",
+    "effectivenessConclusion": null
+  },
+  "explicitBoundaries": [
+    "Los datos y tiempos provienen del paquete narrativo E2E-01 y siguen siendo sintéticos.",
+    "ActualElapsedMinutes mide tiempo transcurrido; ActualLaborHours representa esfuerzo de mano de obra. No son conceptos intercambiables aunque coincidan en este ejemplo.",
+    "La secuencia no calcula un KPI de eficacia ni establece umbral de vibración o temperatura.",
+    "La recomendación de estrategia y la publicación del plan son ilustrativas y no constan aprobadas localmente.",
+    "El siguiente paso depende de disponer de baseline, historial/tendencia, criterio acordado y autoridad de revisión."
+  ]
+}
