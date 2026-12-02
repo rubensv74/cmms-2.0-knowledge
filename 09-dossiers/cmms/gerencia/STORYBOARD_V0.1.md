@@ -1,7 +1,7 @@
 # Storyboard v0.1 — Recorrido visual del CMMS para Gerencia
 
 **Estado:** storyboard v0.1 utilizado como base de la candidata visual v0.1; pendiente de revisión de Rubén.  
-**Base:** matriz de cobertura funcional v0.1 y fuentes funcionales localizadas a 2 de diciembre de 2026.  
+**Base:** matriz de cobertura funcional v0.1 y fuentes funcionales localizadas a 2 de diciembre de 2026; trazabilidad de pantallas actualizada en la matriz v0.2.  
 **Uso:** referencia interna de la secuencia, los datos sintéticos y los límites incorporados en las maquetas.  
 **Idioma previsto para las pantallas y el dossier:** español de España.
 
@@ -27,7 +27,7 @@ Todo el caso y los datos descritos aquí son inventados para la maqueta. No repr
 - **Ejecución:** lecturas y observaciones inventadas; sin umbrales de aceptación aprobados. Una lectura no se convierte automáticamente en diagnóstico o alarma.
 - **Eficacia:** el ejemplo termina «No evaluable» si no hay referencia inicial o criterio suficiente. La pantalla muestra qué evidencia falta y permite proponer una revisión, sin cambiar el plan publicado.
 
-**Control de datos:** no se reutilizarán valores de las fixtures candidatas P-101 hasta reconciliar sus inconsistencias. Los datos del caso P-204 tendrán una ficha propia, todos los campos numéricos llevarán etiqueta sintética y cada regla numérica tendrá un pie que aclare que no es una política aprobada.
+**Control de datos:** no se reutilizarán valores de las datos candidatos P-101 hasta reconciliar sus inconsistencias. Los datos del caso P-204 tendrán una ficha propia, todos los campos numéricos llevarán etiqueta sintética y cada regla numérica tendrá un pie que aclare que no es una política aprobada.
 
 ## 3. Recorrido de pantallas
 
@@ -54,7 +54,7 @@ Todo el caso y los datos descritos aquí son inventados para la maqueta. No repr
 
 **Pregunta:** ¿qué función debe cumplir el activo y qué ocurre si se degrada?  
 **Mensaje:** AMEF ayuda a ordenar modos, efectos y consecuencias dentro del razonamiento RCM.  
-**Visual:** función, fallo funcional, modo de fallo, efectos locales y operativos, evidencia sintética y datos que aporta la persona. Evitar una matriz de riesgo ornamental.  
+**Visual:** función, fallo funcional, modo de fallo, efectos locales y operativos, evidencia sintética y datos que aporta la persona. El criterio de riesgo del proyecto queda pendiente y no se calcula un nivel. Evitar una matriz de riesgo ornamental.  
 **Acción:** el especialista revisa el modo y confirma qué evidencia del ejemplo considera relevante.  
 **Respuesta y resultado:** el análisis deja explícita la cadena entre función, fallo y consecuencia. No se calcula una puntuación universal.  
 **Continuidad:** evaluar las preguntas de decisión RCM.
@@ -142,7 +142,7 @@ Todo el caso y los datos descritos aquí son inventados para la maqueta. No repr
 ### Pantalla 12 — Revisar lo aprendido
 
 **Pregunta:** ¿qué nos permite concluir esta ejecución y qué debería revisarse?  
-**Mensaje:** el resultado alimenta una revisión humana; sin baseline y criterio suficiente, la conclusión correcta puede ser «no evaluable».  
+**Mensaje:** el resultado alimenta una revisión humana; sin referencia inicial y criterio suficiente, la conclusión correcta puede ser «no evaluable».  
 **Visual:** resumen del plan frente a los resultados, evidencia disponible/faltante y una propuesta de siguiente acción (mantener, investigar, proponer revisión).  
 **Acción:** responsable revisa suficiencia y decide si abrir una revisión versionada.  
 **Respuesta y resultado:** propuesta trazable; no se modifica el plan publicado ni se calcula un índice de eficacia inventado.  

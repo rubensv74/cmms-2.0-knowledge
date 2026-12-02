@@ -14,6 +14,12 @@
 - La fuente consolidada más reciente localizada es `CMMS_NEW_APPLICATION_FUNCTIONAL_SPEC_DRAFT_v0.20.md` (25-nov-2026): declara alcance confirmado, aunque su encabezado mantiene el baseline funcional en borrador. El repositorio define el handoff como paquete modular y conserva asuntos `to_validate`/parciales. No se encontró una especificación monolítica posterior aprobada. El dossier trabajará con v0.20 contrastada con Product Truth, Decision Register, Functional Journey y contratos vigentes; diferenciará lo confirmado de los detalles abiertos. Los apartados de implementación Canvas de v0.20 se excluyen del encargo visual.
 - Este cambio afecta a la preparación documental. No modifica el estado técnico de la aplicación ni sus gates.
 
+### Candidata visual para Gerencia — 2026-12-02
+
+- Creado el cuaderno visual v0.1 con 12 pantallas conceptuales, datos sintéticos y explicaciones del propósito, acciones, respuesta y transición.
+- Guardados Word, PDF y PNG de pantallas en `09-dossiers/cmms/gerencia/02-pantallas/`. El PDF es una candidata no aprobada; no cambia el estado técnico de la aplicación ni sirve como evidencia de implementación.
+- La matriz de cobertura se actualiza a v0.2 para mapear las pantallas realizadas y los límites que se mantienen abiertos. Pendiente: revisión de Rubén y desarrollo del cuerpo narrativo para Gerencia.
+
 ## Material anterior de preparación del dossier — sustituido el 2026-12-02
 
 La sección siguiente conserva el registro del trabajo previo. No representa el encargo actual ni convierte el catálogo de 13 láminas en una selección aprobada.
