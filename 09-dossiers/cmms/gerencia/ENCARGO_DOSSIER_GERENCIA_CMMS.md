@@ -1,7 +1,7 @@
 # Encargo — Dossier visual de CMMS para Gerencia
 
 **Versión del encargo:** 1.0  
-**Estado:** aprobado como instrucción de trabajo por Rubén el 2 de diciembre de 2026.  
+**Estado:** encargo registrado a partir de la instrucción explícita de Rubén el 2 de diciembre de 2026; la edición funcional de referencia aún debe congelarse.  
 **Propósito:** iniciar una preparación nueva del dossier después de rechazar el borrador anterior.
 
 ## 1. Objetivo
