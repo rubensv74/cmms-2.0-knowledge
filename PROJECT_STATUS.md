@@ -5,6 +5,18 @@
 > **Lectura vigente:** el resumen de 2026-10-09 prevalece para *estado de gates y próximos pasos*. Los apartados cronológicos conservados más abajo son registros históricos de los momentos en que se redactaron; no deben reutilizarse como bloqueos o prioridades actuales. Las decisiones de producto se gobiernan por Product Truth y el Decision Register.
 
 
+## Replanteamiento del dossier para Gerencia — 2026-12-02
+
+- Rubén rechazó el dossier narrativo anterior por referencias internas y falta de representación visual de la aplicación. Esa candidata no constituye baseline y no se distribuirá.
+- Nuevo encargo: preparar un dossier de Gerencia a partir de pantallas conceptuales que expliquen el alcance funcional completo con un recorrido comprensible y datos sintéticos; no desarrollar la aplicación en Canvas.
+- Espacio de trabajo reservado: `09-dossiers/cmms/gerencia/` (encargo, plan y control de cambios).
+- La matriz funcional y la trazabilidad serán controles internos. El cuerpo para Gerencia no incluirá códigos, rutas de repositorio ni jerga de preparación.
+- La fuente funcional identificada en Library es `CMMS_NEW_APPLICATION_FUNCTIONAL_SPEC_DRAFT_v0.20.md` del 25-nov-2026. Antes de diseñar, fijar en el control del dossier la edición vigente que Rubén considera cerrada; la copia identificada conserva en su encabezado el estado de baseline en borrador.
+- Este cambio afecta a la preparación documental. No modifica el estado técnico de la aplicación ni sus gates.
+
+## Material anterior de preparación del dossier — sustituido el 2026-12-02
+
+La sección siguiente conserva el registro del trabajo previo. No representa el encargo actual ni convierte el catálogo de 13 láminas en una selección aprobada.
 ## Preparación del dossier CMMS 2.0 — 2026-12-02
 
 - Reservado `09-dossiers/cmms/README.md` como punto de entrada para reunir evidencia, arquitectura funcional, diagramas, pantallas y materiales de ensamblaje.
