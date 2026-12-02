@@ -11,7 +11,7 @@
 - Nuevo encargo: preparar un dossier de Gerencia a partir de pantallas conceptuales que expliquen el alcance funcional completo con un recorrido comprensible y datos sintéticos; no desarrollar la aplicación en Canvas.
 - Espacio de trabajo reservado: `09-dossiers/cmms/gerencia/` (encargo, plan y control de cambios).
 - La matriz funcional y la trazabilidad serán controles internos. El cuerpo para Gerencia no incluirá códigos, rutas de repositorio ni jerga de preparación.
-- La fuente funcional identificada en Library es `CMMS_NEW_APPLICATION_FUNCTIONAL_SPEC_DRAFT_v0.20.md` del 25-nov-2026. Antes de diseñar, fijar en el control del dossier la edición vigente que Rubén considera cerrada; la copia identificada conserva en su encabezado el estado de baseline en borrador.
+- La fuente consolidada más reciente localizada es `CMMS_NEW_APPLICATION_FUNCTIONAL_SPEC_DRAFT_v0.20.md` (25-nov-2026): declara alcance confirmado, aunque su encabezado mantiene el baseline funcional en borrador. El repositorio define el handoff como paquete modular y conserva asuntos `to_validate`/parciales. No se encontró una especificación monolítica posterior aprobada. El dossier trabajará con v0.20 contrastada con Product Truth, Decision Register, Functional Journey y contratos vigentes; diferenciará lo confirmado de los detalles abiertos. Los apartados de implementación Canvas de v0.20 se excluyen del encargo visual.
 - Este cambio afecta a la preparación documental. No modifica el estado técnico de la aplicación ni sus gates.
 
 ## Material anterior de preparación del dossier — sustituido el 2026-12-02
