@@ -30,11 +30,27 @@ Las dos salidas comparten los mismos identificadores de escena, datos y decision
 | La ruta de estándares puede coexistir con RCM y converger en el plan del proyecto. | Ruta funcional documentada; adopción y workflow con validaciones pendientes. | Maintenance Standards Library y Functional Journey. El caso Unit 303 de TouatGaz acaba en devolución por frecuencia sin validar; es un caso separado, no una adopción exitosa de P-101. |
 | El catálogo IAP puede orientar la elección de patrones y componentes visuales. | Fuentes candidatas; componente concreto no seleccionado ni validado en CMMS Studio. | IAP DESIGN.md declara adopción propuesta. El catálogo de fuentes está fechado 11-oct-2026 y no certifica el runtime; las 30 capacidades no son 30 controles Canvas. |
 
-### Inconsistencia que este guion no debe ocultar
+### Diferencia de alcance entre paquetes
 
-El registro documental E2E-01 y su paquete P-101 narran pasos posteriores hasta ejecución y revisión con datos sintéticos. El fixture de la nueva aplicación descrito en v0.20 solo cubre C00–C01. Son paquetes distintos, con finalidades y estados distintos. No se debe trasladar al prototipo actual el plan, las fechas, la orden, las lecturas o los resultados del paquete E2E sin reconciliar primero cuál es la fuente sintética autorizada para cada producto documental.
+El registro documental E2E-01 y su paquete P-101 narran pasos posteriores hasta ejecución y revisión con datos sintéticos. El fixture de la nueva aplicación descrito en v0.20 solo cubre C00–C01. Son paquetes distintos, con finalidades y estados distintos; su separación no demuestra por sí sola una contradicción funcional. No se debe trasladar al prototipo actual el plan, las fechas, la orden, las lecturas o los resultados del paquete E2E sin reconciliar primero cuál es la fuente sintética autorizada para cada producto documental.
+
+La [infografía del recorrido completo CMMS v1.0](../gerencia/01-dossier/Infografia_Recorrido_Completo_CMMS_v1.0.pdf) se conserva como mapa conceptual de orientación para el ciclo amplio. No se sustituye por el piloto C00–C01, pero debe llevar etiquetas de madurez por tramo para que su amplitud visual no se interprete como cobertura ya implementada o fixture completo.
 
 También existe un storyboard previo centrado en P-204 y una guía de bombas sintética. No se usa como caso conductor: el registro actual de escenarios identifica P-101 como candidato y la ruta real de Unit 303 como devolución por evidencia insuficiente.
+
+## Trazabilidad de escenas a reuniones y evidencia
+
+Las decisiones de reuniones gobiernan el sentido funcional de la historia; la especificación v0.20 y el fixture delimitan los datos que pueden representarse. Una reunión no valida por sí sola el contenido concreto del fixture P-101.
+
+| Escenas / tramo | Reunión o decisión trazable | Qué respalda | Discrepancia o límite que se debe mostrar |
+|---|---|---|---|
+| SC-01–SC-02 · contexto, función y punto de partida | [Revisión del 31-jul-2026](../../../05-meetings/2026/2026-07-31_revision-amef-rcm-mantenimiento-basado-riesgo.md); DEC-001; requisitos de contexto de v0.20. | El razonamiento empieza por activo/contexto y función, no por una tarea heredada. | La reunión no valida campos concretos del fixture actual; la escena solo puede mostrar claves existentes en el esquema P-101 v0.1. |
+| SC-03–SC-04 · fallo, efecto, evidencia y riesgo | [Revisión del 14-ago-2026](../../../05-meetings/2026/2026-08-14_revision-modelo-conceptual-amef-rcm.md); DEC-002–004. | AMEF integrado en RCM; riesgo configurable; árbol RCM sin scoring; autoridad humana trazable. | No fijar una matriz 5×5, valores de riesgo o evidencia del caso sin cotejarlos con el fixture y el perfil aplicable. |
+| SC-05–SC-06 · alternativas, recomendación y decisión | [Revisión del 14-ago-2026](../../../05-meetings/2026/2026-08-14_revision-modelo-conceptual-amef-rcm.md); [revisión del 11-sep-2026](../../../05-meetings/2026/2026-09-11_revision-cmms-estandares-job-plans.md); DEC-003–008. | La decisión técnica no se automatiza y el trabajo puede apoyarse en RCM, estándar/OEM o experiencia según el activo. | Perfil de riesgo, regla concreta, autoridad local y aprobación del resultado de P-101 permanecen por validar. |
+| SC-07 · siguiente capacidad y rutas | [Revisión del 11-sep-2026](../../../05-meetings/2026/2026-09-11_revision-cmms-estandares-job-plans.md); DEC-005–009. | RCM y estándar son rutas distintas que pueden converger; actividades, Job Plans, procedimientos y órdenes se mantienen diferenciados. | Unit 303/TouatGaz ilustra una devolución por evidencia insuficiente, no una adopción exitosa ni una ruta dentro de P-101. |
+| Mapa C03–C07 · continuidad objetivo | [Revisión del 25-sep-2026](../../../05-meetings/2026/2026-09-25_revision-cmms-work-management-execution-feedback.md); DEC-011, DEC-013–014 y DEC-018; contratos TRG/WM posteriores. | Separación de plan, demanda, orden, programación, ejecución, feedback y revisión. | Los contratos y actas no aportan los datos faltantes al fixture v0.20 ni validan runtime, calendario/roles locales o eficacia de P-101. |
+
+Las referencias se enlazan para comprobar de dónde proviene la lógica funcional. Si una escena requiere un detalle que no aparece en la reunión, el contrato o el fixture, se registra como “sin trazabilidad localizada” y no se redacta como requisito acordado.
 
 ## 3. Selección del caso conductor
 
@@ -67,6 +83,15 @@ La ruta de estándares puede ilustrarse después con Unit 303 de TouatGaz como e
 | SC-06 · Llegar a un punto de decisión | El recorrido muestra la recomendación explicable y deja visible qué debe decidir o validar una persona. | Recomendación, aprobación y acción no son lo mismo. | Ficha de decisión humana: evidencia usada, recomendación, persona/autoridad pendiente y salida esperada. | El perfil de riesgo de proyecto y la autoridad local no se deben inventar. Aquí termina el recorrido sustentado por el fixture actual. |
 | SC-07 · Ver qué debería ocurrir después | La salida de ingeniería aparece como entrada potencial para el plan del proyecto; después se dibuja el mapa hacia demanda, preparación, ejecución y revisión. | El resultado de una decisión tiene consumidores posteriores; cada traspaso necesita datos y reglas definidos. | Mapa de capacidades C02–C07, con estados de madurez diferenciados. | Continuidad contractual y objetivo; no mostrar acciones ejecutadas ni una publicación aprobada. |
 | SC-08 · Encontrar lo que falta | Se explicitan las preguntas que impiden contar hoy una secuencia única de principio a fin. | Detectar vacíos forma parte de diseñar el producto, no es un defecto que haya que esconder en el dossier. | Panel de brechas: decisión, regla o evidencia faltante, efecto en la siguiente escena. | Cierre didáctico y base de la revisión funcional. |
+
+### Datos exactos que deben cotejarse antes de ilustrar
+
+| Escena | Qué puede mostrarse una vez comprobado el fixture | Estado del cotejo |
+|---|---|---|
+| SC-01 | Identidad P-101 y los campos de proyecto/activo, tipo, localización y contexto que existan literalmente en CMMS_NEW_APP_CASE_P101_SYNTH_v0.1. | Pendiente de cotejo de claves y valores contra el JSON y su schema antes de generar la lámina. |
+| SC-02 | Procedencia, estado de preparación y datos ausentes solo si esos metadatos están presentes en el fixture o se derivan de una regla documentada. | No inventar puntuaciones de calidad ni convertir ausencia en bloqueo sin gate definido. |
+| SC-03–SC-04 | Funciones, fallo funcional/modo, efecto/consecuencia, evidencia y perfil de riesgo solo con las claves/valores realmente contenidos en el fixture. | Cotejo pendiente; mientras tanto, las escenas son estructura didáctica, no guion de ilustración final. |
+| SC-05–SC-06 | Respuestas del análisis, rama RCM, recomendación, condiciones y decisión humana únicamente si el fixture las define y su estado coincide con las fuentes. | Cotejo pendiente; autoridad y perfil de riesgo locales permanecen abiertos. |
 
 ### Cierre de la historia
 
@@ -122,17 +147,19 @@ Cada escena tendrá una ficha interna con estos campos:
 
 ## 7. Correspondencia inicial con IAP
 
-IAP aporta contratos semánticos, patrones y fuentes candidatas; no decide la composición narrativa ni convierte una pieza candidata en componente validado. La revisión inicial confirma que las 30 capacidades IAP mezclan componentes visuales, patrones de interacción, sistemas de layout y composiciones de producto. La decisión de componente se hará después de que la escena y su contrato estén claros.
+IAP contiene borradores de contratos semánticos y fuentes candidatas; el contrato compartido DESIGN.md sigue marcado CONTRACT DRAFT / ADOPTION PROPOSED. IAP no decide la composición narrativa ni convierte una pieza candidata en componente validado. Las 30 capacidades IAP mezclan componentes visuales, patrones de interacción, sistemas de layout y composiciones de producto. La decisión de componente se hará después de que la escena y su contrato estén claros.
 
-| Necesidad narrativa o funcional | Capacidad IAP candidata | Uso posible en CMMS | Estado / siguiente comprobación |
+| Necesidad narrativa o funcional | Capacidad IAP candidata | Uso posible en CMMS | Estado en fuente / gate CMMS |
 |---|---|---|---|
-| Mantener visible el contexto activo/proyecto | Global Context Bar, Context Breadcrumb | Contexto persistente entre áreas y orientación de navegación. | Fuente candidata; verificar contrato exacto, adaptación CMMS y evidencia del host. |
-| Encabezar escenas funcionales o workspaces | Page Header | Título, subtítulo, estado y acciones de contexto. | El contrato compartido está en propuesta; no asumir una instancia aprobada en CMMS. |
-| Explorar listas o registros cuando una escena lo necesite | DataGridPro, FilterChips, OptionPicker | Búsqueda, filtro y selección de datos normalizados. | Candidatos con notas de divergencia/Studio NOT_RUN en el catálogo; inspeccionar el YAML y los contratos antes de elegir. |
-| Mostrar actividad y cambios a lo largo del tiempo | ActivityTimeline, DiffViewer | Historial o comparación de versiones cuando los contratos de CMMS lo definan. | Candidatos; no atribuirles semántica de mantenimiento sin adapter del host. |
-| Relacionar activo, función, modo de fallo y plan | Relationships Explorer, Entity Inspector | Navegación entre entidades o detalle contextual, si el modelo y el caso justifican esas relaciones. | Candidatos; no asumir que el diagrama de historia corresponde a una vista de runtime. |
+| Mantener visible el contexto activo/proyecto | Global Context Bar | Contexto persistente entre áreas. | Capacidad PILOT en Shared Experience Foundation; hay evidencia histórica de AssetPlan/TMS. La fuente exacta y el host CMMS deben verificarse; CMMS Studio no validado. |
+| Encabezar escenas funcionales o workspaces | Page Header | Título, subtítulo, estado y acciones de contexto. | Capacidad PILOT en la fundación; la identidad compartida y la evidencia histórica no certifican la instancia actual en CMMS. Verificar fuente/host y Studio. |
+| Orientar la navegación del activo/caso | Context Breadcrumb | Ubicación jerárquica y retorno al contexto. | CANDIDATE; catálogo registra STATIC PASS y Studio NOT_RUN. |
+| Explorar listas o registros | DataGridPro | Presentar conjuntos normalizados cuando la escena requiera selección o comparación. | Candidato principal; catálogo registra otra fuente con la misma identidad lógica pendiente de reconciliación. Studio NOT_RUN. |
+| Filtrar y seleccionar opciones | FilterChips, OptionPicker | Filtros visibles o elección explícita de una opción. | Candidatos; confirmar la fuente vigente, contrato, límites del host y Studio antes de elegir. |
+| Mostrar actividad y cambios | ActivityTimeline, DiffViewer | Historial o comparación de versiones cuando el contrato CMMS lo defina. | Candidatos; catálogo señala divergencias de source/contrato y necesidad de QA de host/Studio. |
+| Relacionar activo, función, modo de fallo y plan | Relationships Explorer, Entity Inspector | Navegación entre entidades o detalle contextual si el modelo y el caso justifican esas relaciones. | Candidatos; revisar source/contrato y no equiparar el diagrama editorial a una vista runtime. Entity Inspector requiere QA de Studio. |
 | Explicar fuente, decisión humana y salida | Nueva Evidence/Decision Card reutilizable | Ficha genérica de procedencia y frontera sistema/persona, consumible por varios productos. | Gap reusable a investigar. Definir neutralidad, inputs, estados, accesibilidad y eventos antes de proponer componente IAP. |
-| Mostrar el traspaso entre capacidades | ActivityTimeline o nuevo Handoff/Stage Map | Visualización compacta de entrada → decisión → salida entre áreas. | Comparar primero con contratos existentes; crear componente nuevo solo si hay repetición demostrable en más de un producto. |
+| Mostrar traspaso entre capacidades | ActivityTimeline o nuevo Handoff/Stage Map | Visualización compacta de entrada → decisión → salida entre áreas. | Comparar primero con contratos existentes; nuevo componente solo si la necesidad y reutilización se demuestran. |
 | Presentar el caso como historia en el dossier | Visual estático o ilustración editorial | Facilitar comprensión sin fingir que es una pantalla de la aplicación. | Pieza de documento; no requiere convertirse en control Canvas. |
 
 La fuente de partida es IAP DESIGN.md, Shared Experience Foundation v0.1 y el catálogo IAP_COMPONENT_SOURCE_CATALOG_2026-10-11. La revisión posterior debe verificar en la rama vigente de IAP la fuente exacta y el estado de los componentes seleccionados. “Candidato”, “Static PASS”, “Studio PASS” y “Cross-product PASS” deben seguir siendo estados distintos.
@@ -147,7 +174,7 @@ La fuente de partida es IAP DESIGN.md, Shared Experience Foundation v0.1 y el ca
 | Mapa visual | Ilustra capacidades y traspasos. | Secuencia funcional, productores/consumidores, estados y contratos. |
 | Componente visual | Se muestra como recurso explicativo cuando aporta comprensión. | Script de pantalla, contrato del componente, propiedades, eventos, estados y pruebas/gates. |
 | Brecha | Se presenta como una pregunta honesta que debe resolverse. | Se convierte en requisito OPEN, riesgo o decisión con evidencia necesaria y propietario por asignar. |
-| Requisito técnico | No introduce una arquitectura prematura en el cuerpo principal. | Registra persistencia, conectividad, seguridad, auditoría, integración y rendimiento como decisiones técnicas a resolver contra contratos funcionales. |
+| Decisión técnica a resolver | No introduce una arquitectura prematura en el cuerpo principal. | Registra persistencia, conectividad, seguridad, auditoría, integración y rendimiento como preguntas para arquitectura/IT; no son requisitos aprobados ni una solución definida. |
 
 ### Esqueleto del script de pantalla derivado
 
@@ -176,9 +203,10 @@ Usar IDs estables para que ambas ramas permanezcan sincronizadas:
 | VIS | Recurso visual o visualización. |
 | CAP | Capacidad funcional. |
 | SCR | Pantalla o superficie que se deriva, si hace falta. |
-| REQ | Requisito funcional/técnico conectado a una escena. |
+| FR | Requisito funcional conectado a una escena. |
+| ARCH / ADR | Pregunta de arquitectura o decisión técnica trazada a su gate/registro. |
 
-Ejemplo: SC-06 → CL-03/CL-04 → GAP-02 → SCR-05 → REQ-12. El ejemplo solo ilustra la convención; esos IDs no asignan aprobación ni cierre.
+Ejemplo: SC-06 → CL-03/CL-04 → GAP-02 → SCR-05 → FR-12 → ARCH-03. El ejemplo solo ilustra la convención; esos IDs no asignan aprobación ni cierre.
 
 ## 10. Brechas que deben cerrarse para una historia E2E completa
 
@@ -202,6 +230,14 @@ Ejemplo: SC-06 → CL-03/CL-04 → GAP-02 → SCR-05 → REQ-12. El ejemplo solo
 | 4 · Componentes y técnica | Auditar componentes reutilizables; convertir gaps repetidos en propuestas de componente; extraer decisiones de persistencia/conectividad para arquitectura. | Matriz de componentes y documento funcional-técnico. | Source y contrato exactos revisados; decisiones de arquitectura aprobadas por su gate. |
 | 5 · Dossier | Ensamblar historia, visualizaciones y anexos técnicos apropiados para cada audiencia. | Dossier gerencial y paquete funcional-técnico enlazados. | Revisión de coherencia, legibilidad, trazabilidad y estatus de evidencia. |
 
+### Criterios de aceptación por salida
+
+| Salida | Se considera lista para revisión cuando… |
+|---|---|
+| A. Historia para Gerencia | El lector puede validar el recorrido, sus límites y las preguntas de decisión; cada afirmación importante se vincula a una reunión, contrato o evidencia; infografía y storyboard comparten el mismo alcance y etiquetas de madurez por tramo. |
+| B. Definición del producto | Cada escena derivada identifica entradas, acción/decisión, respuesta, salida, consumidor, excepción y trazabilidad; cada pantalla se justifica por una tarea; cada dato queda enlazado a su fixture/fuente; cada decisión técnica está marcada OPEN o enlazada a una decisión aprobada. |
+| Puente entre ambas | Los IDs y estados de escena se mantienen iguales; los cambios acordados en la revisión gerencial se propagan a fichas, requisitos y script sin perder procedencia. |
+
 ## 12. Criterios para considerar madura la historia
 
 - El lector puede explicar el problema, el camino de decisión y qué se espera validar sin leer una pantalla completa.
@@ -223,6 +259,7 @@ Ejemplo: SC-06 → CL-03/CL-04 → GAP-02 → SCR-05 → REQ-12. El ejemplo solo
 - [Functional Journey](../../../02-functional/process-model/functional-journey.md).
 - [Maintenance Standards Library](../../../02-functional/process-model/maintenance-standards-library.md).
 - [Matriz Persona vs Sistema](../../../02-functional/process-model/human-system-decisions.md).
+- [Decision Register](../../../05-meetings/decisions/DECISION_REGISTER.md) y actas enlazadas en la matriz de trazabilidad de escenas.
 - [Matriz de afirmaciones y evidencias](../evidence/matriz-afirmaciones-y-evidencias-v0.2.md).
 - [IAP DESIGN.md](https://github.com/rubensv74/industrial-application-platform/blob/main/DESIGN.md).
 - [IAP Shared Experience Foundation](https://github.com/rubensv74/industrial-application-platform/blob/main/docs/ui/SHARED_EXPERIENCE_FOUNDATION_V0_1.md).
