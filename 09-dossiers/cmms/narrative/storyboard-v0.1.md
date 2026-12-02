@@ -43,7 +43,7 @@ Esta formulación es un hilo de trabajo, no una afirmación de que exista un CMM
 
 ## Borrador narrativo
 
-El [borrador narrativo del dossier CMMS 2.0](dossier-cmms-2.0-borrador-v0.1.md) convierte este guion en un primer texto continuo. Conserva abiertas la audiencia y la decisión ejecutiva, e identifica las afirmaciones que requieren evidencia adicional.
+El [borrador narrativo del dossier CMMS 2.0](dossier-cmms-2.0-borrador-v0.2.md) convierte este guion en un primer texto continuo. Conserva abiertas la audiencia y la decisión ejecutiva, e identifica las afirmaciones que requieren evidencia adicional.
 
 ## Secuencia de trabajo para pasar del storyboard al dossier
 
