@@ -7,7 +7,7 @@
 **Decisión que debe facilitar:** pendiente de definir con el destinatario.  
 **Ámbito:** capacidades funcionales C00–C07; no representa un CMMS empresarial completo.
 
-> **Lectura de madurez.** Este dossier reúne modelo funcional, contratos documentados, una demo didáctica, un prototipo de AMEF–RCM y pantallas conceptuales. No afirma que exista una aplicación CMMS integrada en producción. Los datos P-101 y E2E-03 son sintéticos; la secuencia E2E-02 combina una fuente de origen normalizada con una decisión de destino sintética.
+> **Lectura de madurez.** Este dossier reúne modelo funcional, contratos documentados, una demo didáctica, un prototipo de AMEF–RCM y pantallas conceptuales. No afirma que exista una aplicación CMMS integrada en producción. P-101, E2E-03 y la variante de E2E-04 son sintéticos; E2E-02 combina una fuente de origen normalizada con una decisión de destino sintética.
 
 ---
 
@@ -139,11 +139,15 @@ El recorrido sintético explica cinco pasos: revisar una política temporal, con
 
 Todos los activos, fechas, políticas e identificadores del ejemplo son sintéticos. La secuencia explica el contrato TRG-G01, pero no acredita ejecución local de flujos ni valida las variantes METER o CONDITION.
 
-### Ramas con definición incompleta
+### E2E-04 · De un hallazgo preventivo a seguimiento correctivo
 
-El vínculo entre un hallazgo y una orden correctiva está modelado, pero siguen abiertos la recepción, el diagnóstico, la prioridad y la autorización del trabajo. También sigue pendiente el criterio local de eficacia y quién decide si los datos justifican una revisión. Estas ramas se muestran como parciales o abiertas, no como procesos cerrados.
+Una variante narrativa independiente de P-101 cambia la salida de ejecución para ilustrar un hallazgo («acumulación de lubricante») y una decisión explícita de crear una orden correctiva separada. La orden preventiva no amplía silenciosamente su alcance; el vínculo al hallazgo se conserva durante el recorrido hasta el cierre técnico sintético. El caso original E2E-01 permanece sin hallazgos.
 
-Consulta el [registro de escenarios](../scenarios/SCENARIO_REGISTER_V1.md), los [mapas y secuencias visuales](../screens/README.md) y la [propuesta de validación funcional](../evidence/propuesta-validacion-funcional-v0.1.md) para el detalle de cada recorrido y sus límites.
+La secuencia se apoya en el contrato de Work Management, pero los datos y la decisión son didácticos. No atribuye causa, severidad ni prioridad; tampoco define diagnóstico, autorización, roles locales o workflow de entrada.
+
+### Aunque E2E-04 ilustra una rama correctiva, siguen abiertos la recepción, el diagnóstico, la prioridad y la autorización del trabajo en el proceso local. También sigue pendiente el criterio local de eficacia y quién decide si los datos justifican una revisión. La secuencia es conceptual, no un workflow cerrado ni validado en operación.
+
+Consulta el [registro de escenarios](../scenarios/SCENARIO_REGISTER_V1.md), los [mapas y secuencias visuales](../screens/README.md) y la [propuesta de validación funcional](../evidence/propuesta-validacion-funcional-v0.1.md) para el detalle de cada recorrido y sus límites. La validación documental cubre E2E-01 a E2E-04; E2E-05 sigue abierto.
 
 ---
 
