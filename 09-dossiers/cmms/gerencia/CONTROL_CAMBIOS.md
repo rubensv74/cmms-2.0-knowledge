@@ -19,11 +19,16 @@
 7. La inspección visual se realizará sobre el PDF completo. Una candidata solo se marca «lista para revisión» cuando el cambio de contenido y el render han sido comprobados.
 8. No se avanza a «aprobada» por entrega, nombre de archivo o revisión automática; requiere confirmación explícita de Rubén.
 
+## Hallazgo de fuentes — 02/12/2026
+
+La última especificación consolidada localizada es `CMMS_NEW_APPLICATION_FUNCTIONAL_SPEC_DRAFT_v0.20.md`, de 25/11/2026. Su encabezado confirma el alcance, pero define el baseline funcional como borrador. El repositorio plantea un paquete documental modular y contiene principios confirmados junto con contratos o detalles parciales y `to_validate`. No se ha encontrado una edición única que pueda declararse cerrada y aprobada. La base del dossier será la v0.20 contrastada con las fuentes canónicas vigentes; cada aspecto abierto se mantendrá como límite o estado pendiente. Los detalles Canvas de la v0.20 quedan fuera del encargo visual, según la instrucción del usuario.
+
 ## Registro inicial
 
 | Fecha | Versión / elemento | Cambio | Motivo y fuente | Impacto | Estado |
 |---|---|---|---|---|---|
-| 02/12/2026 | Replanteamiento inicial | Se descarta el planteamiento y la narrativa del dossier previo; se crea una nueva línea de preparación centrada en pantallas conceptuales que cubran el alcance funcional. | Instrucción explícita de Rubén tras rechazar la candidata anterior. | El dossier anterior queda histórico y fuera de baseline. Se conserva el documento funcional como fuente de alcance; todavía debe fijarse su edición vigente. | Encargo registrado; sin candidata visual. |
+| 02/12/2026 | Replanteamiento inicial | Se descarta el planteamiento y la narrativa del dossier previo; se crea una nueva línea de preparación centrada en pantallas conceptuales que cubran el alcance funcional. | Instrucción explícita de Rubén tras rechazar la candidata anterior. | El dossier anterior queda histórico y fuera de baseline. | Encargo registrado; sin candidata visual. |
+| 02/12/2026 | Revisión de fuentes funcionales | Se comprueba que la última especificación consolidada localizada es v0.20, con alcance confirmado y baseline aún en borrador; el repositorio describe el handoff como paquete modular y conserva estados abiertos. | Library `/App CMMS` y fuentes canónicas de `cmms-2.0-knowledge`. | La matriz del dossier usará un conjunto de fuentes contrastado; no afirmará que existe un documento único cerrado. El detalle Canvas de v0.20 no entra en el encargo visual. | Hallazgo registrado; aún sin matriz ni pantallas. |
 
 ## Plantilla de entrada futura
 
