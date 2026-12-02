@@ -13,7 +13,8 @@
 - P-101 queda seleccionado provisionalmente solo para contexto del activo y decisión RCM (C00–C01), porque el fixture de la nueva aplicación v0.20 no contiene plan publicado, triggering, órdenes ni actuals. El paquete E2E anterior sigue siendo un artefacto sintético distinto; la candidata no mezcla sus datos en el fixture actual.
 - La continuidad C02–C07 se presenta como mapa de preguntas contractuales con brechas, no como recorrido ya ejecutado. Unit 303/TouatGaz se mantiene como ejemplo lateral de devolución por evidencia incompleta, independiente de P-101.
 - Se revisaron las fuentes IAP: el catálogo orienta candidatos y patrones, pero no demuestra adopción ni Studio PASS en CMMS. Fichas de evidencia/decisión y traspasos quedan como gaps reutilizables a evaluar, no componentes aprobados.
-- El documento es candidato; audiencia/decisión de Gerencia, reconciliación de fixtures, revisión funcional y selección de componentes permanecen como gates abiertos. Sin cambio en el estado técnico de la aplicación.
+- Revisión adversarial documental incorporada: las escenas quedan trazadas a actas/DEC, se distingue el mapa conceptual de la infografía del piloto C00–C01, los campos P-101 a cotejar antes de ilustrar quedan explícitos y se separan requisitos funcionales de preguntas de arquitectura.
+- El documento sigue siendo candidato; audiencia/decisión de Gerencia, reconciliación de fixtures, revisión funcional y selección de componentes permanecen como gates abiertos. Sin cambio en el estado técnico de la aplicación.
 
 ## Replanteamiento del dossier para Gerencia — 2026-12-02
 
