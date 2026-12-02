@@ -1,0 +1,97 @@
+{
+  "fixtureId": "CMMS-SYNTH-E2E04-P101-FINDING-001",
+  "fixtureVersion": "1.0.0",
+  "scenarioId": "CMMS-E2E-04",
+  "packageStatus": "SYNTHETIC_ALTERNATE_OUTCOME",
+  "scenarioVariantOf": "CMMS-SYNTH-P101-E2E01",
+  "disclaimer": "Este paquete describe una variante narrativa sintética del caso P-101: la ejecución preventiva registra un hallazgo con seguimiento, a diferencia del paquete E2E-01 original, que no contiene hallazgos. No modifica ese paquete ni representa un hecho operativo. Actor, decisión, fechas, identificadores y estados del recorrido son ilustrativos; el diagnóstico, prioridad y autorización locales siguen por definir.",
+  "asset": {
+    "assetId": "DEMO-ASSET-P101",
+    "assetCode": "P-101",
+    "assetName": "Bomba centrífuga de agua de refrigeración",
+    "provenanceStatus": "SYNTHETIC_CASE_VARIANT"
+  },
+  "preventiveWorkOrder": {
+    "workOrderId": "DEMO-WO-P101-2041-FINDING-VAR",
+    "workOrderCode": "WO-2041",
+    "type": "PREVENTIVE",
+    "statusAtFinding": "IN_PROGRESS",
+    "executionRecordId": "DEMO-EX-P101-2041-FINDING-VAR"
+  },
+  "finding": {
+    "executionFindingId": "DEMO-FIND-P101-001",
+    "workOrderId": "DEMO-WO-P101-2041-FINDING-VAR",
+    "assetId": "DEMO-ASSET-P101",
+    "findingTypeLabel": "Observación de ejecución (etiqueta ilustrativa, sin catálogo aprobado)",
+    "description": "Se observa acumulación de lubricante en la base del soporte del rodamiento.",
+    "foundAt": "2026-10-19T10:12:00+02:00",
+    "foundBy": "Ejecutor de demostración (actor no asociado a un rol de seguridad aprobado)",
+    "requiresFollowUp": true,
+    "decisionAuthority": "Decisión explícita del planner en el ejemplo; autoridad local pendiente",
+    "diagnosis": "Pendiente de evaluación técnica; el ejemplo no atribuye causa",
+    "priority": "No asignada; las reglas locales de prioridad no están definidas",
+    "classification": "SYNTHETIC_ONLY"
+  },
+  "followUpDecision": {
+    "decisionId": "DEMO-FOLLOWUP-DECISION-P101-001",
+    "decision": "CREATE_SEPARATE_CORRECTIVE_WORK_ORDER",
+    "decidedAt": "2026-10-19T10:45:00+02:00",
+    "reason": "La reparación potencial no se absorbe ni amplía silenciosamente la orden preventiva.",
+    "decisionWasExplicitPlannerAction": true,
+    "groupingOfMultipleFindings": false
+  },
+  "followUpWorkOrderLink": {
+    "linkId": "DEMO-FOLLOWUP-LINK-P101-001",
+    "executionFindingId": "DEMO-FIND-P101-001",
+    "correctiveWorkOrderId": "DEMO-WO-P101-CORR-3301",
+    "linkStatusCode": "LINKED_FOR_SCENARIO_ONLY"
+  },
+  "correctiveWorkOrder": {
+    "workOrderId": "DEMO-WO-P101-CORR-3301",
+    "workOrderCode": "WO-3301",
+    "type": "CORRECTIVE",
+    "statusLifecycle": [
+      {"state": "PLANNING", "at": "2026-10-19T10:50:00+02:00"},
+      {"state": "READY", "at": "2026-10-20T10:00:00+02:00"},
+      {"state": "RELEASED_TO_EXECUTION", "at": "2026-10-20T11:00:00+02:00"},
+      {"state": "IN_PROGRESS", "at": "2026-10-21T09:00:00+02:00"},
+      {"state": "EXECUTION_COMPLETE", "at": "2026-10-21T11:10:00+02:00"},
+      {"state": "TECHNICALLY_CLOSED", "at": "2026-10-22T10:00:00+02:00"}
+    ],
+    "execution": {
+      "executionRecordId": "DEMO-EX-P101-CORR-3301",
+      "actualStartAt": "2026-10-21T09:00:00+02:00",
+      "actualFinishAt": "2026-10-21T11:00:00+02:00",
+      "feedbackCapturedAt": "2026-10-21T11:10:00+02:00",
+      "executionResultCode": "COMPLETED_AS_PLANNED",
+      "actualLaborHours": 2.0,
+      "repairDescription": "Actuación correctiva de ejemplo completada según un paquete de ejecución didáctico; no se especifican instrucciones técnicas."
+    },
+    "technicalClosure": {
+      "closureId": "DEMO-WOC-P101-CORR-3301",
+      "decision": "ACCEPTED_IN_SCENARIO_ONLY",
+      "openFollowUpCount": 0,
+      "validatedChecks": [
+        "Resultado de ejecución registrado",
+        "Horas reales de inicio y fin coherentes",
+        "Datos requeridos completos para este ejemplo",
+        "Vínculo al hallazgo de origen conservado"
+      ],
+      "financialClosure": "OUT_OF_SCOPE"
+    }
+  },
+  "preventiveClosure": {
+    "technicalClosedAt": "2026-10-19T11:00:00+02:00",
+    "openFollowUpCount": 1,
+    "condition": "El hallazgo de reparación queda vinculado a la orden correctiva WO-3301 antes del cierre técnico de la preventiva."
+  },
+  "explicitBoundaries": [
+    "La secuencia usa una variante sintética del caso P-101; el paquete E2E-01 original mantiene findings vacío.",
+    "El contrato WM-G05 define ExecutionFinding y FollowUpWorkOrderLink y prohíbe ampliar silenciosamente la preventiva.",
+    "Crear la relación con una orden correctiva debe ser una acción explícita del planner; no se agrupan hallazgos implícitamente.",
+    "No se asignan código de severidad, prioridad, diagnóstico ni autorización locales.",
+    "Los estados del ciclo correctivo proceden del contrato de WorkOrder; las fechas y registros son sintéticos.",
+    "No se inventan instrucciones de reparación, límites de aceptación ni permisos PTW/LOTO.",
+    "La secuencia no acredita workflow implementado, validación operativa local ni atribución de roles de seguridad."
+  ]
+}
