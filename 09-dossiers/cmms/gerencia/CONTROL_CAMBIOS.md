@@ -33,6 +33,17 @@ La última especificación consolidada localizada es `CMMS_NEW_APPLICATION_FUNCT
 | 02/12/2026 | Cuaderno visual v0.1 | Se crea la secuencia completa de 12 pantallas conceptuales en español, con un caso ficticio P-204, explicación de la acción/respuesta/resultado y transiciones. Se añaden portada, mapa del recorrido y cierre. Se corrige el render para que cada pantalla y su explicación permanezcan juntas. En el análisis se muestran función, fallo funcional y modo de fallo; el criterio de riesgo queda pendiente, sin puntuación inventada. | Storyboard v0.1, matriz de cobertura v0.1 y fuentes funcionales contrastadas en la fase de preparación. | Las 12 pantallas cubren el recorrido C00–C07 y se entregan como Word editable, PDF apaisado y ZIP con PNG. El PDF se inspeccionó completo: 15 páginas, 12 enlaces desde el índice y 14 marcadores. Las pantallas son ficticias, estáticas y no implementadas. | Candidata visual v0.1 lista para revisión de Rubén; sin aprobación. |
 | 02/12/2026 | Matriz de cobertura v0.2 y estado del storyboard | Se añade el mapa de las tareas C00–C07 a las 12 pantallas realizadas, con sus límites y las funciones que no se simulan. Se elimina la condición obsoleta de que aún faltaba componer las pantallas. | Cuaderno visual v0.1 revisado y storyboard v0.1. | La matriz interna ahora describe el material existente y conserva separados los límites de la propuesta. El storyboard se identifica como base usada y pendiente de revisión. | Actualización documental; candidata visual aún sin aprobación. |
 
+### Dossier para revisión de Gerencia v1.0 — 02/12/2026
+
+- Se crea una candidata narrativa completa para que Gerencia contraste si la propuesta refleja las decisiones conceptuales trabajadas durante 2026 y determine si se continúa, se corrige o se replantea parte del modelo.
+- El cuerpo integra el ciclo funcional, una cronología de reuniones con estado explícito, 12 pantallas con su acción/respuesta/resultado y preguntas de revisión, límites actuales y asuntos pendientes.
+- Se incorporan como principios visibles: análisis basado en función/fallo/consecuencia/riesgo; AMEF integrado en RCM; autoridad humana; rutas RCM y fuentes de mantenimiento; plan de proyecto versionado; siguiente ocurrencia progresiva; separación entre previsión, vencimiento y orden; trabajo correctivo separado para hallazgos; ejecución, cierre técnico y revisión.
+- Jerarquía configurable, intercambio de datos, agrupación, calendarios/capacidad, roles y catálogo de eficacia/indicadores se mantienen como asuntos por confirmar o definir, no como decisiones cerradas.
+- Se generan Word editable, PDF apaisado y ZIP con las 12 pantallas. El PDF se inspecciona completo: 20 páginas, una página por pantalla. Las pantallas llevan caso ficticio, datos sintéticos y estado no implementado.
+- El documento se etiqueta «Candidata v1.0 para revisión de Gerencia»; no se afirma aprobación del modelo funcional ni de su implantación.
+- Se añade un mapa interno de fidelidad y fuentes para registrar qué criterio se muestra en cada bloque sin trasladar referencias internas a la versión gerencial.
+- Siguiente gate: contraste de Gerencia, registro de observaciones, corrección acordada y revisión posterior a Navidad.
+
 ## Plantilla de entrada futura
 
 | Fecha | Versión / elemento | Disposición (conservar/revisar/rediseñar/mover/proponer retirar) | Cambio realizado | Motivo | Fuente/evidencia | Aprobación requerida/estado | Impacto en texto, cobertura o diseño |

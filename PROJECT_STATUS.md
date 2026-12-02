@@ -550,3 +550,12 @@ En paralelo, el journey P-101/RCM puede continuar siguiendo sus gates propios si
 - `06-ui-ux/functional-lab/maintenance-standards-extension.md`
 - `02-functional/asset-master/CMMS_ASSET_EXPERIENCE_CONTRACT_V1.md`
 - `06-ui-ux/CMMS_ASSET_SCREEN_ARCHITECTURE_V1.md`
+
+
+## Dossier CMMS para Gerencia — candidata v1.0 (2026-12-02)
+
+- Preparada una candidata completa para que Gerencia determine si el recorrido conceptual refleja las decisiones trabajadas durante 2026 y si se debe continuar, corregir o replantear parte del modelo.
+- Incluye narrativa ejecutiva, cronología de decisiones y asuntos por confirmar, 12 pantallas con explicación y preguntas de revisión, alcance y siguientes pasos.
+- Word/PDF sincronizados; el PDF apaisado se revisó completo (20 páginas). Cada pantalla es conceptual, ficticia y no implementada.
+- La candidata no aprueba una solución tecnológica, presupuesto, calendario ni implantación. Los comentarios de Gerencia son el siguiente gate.
+- Archivos en `09-dossiers/cmms/gerencia/01-dossier/`; mapa interno de fidelidad y fuentes en `03-trazabilidad/`.

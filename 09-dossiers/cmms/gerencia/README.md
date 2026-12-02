@@ -1,35 +1,36 @@
-# Dossier CMMS para Gerencia — área de trabajo
+# Dossier CMMS para Gerencia
 
-**Estado:** primera candidata visual v0.1 preparada para revisión; todavía no es el dossier narrativo completo ni una edición aprobada para distribución.  
-**Uso:** preparar, versionar y revisar una nueva edición del dossier de Gerencia a partir del alcance funcional de CMMS.  
-**Idioma de todos los entregables:** español de España.
+**Estado:** candidata v1.0 para revisión de Gerencia; no aprobada como definición funcional final.  
+**Finalidad:** permitir a Gerencia contrastar si la propuesta refleja fielmente las decisiones y criterios conceptuales trabajados durante 2026 y decidir si se continúa en esta dirección o se corrige.  
+**Idioma:** español de España.
 
-## Decisión de enfoque
+## Decisión solicitada
 
-El borrador de dossier anterior fue rechazado por Rubén y **no constituye baseline aprobado**. Se conserva únicamente como antecedente. El nuevo trabajo empezará desde el alcance funcional y se construirá en este orden: cobertura funcional, caso sintético, guion visual, pantallas conceptuales, narrativa y ensamblado editorial.
+Tras revisar el dossier, valorar si refleja con fidelidad lo trabajado en las reuniones y talleres de 2026, si cubre el ciclo que debe resolver la aplicación y si conviene continuar, corregir aspectos concretos o replantear una parte del modelo.
 
-Las pantallas serán **conceptos visuales ficticios**, diseñados para explicar el producto. No se desarrollará una aplicación en Canvas ni se presentarán las maquetas como capturas, demostraciones ejecutables o evidencia de implantación.
+No se solicita aprobar ahora presupuesto, calendario, tecnología, arquitectura de implantación ni puesta en producción.
 
-## Documentos de control
+## Entregables para Gerencia
 
-- [Encargo de trabajo](ENCARGO_DOSSIER_GERENCIA_CMMS.md)
+- [Dossier completo en PDF](01-dossier/CMMS_Tecnicas_Reunidas_Dossier_revision_gerencia_v1.0_CANDIDATA.pdf)
+- [Dossier editable en Word](01-dossier/CMMS_Tecnicas_Reunidas_Dossier_revision_gerencia_v1.0_CANDIDATA.docx)
+- [Cuaderno de las 12 pantallas conceptuales](02-pantallas/CMMS_2.0_Recorrido_Visual_Gerencia_v0.1_CANDIDATA.pdf)
+- [Pantallas conceptuales individuales v1.0 (ZIP)](02-pantallas/Pantallas_Conceptuales_CMMS_v1.0.zip)
+
+El caso y las pantallas son ficticios, con datos sintéticos. No son capturas de una aplicación existente ni evidencia de implantación.
+
+## Documentos internos de preparación
+
 - [Plan de preparación y puertas de revisión](PLAN_PREPARACION.md)
 - [Control de cambios](CONTROL_CAMBIOS.md)
-- [Cuaderno visual editable (Word)](02-pantallas/CMMS_2.0_Recorrido_Visual_Gerencia_v0.1_CANDIDATA.docx)
-- [Cuaderno visual (PDF)](02-pantallas/CMMS_2.0_Recorrido_Visual_Gerencia_v0.1_CANDIDATA.pdf)
-- [Pantallas conceptuales individuales (ZIP)](02-pantallas/Pantallas_Conceptuales_CMMS_v0.1.zip)
+- [Matriz de cobertura funcional](MATRIZ_COBERTURA_FUNCIONAL.md)
+- [Storyboard visual](STORYBOARD_V0.1.md)
+- [Registro de fidelidad y mapa de fuentes](03-trazabilidad/VERIFICACION_FIDELIDAD_Y_FUENTES_v1.0.md)
 
-## Regla de edición
+La matriz, el mapa de fuentes, los códigos de requisitos, las rutas y las referencias documentales son material interno y no forman parte del PDF para Gerencia.
 
-Esta carpeta es el espacio reservado para las versiones nuevas. El documento funcional es la fuente de alcance; el futuro dossier para Gerencia solo contendrá lenguaje, imágenes y explicaciones entendibles para esa audiencia. La matriz de cobertura, las referencias internas, las decisiones editoriales y el historial de cambios permanecerán en los documentos de trabajo.
+## Estado de aprobación y siguiente paso
 
-Cuando se inicie la producción, los archivos se organizarán aquí por etapa. Se mantendrá una única fuente editable del dossier y sus exportaciones alineadas; ninguna candidata pasará a aprobada sin revisión y confirmación de Rubén.
+La v1.0 está completa como candidata de revisión gerencial y su render se ha inspeccionado. No se marcará como aprobada por el hecho de haberse preparado o distribuido. Después de recibir comentarios se registrarán las decisiones, se corregirá la propuesta y, tras Navidad, Gerencia podrá valorar si sigue siendo el camino adecuado.
 
-## Estado de preparación
-
-- **Baseline del dossier:** ninguno. El dossier anterior está rechazado.
-- **Hallazgo sobre la fuente (02/12/2026):** la v0.20, de 25/11/2026, es la última especificación consolidada localizada en Library. Su encabezado dice «alcance confirmado», pero mantiene el baseline funcional «en borrador». El repositorio tampoco contiene una especificación monolítica cerrada: define un paquete funcional modular y conserva documentos con estados `to_validate`/parciales. Para el dossier se usará una base de trabajo compuesta por la v0.20 y las fuentes canónicas vigentes del repositorio; no se afirmará que existe una edición única aprobada.
-- **Alcance visual:** 12 pantallas conceptuales que recorren las capacidades C00–C07 y los requisitos de trabajo de la v0.20; datos ficticios y límites abiertos señalados.
-- **Comprobación de maquetación:** el Word y el PDF comparten edición; PDF apaisado de 15 páginas, con índice enlazado y marcadores por pantalla. Se revisó el render completo.
-- **Estado de aprobación:** candidata v0.1 lista para revisión de Rubén; no aprobada y no destinada a distribución como dossier final.
-- **Siguiente etapa:** incorporar observaciones y redactar el cuerpo narrativo para Gerencia a partir del recorrido visual, sin trasladar la matriz ni referencias internas.
+El dossier anterior rechazado se conserva únicamente como antecedente. La candidata visual v0.1 también se conserva como historial de preparación.
