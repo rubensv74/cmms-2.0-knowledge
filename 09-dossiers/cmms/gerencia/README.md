@@ -27,4 +27,4 @@ Cuando se inicie la producción, los archivos se organizarán aquí por etapa. S
 - **Baseline del dossier:** ninguno. El dossier anterior está rechazado.
 - **Hallazgo sobre la fuente (02/12/2026):** la v0.20, de 25/11/2026, es la última especificación consolidada localizada en Library. Su encabezado dice «alcance confirmado», pero mantiene el baseline funcional «en borrador». El repositorio tampoco contiene una especificación monolítica cerrada: define un paquete funcional modular y conserva documentos con estados `to_validate`/parciales. Para el dossier se usará una base de trabajo compuesta por la v0.20 y las fuentes canónicas vigentes del repositorio; no se afirmará que existe una edición única aprobada.
 - **Alcance visual:** recorrido completo de las capacidades incluidas en esa edición, con las exclusiones vigentes expresamente preservadas.
-- **Próximo gate:** registrar la base de fuentes y completar la matriz de cobertura, separando alcance confirmado de detalle aún abierto, antes de diseñar pantallas.
+- **Próximo gate:** revisar el storyboard completo antes de componer las pantallas visuales.
