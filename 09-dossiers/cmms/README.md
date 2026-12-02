@@ -22,7 +22,7 @@ La existencia de un documento, mockup o prototipo no acredita por sí sola el co
 
 ## Paquete de contenidos
 
-El [guion editorial provisional](narrative/storyboard-v0.1.md) organiza la historia y deja pendientes la audiencia y la decisión formal. Ya está redactado el [borrador narrativo del dossier CMMS 2.0](narrative/dossier-cmms-2.0-borrador-v0.1.md), aún sujeto a revisión funcional y editorial.
+El [guion editorial provisional](narrative/storyboard-v0.1.md) organiza la historia para los recorridos E2E-01 a E2E-04 y deja pendientes la audiencia y la decisión formal. Ya está redactado el [borrador narrativo del dossier CMMS 2.0](narrative/dossier-cmms-2.0-borrador-v0.1.md), aún sujeto a revisión funcional y editorial.
 
 ### Cuerpo principal
 
@@ -53,11 +53,11 @@ La secuencia prevista de hallazgo correctivo y la revisión de eficacia se han s
 
 El mapa de escenarios y la secuencia visual E2E-01 son material documental sintético. La secuencia reutiliza marcos conceptuales del catálogo. Se inspeccionó en navegador de escritorio la portada y los pasos 4, 7 y 10, y se corrigió el pie final; siguen pendientes la revisión funcional formal, la comprobación responsive/impresión y las capturas auténticas de la demo y del prototipo.
 
-## Inventario inicial de pantallas
+## Inventario de pantallas y recorridos
 
 ### Demo funcional, prototipo y flujo didáctico para el GC
 
-La primera catalogación está en [índice de fuentes y cobertura](screens/README.md), complementada por la [matriz de narrativa](screens/narrative-matrix.md), el [mapa escenario-pantalla E2E-01](screens/scenario-screen-map-e2e-01.md), la [secuencia visual E2E-01](screens/scenario-screen-sequence-e2e-01.html) y el [plan de capturas](screens/capture-plan.md):
+La catalogación está en [índice de fuentes y cobertura](screens/README.md), complementada por las [fichas de pantalla](screens/fichas-pantalla-v0.1.md), los mapas y secuencias visuales E2E-01 a E2E-04 y el [plan de capturas](screens/capture-plan.md):
 
 - **Demo funcional/pedagógica:** Centro de experiencia P-101, 28 etapas. La validación del propio repositorio la considera apta para demostración pedagógica; sus decisiones y valores de ejemplo no son instrucciones ni configuración corporativa aprobada.
 - **Prototipo de detalle:** Prototipo 04 AMEF–RCM, con siete familias de vistas descritas en su inventario y cierre P04.6 documentado. Usa datos/reglas simulados.
