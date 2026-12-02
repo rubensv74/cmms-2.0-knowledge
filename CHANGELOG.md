@@ -2,6 +2,16 @@
 
 Todos los cambios relevantes del repositorio documental se registran aquí.
 
+## [1.3.3] - 2026-12-02
+
+### Revisión narrativa y alineación con E2E-04
+
+- Actualizado el borrador narrativo a v0.2 e incorporada la secuencia conceptual de hallazgo preventivo y seguimiento correctivo.
+- Ampliada la lista de revisión para cubrir E2E-01 a E2E-04, incluida la idempotencia temporal y la separación de órdenes.
+- Alineados los enlaces del índice y storyboard con la versión vigente; el borrador v0.1 queda marcado como sustituido.
+
+---
+
 ## [1.3.2] - 2026-12-02
 
 ### Revisión del dossier con E2E-04
