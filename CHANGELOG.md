@@ -9,6 +9,7 @@ Todos los cambios relevantes del repositorio documental se registran aquí.
 - Añadida una candidata de storyboard que cuenta la propuesta CMMS desde un caso conductor y genera dos salidas trazables: relato visual para Gerencia y paquete funcional-técnico con script de pantallas.
 - Acotado P-101 al fixture v0.20 C00–C01; explicitada la diferencia con el paquete documental E2E sintético de alcance posterior.
 - Mapeadas capacidades IAP candidatas y gaps visuales reutilizables sin declarar componentes aprobados ni Studio validados.
+- Enlazada la infografía CMMS v1.0 como mapa de orientación, con límite explícito de no presentarla como evidencia de implementación.
 - Actualizados estado e índice del proyecto. No se modifica la aplicación ni sus gates técnicos.
 
 ---
