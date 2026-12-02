@@ -1,0 +1,66 @@
+{
+  "caseId": "CMMS-DIDACTIC-P204-V0.1",
+  "title": "Caso didáctico sintético P-204",
+  "version": "0.1",
+  "status": "ILLUSTRATIVE_NOT_OPERATIONAL",
+  "language": "es-ES",
+  "purpose": "Conjunto único y explícitamente ficticio para las pantallas conceptuales del storyboard maestro CMMS.",
+  "disclaimer": "Todos los datos, eventos y relaciones son inventados para explicar el recorrido. No representan un activo, avería, estándar, frecuencia, umbral, riesgo ni decisión aprobada de Técnicas Reunidas o de un proyecto.",
+  "asset": {
+    "tag": "P-204",
+    "name": "Bomba de agua de refrigeración",
+    "project": "Proyecto demostrativo",
+    "location": "Área de servicios auxiliares",
+    "connectedAsset": "Intercambiador E-204",
+    "illustrativeFunction": "Impulsar agua de refrigeración hacia el intercambiador E-204"
+  },
+  "analysis": {
+    "functionalFailure": "La bomba no proporciona el caudal requerido para su función.",
+    "failureMode": "Ejemplo de modo de fallo pendiente de análisis técnico.",
+    "consequence": "Pendiente de evaluar por el equipo competente.",
+    "riskAssessment": {
+      "status": "NOT_DEFINED",
+      "score": null,
+      "note": "No se inventan criterios, escalas ni puntuaciones."
+    },
+    "strategyDecision": {
+      "status": "NOT_DECIDED",
+      "value": null,
+      "note": "El paquete no prescribe el resultado de una decisión humana."
+    }
+  },
+  "observations": [
+    {
+      "id": "OBS-01",
+      "text": "Observación de ejemplo: se solicita revisar una tendencia de vibración.",
+      "source": "FICTITIOUS_USER_INPUT",
+      "threshold": null,
+      "automaticAlarm": false
+    }
+  ],
+  "maintenancePlan": {
+    "status": "DRAFT_ILLUSTRATIVE",
+    "version": "Borrador de ejemplo",
+    "activities": [],
+    "frequency": null,
+    "approvalAuthority": null,
+    "published": false
+  },
+  "work": {
+    "forecastOccurrence": null,
+    "dueEvent": null,
+    "workOrder": null,
+    "note": "Añadir datos de estas fases solo si se marcan como ficticios y respetan el contrato temporal vigente."
+  },
+  "sourceReviewBranch": {
+    "status": "SEPARATE_DIDACTIC_BRANCH",
+    "result": "RETURNED_FOR_REVIEW",
+    "note": "La frecuencia no está validada. No mostrar adopción exitosa ni asociar esta rama a una supuesta publicación del plan P-204."
+  },
+  "knownOpenQuestions": [
+    "Criterios y autoridad locales para aprobar y publicar planes.",
+    "Reglas de riesgo y jerarquía aplicables al proyecto.",
+    "Frecuencias y triggers de mantenimiento por actividad.",
+    "Criterios locales de cierre, eficacia y aceptación de datos reales."
+  ]
+}
