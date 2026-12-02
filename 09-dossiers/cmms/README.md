@@ -22,7 +22,7 @@ La existencia de un documento, mockup o prototipo no acredita por sí sola el co
 
 ## Paquete de contenidos
 
-El [guion editorial provisional](narrative/storyboard-v0.1.md) organiza la historia para los recorridos E2E-01 a E2E-05 y deja pendientes la audiencia y la decisión formal. Ya está redactado el [borrador narrativo del dossier CMMS 2.0](narrative/dossier-cmms-2.0-borrador-v0.2.md), aún sujeto a revisión funcional y editorial.
+El [guion editorial provisional](narrative/storyboard-v0.1.md) organiza la historia para los recorridos E2E-01 a E2E-05 y deja pendientes la audiencia y la decisión formal. Ya está redactado el [borrador narrativo del dossier CMMS 2.0](narrative/dossier-cmms-2.0-borrador-v0.3.md), aún sujeto a revisión funcional y editorial.
 
 ### Cuerpo principal
 
@@ -47,7 +47,7 @@ Mantener la arquitectura funcional separada de cualquier decisión de implementa
 
 ## Diagramas funcionales preparados
 
-Se han creado cinco borradores —un mapa de bloques y cuatro secuencias— en el [índice de diagramas funcionales](diagrams/README.md). Se etiquetan como modelos funcionales: no describen una arquitectura técnica aprobada ni acreditan integraciones desplegadas.
+Se han creado cinco diagramas funcionales —un mapa de bloques y cuatro secuencias— en el [índice de diagramas funcionales](diagrams/README.md). Se etiquetan como modelos funcionales: no describen una arquitectura técnica aprobada ni acreditan integraciones desplegadas.
 
 La secuencia prevista de hallazgo correctivo y la revisión de eficacia se han separado en dos diagramas. Sus contratos tienen distinta madurez: el enlace del hallazgo es parcial y abierto; el criterio y la autoridad locales de eficacia siguen pendientes. Mantenerlos separados evita narrar como cerrado un proceso que aún no está definido.
 
@@ -89,7 +89,7 @@ El [índice del catálogo de pantallas](screens/README.md) ahora distingue las f
 - Capturas genuinas de la demo y del prototipo, con artefacto, versión, fecha, estado y comportamiento realmente observado; usar el [plan de capturas](screens/capture-plan.md).
 - Verificación y selección de las capturas del recorrido didáctico para el GC y su correspondencia con la narrativa del dossier.
 - Correspondencia de los contratos candidatos APP-01–APP-11 con las vistas del set; evaluarlos como fuente de requisitos, no como prueba de pantallas existentes.
-- Caso y datos que puedan presentarse; identificar cualquier dato sintético. El registro CMMS propone cinco escenarios y desarrolla E2E-01 con P-101; ambos son material documental sintético, no evidencia de ejecución.
+- Caso y datos que puedan presentarse; identificar cualquier dato sintético. El registro CMMS define cinco escenarios con diferentes niveles de respaldo; E2E-01 y sus variantes P-101 son material documental sintético, no evidencia de ejecución.
 - Fuente para cada afirmación sobre proceso actual, necesidad, valor y estado técnico.
 - Audiencia destinataria y decisión concreta que se espera del comité.
 
@@ -121,8 +121,8 @@ No crear archivos vacíos ni duplicar los documentos canónicos. Guardar aquí �
 
 ## Secuencia de preparación
 
-1. Revisar funcionalmente el registro de escenarios y aprobar el límite del recorrido E2E-01 y la idoneidad de P-101 como caso sintético.
-2. Revisar funcionalmente el mapa y la secuencia visual E2E-01; confirmar que los diez pasos, las transiciones y los límites reflejan el escenario antes de ampliar pantallas.
+1. Revisar funcionalmente el registro completo E2E-01 a E2E-05, confirmar el límite C00–C07 y mantener diferenciados el caso base, la fuente normalizada y las variantes sintéticas.
+2. Revisar los mapas y secuencias visuales E2E-01 a E2E-05, comprobar los enlaces entre escenarios, los datos de origen y los límites de cada recorrido.
 3. Ejecutar el plan de capturas auténticas y documentar evidencias sin confundirlas con conceptos.
 4. Cerrar audiencia y decisión que debe facilitar el dossier.
 5. Revisar funcionalmente los borradores de arquitectura y secuencias del [índice de diagramas](diagrams/README.md); corregirlos antes de tratarlos como baseline.
