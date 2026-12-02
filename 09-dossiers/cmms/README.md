@@ -1,6 +1,6 @@
 # Dossier CMMS 2.0 — espacio de preparación
 
-**Estado:** preparación de contenidos; el dossier no está redactado ni ensamblado.  
+**Estado:** primer borrador narrativo creado; pendiente de revisión funcional, evidencias visuales y ensamblado editorial.  
 **Uso:** reunir evidencia y materiales visuales antes de construir la narrativa.  
 **Audiencia:** dirección y representantes funcionales por confirmar; decisión esperada del dossier pendiente de concretar.
 
