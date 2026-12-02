@@ -1,6 +1,6 @@
 # Estado del proyecto
 
-**Última actualización:** 2026-12-01 (preparación del dossier CMMS; sin cambio de estado técnico)
+**Última actualización:** 2026-12-02 (secuencia documental E2E-05; sin cambio de estado técnico)
 
 > **Lectura vigente:** el resumen de 2026-10-09 prevalece para *estado de gates y próximos pasos*. Los apartados cronológicos conservados más abajo son registros históricos de los momentos en que se redactaron; no deben reutilizarse como bloqueos o prioridades actuales. Las decisiones de producto se gobiernan por Product Truth y el Decision Register.
 
@@ -24,6 +24,7 @@
 - Preparada la secuencia conceptual E2E-02 con una fuente TouatGaz real normalizada (Unit 303) y un destino didáctico sintético. Se documenta una devolución justificada porque la frecuencia del origen sigue sin extracción/validación fiable; no se crea una adopción ni se finge el camino feliz pendiente de MSL-G03. El mapa y el paquete de caso mantienen separada la evidencia fuente de los datos sintéticos.
 - Preparada la secuencia conceptual E2E-03 de cinco pasos para la rama TIME: previsión → release → MaintenanceOccurrence → WorkOrder idempotente → MaintenanceDueEvent. El caso es sintético y explica el contrato TRG-G01; no acredita flows ejecutados ni política local aprobada. Las variantes METER y CONDITION siguen pendientes de validar sus fuentes e integración.
 - Preparada la secuencia conceptual E2E-04 de cinco pasos como variante sintética del P-101 con hallazgo preventivo y WO correctiva separada. WM-G05 respalda el registro, el vínculo de seguimiento, la separación de scope y el cierre técnico. Diagnóstico, prioridad, autorización, roles y workflow local siguen abiertos; la variante no modifica el paquete original E2E-01.
+- Preparada la secuencia conceptual E2E-05 para reunir feedback sintético de WO-2041 y revisar su suficiencia. La interacción propuesta mantiene DEMO-REVIEW-P101-001 en OPEN y el plan sin cambios; no declara eficacia ni inventa baseline, tendencia, umbral o criterio. Se actualizó el índice del dossier y el storyboard; los gates técnicos siguen sin cambio.
 - El espacio documental se denomina `09-dossiers/cmms/`; la corrección de nombre no altera los gates técnicos ni funcionales.
 - Los gates técnicos y funcionales existentes no cambian con esta preparación documental.
 
