@@ -22,7 +22,7 @@ La existencia de un documento, mockup o prototipo no acredita por sí sola el co
 
 ## Paquete de contenidos
 
-El [guion editorial provisional](narrative/storyboard-v0.1.md) organiza la historia para los recorridos E2E-01 a E2E-05 y deja pendientes la audiencia y la decisión formal. Ya está redactado el [borrador narrativo del dossier CMMS 2.0](narrative/dossier-cmms-2.0-borrador-v0.3.md), aún sujeto a revisión funcional y editorial.
+El [guion editorial provisional](narrative/storyboard-v0.2.md) organiza la historia para los recorridos E2E-01 a E2E-05 y deja pendientes la audiencia y la decisión formal. Ya está redactado el [borrador narrativo del dossier CMMS 2.0](narrative/dossier-cmms-2.0-borrador-v0.3.md), aún sujeto a revisión funcional y editorial.
 
 ### Cuerpo principal
 
@@ -40,7 +40,7 @@ El [guion editorial provisional](narrative/storyboard-v0.1.md) organiza la histo
 - **A. Bloques y funcionalidades:** catálogo compacto con capacidad, usuario, entradas, salida, madurez y fuente.
 - **B. Diagramas:** contexto y límites del sistema; arquitectura funcional; secuencias de los recorridos decisivos.
 - **C. Pantallas:** fichas visuales de la demo existente y del prototipo; sección separada para conceptos futuros.
-- **D. Evidencia y trazabilidad:** afirmación → fuente/captura → estado → pantalla/capacidad → validación pendiente. La [matriz de afirmaciones y evidencias](evidence/matriz-afirmaciones-y-evidencias-v0.1.md) fija qué puede sostenerse y con qué límite. La [propuesta de validación funcional](evidence/propuesta-validacion-funcional-v0.1.md) define recorridos y gates documentales antes del ensamblado.
+- **D. Evidencia y trazabilidad:** afirmación → fuente/captura → estado → pantalla/capacidad → validación pendiente. La [matriz de afirmaciones y evidencias](evidence/matriz-afirmaciones-y-evidencias-v0.2.md) fija qué puede sostenerse y con qué límite. La [propuesta de validación funcional](evidence/propuesta-validacion-funcional-v0.2.md) define recorridos y gates documentales antes del ensamblado.
 - **E. Decisiones abiertas, glosario y referencias.**
 
 Mantener la arquitectura funcional separada de cualquier decisión de implementación. Incorporar arquitectura técnica solo si la audiencia debe decidirla y existe una propuesta respaldada.
