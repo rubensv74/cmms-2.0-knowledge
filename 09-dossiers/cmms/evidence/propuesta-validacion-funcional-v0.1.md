@@ -14,9 +14,9 @@ La propuesta inmediata es validar el **modelo funcional y la evidencia del dossi
 
 | Frente | Alcance de revisión | Evidencia esperada | Límite |
 |---|---|---|---|
-| Escenarios | Prioridad y coherencia de E2E-01 y E2E-02; posición parcial/abierta de E2E-03 a E2E-05 | Registro de escenarios revisado y comentarios/resoluciones trazables | No demuestra operación de CMMS en producción |
+| Escenarios | Prioridad y coherencia de E2E-01 a E2E-04; posición abierta de E2E-05 | Registro de escenarios revisado y comentarios/resoluciones trazables | No demuestra operación de CMMS en producción |
 | Modelo funcional | Límites C00–C07, handoffs, decisiones humanas y contratos | Diagramas revisados con observaciones resueltas o pendientes explícitos | No valida arquitectura técnica ni integraciones |
-| Datos y fuentes | Continuidad del paquete sintético P-101; separación entre fuente real TouatGaz y decisiones sintéticas de E2E-02 | Trazabilidad de identificadores, procedencia, supuestos y datos sintéticos | La fuente real no valida por sí sola adopción o frecuencia |
+| Datos y fuentes | Continuidad del P-101 original y su variante sintética E2E-04; separación entre fuente normalizada TouatGaz y decisiones sintéticas de E2E-02 | Trazabilidad de identificadores, procedencia, supuestos y datos sintéticos | La fuente real no valida por sí sola adopción o frecuencia |
 | Artefactos actuales | Centro de experiencia, Prototipo 04 y flujo didáctico para el GC, cada uno en su versión y propósito | Capturas auténticas con metadatos y descripción de la interacción observada | No convierte los artefactos en aplicación CMMS productiva |
 | Experiencia objetivo | Las 13 láminas/20 marcos, sus fichas y transiciones principales | Revisión de tareas, entradas, resultados, etiquetas y consistencia con contratos | Las láminas siguen siendo conceptos; inventario es futuro |
 | Afirmaciones del dossier | Texto ejecutivo, valor, estado de madurez y límites | Cada afirmación enlazada a fuente; vacíos marcados | No autoriza cuantificar ROI, ahorros, disponibilidad o productividad |
@@ -48,13 +48,25 @@ Usar la fuente normalizada de TouatGaz para comprobar que el dossier distingue:
 
 **Control clave:** no atribuir al Job Plan TouatGaz frecuencia validada ni estado de estándar corporativo. No mezclarlo con el caso P-101.
 
-### V-03 — Lectura de demo y prototipo
+### V-03 — Materialización temporal idempotente (E2E-03)
+
+Usar la secuencia TIME sintética para verificar la diferencia entre ForecastOccurrence y MaintenanceOccurrence; que la liberación a ReleaseAt conserva una única ocurrencia; que un reintento devuelve los mismos registros sin duplicar la WorkOrder; y que MaintenanceDueEvent se registra en DueAt sin crear otra orden.
+
+**Control clave:** son datos y estados sintéticos. Esta revisión documental no acredita ejecución de flows ni cubre METER/CONDITION.
+
+### V-04 — Hallazgo y seguimiento correctivo (E2E-04)
+
+Usar la variante narrativa de P-101 para revisar que la observación queda vinculada a la preventiva; que la decisión de seguimiento es humana y explícita; que la correctiva conserva un alcance separado; y que el cierre técnico mantiene el vínculo al hallazgo. Confirmar que el P-101 original de E2E-01 permanece sin hallazgos.
+
+**Control clave:** el diagnóstico, la prioridad, la autorización, los estados de entrada y la autoridad local siguen abiertos. La secuencia no debe convertirse en una descripción de workflow aprobado.
+
+### V-05 — Lectura de demo y prototipo
 
 Recorrer las vistas indicadas en el [plan de capturas](../screens/capture-plan.md) y registrar lo que realmente puede observarse. Capturar el Centro de experiencia y el Prototipo 04 como fuentes separadas, identificando versión, etapa, acción y salida observada. Para el flujo didáctico del GC, comprobar la correspondencia de pregunta, acción, decisión, punto de control y salida con la narrativa.
 
 **Control clave:** no usar una lámina conceptual como sustituto de una captura auténtica.
 
-### V-04 — Revisión del conjunto objetivo
+### V-06 — Revisión del conjunto objetivo
 
 Revisar las 13 fichas de pantalla frente a escenario, arquitectura por bloques y contratos. Comprobar especialmente:
 
@@ -73,7 +85,7 @@ Registrar cada diferencia como corregida, decisión pendiente o propuesta descar
 | Gate | Trabajo | Condición de salida | Situación |
 |---|---|---|---|
 | G0 · Preparar revisión | Confirmar participantes funcionales y alcance de la revisión | Perfiles convocados y artefactos/versión que se revisarán identificados | Perfiles y coordinación pendientes |
-| G1 · Coherencia del escenario | Contrastar E2E-01 y E2E-02 con sus paquetes y contratos | Identificadores, orden de eventos, fuente real/sintética y decisiones coherentes; dudas registradas | Por ejecutar |
+| G1 · Coherencia del escenario | Contrastar E2E-01 a E2E-04 con sus paquetes, secuencias y contratos | Identificadores, orden de eventos, separación de variantes, fuente real/sintética e invariantes coherentes; dudas registradas | Por ejecutar |
 | G2 · Revisión funcional | Revisar arquitectura, secuencias y fichas con perfiles de ingeniería, planificación y ejecución | Observaciones incorporadas o registradas con estado y autoridad pendiente | Por ejecutar |
 | G3 · Evidencia visual | Obtener capturas genuinas de demo/prototipo y revisar exportación conceptual | Capturas trazables; pies, etiquetas, legibilidad y datos sensibles comprobados | Pendiente |
 | G4 · Preparar dossier | Redactar con trazabilidad de afirmaciones y revisión editorial | Cada afirmación tiene fuente/estado/límite; audiencia y decisión ejecutiva definidos; formato revisado | Bloqueado por decisiones y evidencia pendientes |
@@ -101,7 +113,7 @@ Por cada observación, registrar:
 Se podrá preparar una versión ensamblada para revisión cuando:
 
 - el alcance y las exclusiones no contradigan las fuentes funcionales;
-- E2E-01 y E2E-02 estén revisados como historias documentales con sus límites;
+- E2E-01 a E2E-04 estén revisados como historias documentales con sus límites;
 - las imágenes de demo/prototipo sean auténticas y tengan trazabilidad, o se indique claramente que siguen pendientes;
 - las 13 láminas tengan tarea, entradas, decisión/acción, respuesta, salida, madurez y límite;
 - los conceptos futuros y estados abiertos estén identificados en página y pie;
@@ -125,6 +137,8 @@ La condición de ensamblado **no** significa aprobación funcional del producto,
 - [Registro de escenarios CMMS](../scenarios/SCENARIO_REGISTER_V1.md)
 - [Caso sintético P-101](../scenarios/cases/P101_SYNTHETIC_CASE_PACK_V1.json)
 - [Revisión sintética con evidencia de origen TouatGaz](../scenarios/cases/E2E02_TOUATGAZ_303_SYNTHETIC_REVIEW_V1.json)
+- [Variante sintética P-101 con hallazgo (E2E-04)](../scenarios/cases/E2E04_P101_SYNTHETIC_FINDING_V1.json)
+- [Mapa escenario-pantalla E2E-04](../screens/scenario-screen-map-e2e-04.md)
 - [Índice de diagramas funcionales](../diagrams/README.md)
 - [Fichas de las pantallas](../screens/fichas-pantalla-v0.1.md)
 - [Plan de capturas auténticas](../screens/capture-plan.md)
