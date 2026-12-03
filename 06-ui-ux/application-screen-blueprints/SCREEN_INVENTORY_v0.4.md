@@ -73,7 +73,7 @@ La especificación funcional v0.20 define la nueva aplicación de demostración 
 | El dossier visual presenta 33 composiciones asociadas a 31 IDs. | Páginas 09–41; APP-04 ocupa tres composiciones. | Contar superficies en el inventario y marcos en el dossier por separado. |
 | El mapa ampliado excede el perímetro de la nueva app v0.20. | v0.20 §3.1 y decisión de alcance del 24-nov. | APP-15/16 y APP-20–26 fuera de la app; APP-17–19 y APP-27–31 requieren discovery. APP-12–14 siguen siendo extensiones no aprobadas. |
 | El estándar no puede adoptarse en el estado actual. | Contratos C02/C03: no existe estándar fixture autorizado ni actividad elegible. | APP-05 y APP-06 muestran bloqueo/estado vacío; no representar éxito de adopción o envío a revisión. |
-| APP-06 anterior mostraba actividades y acción activa pese al contrato C03. | Comparación con el objetivo C03: no hay actividades elegibles. | Se conserva únicamente la versión corregida v0.2, con estado vacío y acción deshabilitada. |
+| APP-06 visual anterior mostraba actividades y acción activa pese al contrato C03; la versión v0.2 se conserva por trazabilidad y la v0.3 del lote 03 es la referencia conceptual vigente. | Comparación con el objetivo C03: no hay actividades elegibles. | La versión visual v0.2 queda como referencia histórica. La referencia vigente del lote 03 es v0.3, con el shell alineado y el estado vacío/acción deshabilitada. |
 | El material P-101 no está ratificado como fixture de la nueva app. | C00 señala conflictos entre fixture antigua y demo JS; datos sintéticos. | APP-01–03 marcan el caso como candidato, no muestran valores de ingeniería disputados y no inventan proyecto/jerarquía. |
 | Metadatos de C00 no son coherentes entre nombre y cabecera. | El archivo se denomina v0.3; su contenido indica Version 0.2. | Registrar como pendiente editorial; citar el contenido leído, no inferir que el número mayor resuelve el conflicto. |
 
@@ -109,9 +109,9 @@ La fuente funcional describe FL-01–FL-28 como etapas de razonamiento y propone
 - CMMS_C00_Target_Screen_Contract_v0.3.md (Library): contrato C00; el encabezado interno declara v0.2, pendiente de reconciliación editorial.
 - CMMS_PREMIUM_SCREEN_STANDARD_V1.md, CMMS_PAGE_HEADER_HIERARCHY_V1.md, CMMS_COMPONENT_CATALOG_V1.md y Functional Lab design-system.md/architecture.md (repositorio cmms-2.0-knowledge).
 
-## 7. Gate recomendado
+## 7. Gate recomendado — revisión 0.4
 
-Lote 01 se limita a APP-01–APP-03. Al revisar ese lote, el siguiente incremento de diseño debe ser APP-04 como workspace RCM, usando FL-01–FL-28 para cobertura y conservando el caso C01 parcial. APP-05–APP-07 se diseñan después en un lote de estándares y plan, manteniendo explícito el bloqueo actual C02/C03.
+Los lotes 01–03 cubren APP-01–APP-07 como conceptos de diseño. APP-04 conserva C01 parcial; APP-05–APP-07 exponen los bloqueos C02/C03 sin simular transferencias ni aprobación. El siguiente incremento debe decidirse tras revisar el lote 03 y cotejarlo con C04: APP-08 sigue sin ser evaluable mientras no exista un plan publicado-simulado y una política de activación. La navegación a APP-08 no debe presentarse como una capacidad operativa disponible.
 
 
 ## 8. Aclaración de datos candidatos C01 — revisión 0.3
