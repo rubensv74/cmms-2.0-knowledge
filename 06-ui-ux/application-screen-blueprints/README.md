@@ -9,17 +9,19 @@ Espacio de trabajo para consolidar el mapa de superficies de CMMS 2.0 y desarrol
 - Lote 02: APP-04 — Ingeniería de fiabilidad RCM.
 - Lote 03: APP-05 a APP-07 — Estándares y estados del PMP-02 (APP-06/07 son vistas del mismo Studio).
 - Lote 04: APP-08 a APP-11 — Triggering, programación, ejecución y cierre; mapeados a PMP-T01/SCH-01/WO-03/WO-04.
+- Cruce APP-12 a APP-31 — clasifica los candidatos frente al Screen Map V1 antes de diseñar nuevas páginas.
 - Idioma de interfaz CMMS: inglés. Documentación del dossier: español.
 - Madurez visual: conceptos; no implementados ni validados en Power Apps Studio.
 - Alcance: separa el núcleo de la aplicación sintética descrito por la especificación v0.20 de extensiones candidatas.
 
 ## Documentos
 
-- [Inventario y reconciliación v0.6](SCREEN_INVENTORY_v0.6.md)
+- [Inventario y reconciliación v0.7](SCREEN_INVENTORY_v0.6.md)
 - [Lote 01 — APP-01 a APP-03](batches/BATCH_01_C00_CASE_AND_ASSET_CONTEXT_v0.1.md)
 - [Lote 02 — APP-04 RCM](batches/BATCH_02_APP04_RCM_ENGINEERING_v0.1.md)
 - [Lote 03 — APP-05 a APP-07 Estándares y Plan](batches/BATCH_03_APP05-APP07_STANDARDS_AND_PROJECT_PLAN_v0.2.md)
 - [Lote 04 — APP-08 a APP-11 Previsión a cierre](batches/BATCH_04_APP08-APP11_TRIGGERING_TO_CLOSURE_v0.1.md)
+- [Cruce APP-12–APP-31 con Screen Map V1](APP12-31_CANONICAL_SCREEN_CROSSWALK_v0.1.md)
 
 ## Referencias visuales
 
