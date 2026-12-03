@@ -15,7 +15,7 @@ Espacio de trabajo para consolidar el mapa de superficies de CMMS 2.0 y desarrol
 
 ## Documentos
 
-- [Inventario y reconciliación v0.6](SCREEN_INVENTORY_v0.4.md)
+- [Inventario y reconciliación v0.6](SCREEN_INVENTORY_v0.6.md)
 - [Lote 01 — APP-01 a APP-03](batches/BATCH_01_C00_CASE_AND_ASSET_CONTEXT_v0.1.md)
 - [Lote 02 — APP-04 RCM](batches/BATCH_02_APP04_RCM_ENGINEERING_v0.1.md)
 - [Lote 03 — APP-05 a APP-07 Estándares y Plan](batches/BATCH_03_APP05-APP07_STANDARDS_AND_PROJECT_PLAN_v0.2.md)
