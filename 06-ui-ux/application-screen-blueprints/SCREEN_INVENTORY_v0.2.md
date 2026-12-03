@@ -1,0 +1,114 @@
+# CMMS 2.0 — Inventario de pantallas y reconciliación
+
+**Versión:** 0.2  
+**Fecha:** 3 de diciembre de 2026  
+**Estado:** baseline de diseño reconciliado; la navegación y el recuento final siguen provisionales.
+
+## 1. Resultado de la consolidación
+
+El baseline provisional enumera **31 superficies candidatas**: 11 para el núcleo de mantenimiento y 20 para dominios añadidos. El dossier visual anterior contiene **33 composiciones** para esas 31 entradas porque APP-04 se representa en tres marcos. Ni 31 superficies ni 33 composiciones equivalen automáticamente a pantallas de navegación definitivas.
+
+La especificación funcional v0.20 define la nueva aplicación de demostración con datos sintéticos y una frontera más estrecha. Excluye, para esta aplicación, permisos, inventario, costes y turnos/bitácora; las integraciones y el flujo correctivo completo tampoco tienen contrato suficiente. Por tanto, las 20 superficies añadidas son **extensiones candidatas de producto**, no compromisos de la primera aplicación.
+
+### Clasificación de madurez
+
+| Banda | Superficies | Lectura |
+|---|---|---|
+| Núcleo de demostración | APP-01–APP-11 | Candidatas para explicar el ciclo CMMS de extremo a extremo. Su disponibilidad varía: C00/C01 tienen contratos o fixtures candidatos; C02–C07 muestran bloqueos/estados vacíos en el caso actual. |
+| Gobierno de estándares | APP-12–APP-14 | Propuesta de mantenimiento y publicación del estándar maestro. La ruta de adopción APP-05 pertenece al núcleo, pero no existe fixture estándar autorizado en el caso actual. |
+| Permisos | APP-15–APP-16 | Fuera de la aplicación definida por v0.20; roles y autoridad requieren acuerdo. |
+| Integraciones | APP-17–APP-19 | Extensión de discovery; sistemas, protocolos, maestros, seguridad y recuperación no están decididos. |
+| Inventario | APP-20–APP-23 | Fuera de la aplicación definida por v0.20. No se debe simular reserva/movimiento como capacidad actual. |
+| Costes | APP-24–APP-26 | Fuera de la aplicación definida por v0.20. No usar tarifas o cálculos como reglas aprobadas. |
+| Correctivo ampliado | APP-27–APP-31 | El núcleo solo respalda una rama trazable desde hallazgos preventivos; el proceso correctivo completo necesita discovery. |
+
+## 2. Inventario de superficies
+
+### Núcleo de mantenimiento
+
+| ID | Superficie candidata | Tarea / resultado | Capacidad y evidencia |
+|---|---|---|---|
+| APP-01 | Inicio y selección de caso | Abrir, continuar o reiniciar el escenario sintético; fija el contexto de sesión. | C00; APP-01 propuesto. Estado y progreso solo en memoria de sesión. |
+| APP-02 | Explorador de activos | Buscar/filtrar y seleccionar un activo del caso. | C00; fixture actual contiene un único registro candidato P-101. |
+| APP-03 | Ficha y contexto del activo | Revisar identidad, contexto disponible, procedencia y rutas siguientes. | C00; campos ausentes y jerarquía no suministrada no se infieren. |
+| APP-04 | Ingeniería RCM | Comprender y registrar funciones, fallos, efectos, riesgo y decisiones del árbol. | C01 parcial; la secuencia funcional FL-01–FL-28 no se convierte automáticamente en pasos UI ni en una sola página. |
+| APP-05 | Biblioteca y adopción de estándares | Buscar una fuente versionada y decidir si se usa en el proyecto. | C02; adopción bloqueada en el fixture actual porque no existe estándar autorizado. |
+| APP-06 | Constructor del Plan del Proyecto | Revisar actividades elegibles, aplicabilidad, fuentes y excepciones. | C03; estado vacío actual. Sin actividades elegibles ni envío a revisión. |
+| APP-07 | Revisión y publicación del Plan | Revisar completitud, observaciones y versión publicable. | C03/C04; no hay borrador coherente en el escenario actual. |
+| APP-08 | Previsión y trabajo debido | Distinguir previsión, vencimiento, liberación y orden. | C04; no evaluable sin plan publicado-simulado y política. |
+| APP-09 | Preparación y programación | Revisar paquete, readiness y propuesta de ventana. | C05; no evaluable sin orden y calendario de escenario. Compartida por preventivo/correctivo si se valida. |
+| APP-10 | Ejecución y feedback | Registrar actuals, resultados y hallazgos. | C06; no hay WO ni actuals conectados. |
+| APP-11 | Cierre técnico y eficacia | Revisar cierre y evidencia de eficacia. | C07; no evaluable sin ejecución trazable. |
+
+### Extensiones candidatas
+
+| ID | Superficie candidata | Tarea / resultado | Estado de alcance |
+|---|---|---|---|
+| APP-12 | Editor del estándar corporativo | Crear/editar borrador de estándar y registrar cambios. | Propuesta; autoridad y reglas editoriales pendientes. |
+| APP-13 | Versiones e historial del estándar | Consultar versiones, diferencias e impacto en adopciones. | Propuesta; requiere contrato de versionado y vigencia. |
+| APP-14 | Revisión y publicación del estándar | Revisar, devolver, aprobar/publicar o retirar/sustituir. | Propuesta; roles y ciclo de aprobación no acordados. |
+| APP-15 | Matriz de roles y permisos | Consultar/configurar acciones por rol y ámbito. | Fuera de v0.20; necesita decisión de negocio y seguridad. |
+| APP-16 | Asignación de usuarios y grupos | Asignar identidades a roles y ámbitos. | Fuera de v0.20; identidad corporativa y autoridad pendientes. |
+| APP-17 | Registro y estado de integraciones | Consultar conexiones lógicas, propósito y última actividad. | Extensión de discovery; sin sistema externo seleccionado. |
+| APP-18 | Configuración y mapeo | Definir dirección y correspondencia de datos. | Extensión de discovery; protocolo y modelo maestro pendientes. |
+| APP-19 | Monitor de sincronizaciones | Revisar ejecuciones, errores y recuperación controlada. | Extensión de discovery; idempotencia y límites de reintento por definir. |
+| APP-20 | Catálogo de materiales | Buscar materiales, unidades y atributos mínimos. | Fuera de v0.20; requiere modelo de inventario. |
+| APP-21 | Existencias por ubicación | Revisar saldos total, disponible y reservado. | Fuera de v0.20; almacenes y políticas pendientes. |
+| APP-22 | Disponibilidad y reservas | Vincular y reservar material para una orden. | Fuera de v0.20; regla de bloqueo/advertencia sin aprobar. |
+| APP-23 | Movimientos de inventario | Registrar recepción, emisión, devolución o ajuste. | Fuera de v0.20; integridad y permisos pendientes. |
+| APP-24 | Parámetros/códigos de coste | Consultar unidades, categorías y tarifas sintéticas. | Fuera de v0.20; no establecer valores corporativos. |
+| APP-25 | Captura y revisión de costes | Registrar estimados y reales por orden. | Fuera de v0.20; no hay contrato contable. |
+| APP-26 | Análisis de costes | Comparar estimado/real con trazabilidad. | Fuera de v0.20; moneda, valoración y agregación pendientes. |
+| APP-27 | Entrada y bandeja correctiva | Registrar solicitud/hallazgo y conservar origen. | Extensión; discovery correctivo pendiente. |
+| APP-28 | Triaje y priorización correctiva | Revisar completitud, clasificar y decidir prioridad humana. | Extensión; taxonomía y autoridades pendientes. |
+| APP-29 | Evaluación, diagnóstico y alcance | Documentar síntomas, evidencia, diagnóstico y alcance. | Extensión; proceso y datos requeridos pendientes. |
+| APP-30 | Conversión y autorización de orden correctiva | Convertir solicitud en orden con referencias y control de autorización. | Extensión; estados, permisos y flujo no acordados. |
+| APP-31 | Revisión correctiva y seguimiento | Revisar reparación, causa y seguimiento. | Extensión; eficacia y criterios de cierre requieren definición. |
+
+## 3. Reconciliación de fuentes
+
+| Hallazgo | Evidencia | Tratamiento en este inventario |
+|---|---|---|
+| El número 31 es una propuesta de superficies, no una IA final. | Mapa provisional v0.1 aclara que el recuento debe contrastarse con tareas. | Mantener IDs estables para trazar el trabajo; no fijar menú final ni contar modales como pantallas. |
+| El dossier visual presenta 33 composiciones asociadas a 31 IDs. | Páginas 09–41; APP-04 ocupa tres composiciones. | Contar superficies en el inventario y marcos en el dossier por separado. |
+| El mapa ampliado excede el perímetro de la nueva app v0.20. | v0.20 §3.1 y decisión de alcance del 24-nov. | APP-15/16 y APP-20–26 fuera de la app; APP-17–19 y APP-27–31 requieren discovery. APP-12–14 siguen siendo extensiones no aprobadas. |
+| El estándar no puede adoptarse en el estado actual. | Contratos C02/C03: no existe estándar fixture autorizado ni actividad elegible. | APP-05 y APP-06 muestran bloqueo/estado vacío; no representar éxito de adopción o envío a revisión. |
+| APP-06 anterior mostraba actividades y acción activa pese al contrato C03. | Comparación con el objetivo C03: no hay actividades elegibles. | Se conserva únicamente la versión corregida v0.2, con estado vacío y acción deshabilitada. |
+| El material P-101 no está ratificado como fixture de la nueva app. | C00 señala conflictos entre fixture antigua y demo JS; datos sintéticos. | APP-01–03 marcan el caso como candidato, no muestran valores de ingeniería disputados y no inventan proyecto/jerarquía. |
+| Metadatos de C00 no son coherentes entre nombre y cabecera. | El archivo se denomina v0.3; su contenido indica Version 0.2. | Registrar como pendiente editorial; citar el contenido leído, no inferir que el número mayor resuelve el conflicto. |
+
+## 4. Ruta RCM y agrupación
+
+La fuente funcional describe FL-01–FL-28 como etapas de razonamiento y propone nueve workspaces. Esta relación es un **mapa de cobertura para diseñar**, no una aprobación de correspondencia uno-a-uno entre etapa y pantalla.
+
+| Grupo de etapas | Cobertura candidata | Nota |
+|---|---|---|
+| FL-01–FL-03: contexto, límites y preparación de datos | APP-02/APP-03 y entrada APP-04 | Contexto de activo; mostrar solo datos disponibles. |
+| FL-04–FL-06: funciones, fallos y modos | APP-04 | Ingeniería funcional; separar conceptos y evidencia. |
+| FL-07–FL-11: efectos, consecuencias y riesgo | APP-04 | Riesgo configurable; no inventar matriz ni scoring. |
+| FL-12–FL-16: lógica de decisión RCM | APP-04 | Representar preguntas, respuesta, evidencia, branch, factibilidad/efectividad y confirmación humana. |
+| FL-17–FL-22: comparación aplicable, actividad, intervalo, recursos y alcance del plan | APP-04/APP-06 | C01 parcial; actividades de C03 no elegibles en fixture actual. |
+| FL-23–FL-26: trazabilidad, calidad, revisión y aprobación | APP-06/APP-07 | No hay plan actual listo para revisión. |
+| FL-27–FL-28: ejecución, eficacia y mejora continua | APP-11 | No evaluable sin plan y actuals trazables. |
+
+## 5. Reglas de diseño del siguiente lote
+
+- Aplicar CMMS Premium Screen Standard V1, CMMS Page Header Hierarchy V1 y CMMS Component Catalog V1.
+- Mantener shell compartido, pero elegir arquetipo por tarea. No forzar un dashboard o plantilla única.
+- Orden estructural: navegación → identidad de página → tira de contexto → resumen/gate opcional → workspace.
+- La geometría/tokenización definitiva queda TO_VALIDATE hasta el gate de Power Apps Studio.
+- Las pantallas visuales son conceptos. No declarar VISUAL_APPROVED ni VALIDATED_CMMS.
+- Antes de diseñar cada superficie, registrar usuario/tarea, criterio de éxito, arquetipo, componentes compartidos candidatos, datos disponibles, estados, acción humana y siguiente transición.
+- Aplicar decisiones por permiso solo cuando exista una matriz autorizada; mientras tanto, marcar permisos productivos como NOT_DEFINED. Los conceptos pueden mostrar solo el rol genérico de participante de revisión funcional.
+
+## 6. Fuentes base
+
+- CMMS_MAPA_ESCENARIOS_PANTALLAS_BASELINE_PROVISIONAL_v0.1.md (Library, 3-dic-2026): mapa 31 y escenarios E2E.
+- CMMS_NEW_APPLICATION_FUNCTIONAL_SPEC_DRAFT_v0.20.md (Library; fecha 25-nov-2026): perímetro de aplicación, capacidades C00–C07 y límites.
+- CMMS_Interaction_Dossier_v0.2.docx (Library, 2-dic-2026): pantallas APP-01–APP-11, overlays, estados y transiciones propuestas.
+- CMMS_C00_Target_Screen_Contract_v0.3.md (Library): contrato C00; el encabezado interno declara v0.2, pendiente de reconciliación editorial.
+- CMMS_PREMIUM_SCREEN_STANDARD_V1.md, CMMS_PAGE_HEADER_HIERARCHY_V1.md, CMMS_COMPONENT_CATALOG_V1.md y Functional Lab design-system.md/architecture.md (repositorio cmms-2.0-knowledge).
+
+## 7. Gate recomendado
+
+Lote 01 se limita a APP-01–APP-03. Al revisar ese lote, el siguiente incremento de diseño debe ser APP-04 como workspace RCM, usando FL-01–FL-28 para cobertura y conservando el caso C01 parcial. APP-05–APP-07 se diseñan después en un lote de estándares y plan, manteniendo explícito el bloqueo actual C02/C03.
