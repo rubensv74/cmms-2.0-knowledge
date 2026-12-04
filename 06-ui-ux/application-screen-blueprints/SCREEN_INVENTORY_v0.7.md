@@ -109,7 +109,7 @@ La fuente funcional describe FL-01–FL-28 como etapas de razonamiento y propone
 - CMMS_C00_Target_Screen_Contract_v0.3.md (Library): contrato C00; el encabezado interno declara v0.2, pendiente de reconciliación editorial.
 - CMMS_PREMIUM_SCREEN_STANDARD_V1.md, CMMS_PAGE_HEADER_HIERARCHY_V1.md, CMMS_COMPONENT_CATALOG_V1.md y Functional Lab design-system.md/architecture.md (repositorio cmms-2.0-knowledge).
 
-## 7. Gate recomendado — revisión 0.6
+## 7. Gate recomendado — revisión 0.7
 
 Los lotes 01–04 cubren APP-01–APP-11 como conceptos, con APP-06/07 internos al mismo PMP-02 y APP-08 como PMP-T01 interno. APP-08–APP-11 usan exclusivamente E2E-01 sintético. C04–C07 tienen contratos, pero esta historia no es runtime. El cruce restante se documenta en [APP-12–APP-31 / Screen Map](APP12-31_CANONICAL_SCREEN_CROSSWALK_v0.1.md). Mantener provisional el recuento final hasta aprobar tareas, destinos y alcance.
 
