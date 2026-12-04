@@ -1,6 +1,6 @@
 # CMMS 2.0 — Mapa de cobertura del dossier de pantallas
 
-**Versión:** 1.3 · **Estado:** Lotes 01 y 02 publicados en PDF gerencial; las experiencias y sus interacciones siguen siendo propuestas conceptuales pendientes de validación funcional.  
+**Versión:** 1.4 · **Estado:** Lote 01, edición 1.2, publicado en formato vertical primero. Lote 02, edición 1.0, sigue publicado en apaisado y requiere remaquetación según el estándar actualizado. Las experiencias siguen siendo propuestas conceptuales pendientes de validación funcional.  
 **Estándar:** [Dossier premium por pantalla](PREMIUM_SCREEN_DOSSIER_STANDARD_V1.md)  
 **Fuente canónica:** [Screen Map V1](../../07-it-handoff/05-ui/screen-map.md)  
 **Regla de conteo:** experiencias canónicas, no IDs APP heredados, marcos, pestañas, modales ni pasos.
@@ -15,8 +15,8 @@ La biblioteca IAP/CMMS no está completamente validada en Studio. Sidebar, conte
 
 | Lote | Experiencias | Estado |
 |---|---|---|
-| 01 | OPS-01, AS-01, AS-02 | PDF gerencial de 15 páginas, edición 1.1, revisado visualmente. Cada experiencia incluye plano visual con llamadas numeradas, problema que resuelve, capacidades narradas, explicación de zonas y datos, recorrido didáctico P-101 e interacciones. Propuesta conceptual; no validada en Power Apps Studio. [Abrir PDF](batches/CMMS_2.0_Dossier_Gerencia_Lote_01_v1.1.pdf) |
-| 02 | AS-03, AS-04, MSL-01 | PDF gerencial de 15 páginas, edición 1.0, revisado visualmente; incluye formulario de activo, catálogo gobernado de tipos y búsqueda de estándares con recorridos P-101 condicionados. Se hace visible la ruta de entrada aún por definir en AS-03 y se mantiene separada la consulta de estándares de su adopción en un plan. Propuesta conceptual; no validada en Power Apps Studio. [Abrir PDF](batches/CMMS_2.0_Dossier_Gerencia_Lote_02_v1.0.pdf) |
+| 01 | OPS-01, AS-01, AS-02 | PDF gerencial de 15 páginas, edición 1.2, revisado visualmente. Publicación vertical primero: las páginas editoriales son verticales y los tres planos completos de interfaz se mantienen en apaisado para conservar legibilidad. Incluye problema, narrativa, explicación de datos, recorrido P-101 e interacciones. Propuesta conceptual; no validada en Power Apps Studio. [Abrir PDF](batches/CMMS_2.0_Dossier_Gerencia_Lote_01_v1.2.pdf) |
+| 02 | AS-03, AS-04, MSL-01 | PDF gerencial de 15 páginas, edición 1.0. Primera publicación apaisada; requiere remaquetación en formato vertical primero según el estándar actualizado. Propuesta conceptual; no validada en Power Apps Studio. [Consultar edición vigente](batches/CMMS_2.0_Dossier_Gerencia_Lote_02_v1.0.pdf) |
 
 ## 2. Aplicación del dossier por experiencia
 

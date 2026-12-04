@@ -1,6 +1,6 @@
 # CMMS 2.0 — Estándar de dossier premium por pantalla
 
-**Versión:** 1.2  
+**Versión:** 1.3  
 **Estado:** estándar editorial activo para el dossier. No equivale a aprobación funcional ni a validación en Power Apps Studio.  
 **Ámbito:** experiencias canónicas propuestas por Screen Map V1 y vistas internas necesarias para explicar sus interacciones.  
 **Idioma:** interfaz conceptual en inglés; explicación del dossier en español.
@@ -137,3 +137,15 @@ Cada modal, panel lateral o inspector requiere disparador, propósito, contenido
 ## 12. Aplicación
 
 Aplicar este estándar al [Mapa de cobertura de dossiers](SCREEN_DOSSIER_COVERAGE_MAP_V1.md). Incluye las experiencias de Screen Map V1 y conserva APP-01–APP-31 como referencias heredadas, no como recuento final de pantallas.
+
+
+## 13. Formato editorial vertical y uso excepcional del apaisado
+
+- La orientación predeterminada de la publicación será vertical, en tamaño A4, para facilitar lectura, impresión y archivo.
+- Las páginas de propósito, capacidades, explicación de datos, recorridos, permisos e interacciones se maquetan en vertical.
+- Se permite una página apaisada únicamente cuando el contenido lo requiera de forma demostrable. En los dossiers de pantallas, el caso principal es el plano completo de una interfaz de escritorio: conservar su proporción y el tamaño de sus anotaciones evita reducir demasiado los controles y las llamadas.
+- La excepción debe limitarse a las páginas necesarias; se conserva vertical el resto de la publicación y se explica el motivo en el pie editorial.
+- No se giran tablas ni párrafos para rellenar una página horizontal. Si una tabla no cabe en vertical, se reestructura en fichas o bloques legibles antes de recurrir al apaisado.
+- La revisión final comprueba los cambios de orientación, el orden de lectura, los pies, la numeración, los marcadores y la impresión de páginas consecutivas.
+
+El Lote 01, edición 1.2, aplica este criterio: planos de interfaz en las páginas 1, 6 y 11; las otras doce páginas en vertical.
