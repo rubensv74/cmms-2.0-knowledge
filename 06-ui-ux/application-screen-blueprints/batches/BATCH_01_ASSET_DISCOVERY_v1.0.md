@@ -9,7 +9,7 @@
 
 Fuentes: Screen Map V1; CMMS Premium Screen Standard V1; CMMS Page Header Hierarchy V1; CMMS Brand Tokens; CMMS Component Catalog V1; Asset Premium Components V1; PULSE Component Catalog; AS-01/AS-02 read contracts; fixture p101-asset-detail.v1.json v1.0.0.
 
-Tokens: navy #001B2A, blue #2563EB, surface #F1F5F9, slate #64748B, green #10B981; Montserrat. Gradiente de marca reservado a usos puntuales.
+Tokens: navy #001B2A, blue #2563EB, surface #F1F5F9, slate #64748B, green #10B981; Montserrat como tipografía de diseño. El HTML declara fallback Arial cuando Montserrat no está instalada; la sustitución puede alterar saltos y alturas y debe revisarse en el render final. Gradiente de marca reservado a usos puntuales.
 
 Evidencia de biblioteca: cmp_SidebarNav figura ACTIVE en PULSE. cmp_PageHeaderPro, cmp_DataTableProV2, cmp_ActionToolbarPro y cmp_KpiCardPro están PDS_CANDIDATE. La integración CMMS requiere adaptación de contrato y QA en cada consumidor. Las piezas Asset Experience descritas más abajo son contratos/candidatos CMMS, no componentes físicamente validados.
 
@@ -74,13 +74,13 @@ El mapa propone esta finalidad, pero todavía no existe contrato del conjunto de
 ## Página 3 de 4 — Recorrido ilustrado P-101
 
 **Fixture:** p101-asset-detail.v1.json v1.0.0, sintética.  
-**Cobertura:** parcial; no existe read model de OPS-01. No se representan KPI, órdenes pendientes ni alertas.
+**Cobertura:** parcial; no existe read model de OPS-01. No se representan KPI, órdenes pendientes ni alertas. El recorrido P-101 requiere un ProjectContext de harness y una proyección de lista AS-01 separada, aún por formalizar.
 
 | Paso | Acción | Respuesta de la interfaz | Resultado |
 |---|---|---|---|
 | 1 | Entra en Operations Overview. | Ve el shell y el contexto sin proyecto seleccionado. No aparecen cifras ficticias. | El overview no afirma qué requiere atención. |
 | 2 | Selecciona “Browse assets”. | Navega a AS-01 sin transportar un projectId inexistente. | Navegación, no consulta previa. |
-| 3 | Busca P-101 en AS-01. | La lista resuelve el registro de la fixture UI con etiqueta “Synthetic fixture”. | El recorrido demostrativo comienza en AS-01. |
+| 3 | Busca P-101 en AS-01. | El harness prepara una proyección de lista separada a partir de campos permitidos de la fixture de detalle; aún debe formalizarse como fixture propia. | El recorrido es conceptual y no afirma que el JSON de detalle sea un read model de lista. |
 | 4 | Abre Asset Detail. | AS-02 conserva AssetCode y contexto sintético. | P-101 queda visible como objeto de trabajo. |
 
 Este recorrido solo enseña navegación al activo. No prueba una bandeja operativa. Para mostrar órdenes o excepciones desde OPS-01 hace falta un read model/fixture propio.
@@ -95,7 +95,7 @@ Este recorrido solo enseña navegación al activo. No prueba una bandeja operati
 | Refrescar | Solo después de definir operación de consulta. | Loading local y freshness; no borrar dato válido por error. | Sin evento de negocio; sigue en OPS-01. |
 | Ayuda | Siempre. | Drawer/modal explicativo con foco de retorno. | Sin cambios. |
 
-Permisos de negocio: PERMISSION_NOT_DEFINED. Estados READY, EMPTY, NOT_AVAILABLE, ERROR, STALE y BLOCKED son distintos. No incluir crear orden, aprobar, asignar ni cerrar desde este resumen.
+Permisos de negocio: PERMISSION_NOT_DEFINED. Estados READY, EMPTY, NOT_AVAILABLE, ERROR, STALE y BLOCKED son distintos; se dibujan solo cuando pertenecen al contrato concreto de cada pantalla. No se presupone `CONFLICT`. No incluir crear orden, aprobar, asignar ni cerrar desde este resumen.
 
 ---
 
@@ -110,7 +110,7 @@ Permisos de negocio: PERMISSION_NOT_DEFINED. Estados READY, EMPTY, NOT_AVAILABLE
 
 **Composición**
 
-1. Shell compartido y Page Header “Assets”.
+1. Shell compartido y Page Header “Assets”. El contexto global permanece sin proyecto; la zona principal muestra el estado “Select a project to view assets”, sin skeleton ni consulta pendiente. Filtros y tabla quedan inactivos hasta recibir ProjectContext válido.
 2. Hero compacto “Find equipment in your project”: diagrama abstracto de jerarquía, no fotografía ni registro.
 3. Search row “Asset code or description”.
 4. Filtros Equipment Type, Location, Lifecycle Status y Criticality.
@@ -138,7 +138,7 @@ Search V1 opera sobre AssetCode/Description. Filtros: EquipmentTypeCode, Locatio
 
 Assets List es el buscador del maestro de activos. Permite buscar por un código conocido o explorar mediante filtros. La tabla ofrece contexto suficiente para diferenciar registros sin cargar en cada fila toda su documentación o especificaciones.
 
-La capacidad es localizar activos mantenibles dentro del alcance autorizado. Las funciones son buscar, filtrar por tipo/ubicación/estado/criticidad, ordenar, avanzar entre páginas y abrir el detalle. El read model es ligero; la ficha técnica y los documentos se cargan después en AS-02.
+La capacidad es localizar activos mantenibles dentro del alcance autorizado. Las funciones son buscar, filtrar por tipo/ubicación/estado/criticidad, usar la ordenación predeterminada AssetCode ASC y abrir el detalle. La ordenación por otras columnas queda TO_VALIDATE hasta que el contrato enumere claves y direcciones permitidas. El read model es ligero; la ficha técnica y los documentos se cargan después en AS-02.
 
 El contrato de lectura está aceptado, pero la fuente física está diferida. El Functional Lab puede usar fixtures controladas. Por eso el diseño define semántica y columnas, no tablas de almacenamiento ni rendimiento real. El scope y permisos deben aplicarse en el adapter/backend; el filtro visual no es una frontera de seguridad.
 
@@ -148,15 +148,14 @@ Según este contrato, la pantalla es read-only. No crea ni edita activos ni órd
 
 ## Página 3 de 4 — Recorrido ilustrado P-101
 
-**Fixture:** p101-asset-detail.v1.json v1.0.0, SYNTHETIC_FIXTURE_ONLY.
+**Fuente de detalle:** p101-asset-detail.v1.json v1.0.0, `ASSET_DETAIL_UI_VALIDATION` / `SYNTHETIC_FIXTURE_ONLY`. Esta fixture no contiene el envelope de lista AS-01 ni un ProjectContext. Para representar el recorrido completo, el harness aporta un contexto de proyecto sintético explícito (`DEMO-PROJECT-P101`) y una proyección AS-01 separada, derivada solo de los campos de identidad permitidos en `asset`. Esa proyección se debe formalizar como fixture de lista antes de considerar ejecutable la prueba; no se atribuye al JSON de detalle.
 
 | Paso | Acción | Respuesta | Resultado |
 |---|---|---|---|
-| 1 | Abre Assets con el scope demostrativo de la fixture. | Carga el read model ligero y muestra “Synthetic fixture”. | Se distingue del maestro productivo. |
-| 2 | Escribe P-101. | La búsqueda compara código y descripción. | Se conserva el registro coincidente. |
-| 3 | Revisa la fila. | Lee código, descripción, tipo y los campos de contexto disponibles. | Reconoce la bomba del ejemplo. |
-| 4 | Selecciona la fila. | Inspector read-only solo si pasa adaptación; alternativa mínima es abrir ficha. | La identidad de selección es AssetCode. |
-| 5 | Pulsa “Open asset”. | Navega a AS-02 con AssetCode P-101, nunca con el índice de fila. | La ficha carga por clave estable. |
+| 1 | En el harness, activa el contexto sintético `DEMO-PROJECT-P101`. | El shell etiqueta el scope como demo; el contexto procede del harness, no del JSON de detalle. | La consulta queda acotada explícitamente. |
+| 2 | Abre Assets. | El adapter de demo consulta una proyección AS-01 separada; la fuente actual disponible solo es una fixture de detalle. | El dossier no presenta una lista como si ya existiera. |
+| 3 | Busca P-101 en la proyección. | La fila de ejemplo usa código, descripción, tipo, ubicación, criticidad y estado tomados del nodo `asset`; muestra “Synthetic fixture”. | La procedencia sintética permanece visible. |
+| 4 | Abre “Open asset”. | Navega a AS-02 con `AssetCode=P-101`, no con índice de fila. | La ficha consulta la fixture de detalle por clave estable. |
 
 En producción se requiere ProjectContext. La ubicación demostrativa no prueba un projectId corporativo ni una regla real de criticidad.
 
@@ -167,12 +166,12 @@ En producción se requiere ProjectContext. La ubicación demostrativa no prueba 
 | Project Context | ProjectContext requerido por contrato. Sin proyecto no se dispara consulta dependiente. | Mostrar contexto requerido; permanece en AS-01. |
 | Search | SearchText opcional; al menos AssetCode/Description. | Cambiar criterio reinicia continuation. Distinguir vacío, unavailable y error. |
 | Filters | Equipment Type, Location, Lifecycle Status, Criticality. | Mostrar filtros activos; no limpiar búsqueda silenciosamente. |
-| Sort | AssetCode ASC por defecto; sort adicional sujeto a contrato. | Indicador accesible de columna y dirección. |
+| Sort | AssetCode ASC por defecto. No hay otras claves/direcciones confirmadas. | Indicador solo para el orden activo; otras columnas no se ofrecen como ordenables hasta ampliar contrato. |
 | Continuation | Usar token solo si la fuente lo devuelve. | Loading localizado; prevenir solicitudes duplicadas pendientes. |
 | Select/Open | AssetCode válido del resultado. | Si queda stale, pedir recarga; no abrir registro por índice. |
 | Return | Navegación atrás. | Restaurar search, filtros, orden, page y selección si el host puede. |
 
-La seguridad limita scope en el adapter. No hay escrituras. Lectura stale/conflict se representa por estado. El grid necesita teclado, foco, selección no solo por color y headers accesibles. Error no equivale a lista vacía; retry conserva los mismos criterios.
+La seguridad limita scope en el adapter. No hay escrituras. Solo se representan los estados definidos en el contrato de lectura. `CONFLICT` no está en su vocabulario y queda TO_VALIDATE; no se muestra como estado implementado. El grid necesita teclado, foco, selección no solo por color y headers accesibles. Error no equivale a lista vacía; retry conserva los mismos criterios.
 
 ---
 
@@ -208,7 +207,7 @@ La seguridad limita scope en el adapter. No hay escrituras. Lectura stale/confli
 | cmp_CMMS_TechnicalValue_RC0 | CMMS TO_VALIDATE | Value + unit + availability/provenance; unavailable nunca es 0. |
 | cmp_CMMS_TechnicalSpecificationGrid_RC0 | CMMS TO_VALIDATE | Orden/agrupación; no calcula ni convierte unidades. |
 | cmp_CMMS_EngineeringContextPanel_RC0 | CMMS TO_VALIDATE | Referencias existentes; no almacena archivos binarios. |
-| cmp_CMMS_ProvenanceBadge_RC0 | CMMS TO_VALIDATE | Junto al dato; elevar stale/conflict/override. |
+| cmp_CMMS_ProvenanceBadge_RC0 | CMMS TO_VALIDATE | Junto al dato; marcar STALE según contrato. CONFLICT y OVERRIDE solo se contemplan si se incorporan al vocabulario; TO_VALIDATE. |
 | cmp_CMMS_AssetVisualGallery_RC0 | CMMS TO_VALIDATE | Distingue ilustración, imagen de modelo y foto; sin fake 3D. |
 | cmp_CMMS_HierarchyPath_RC0 | CMMS TO_VALIDATE | FLH y ADR nunca se funden. |
 | cmp_CMMS_MaintenanceSummary_RC0 | BLOCKED_UNTIL_READ_MODEL | Sin counts/due si null o unavailable. |
