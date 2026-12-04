@@ -1,6 +1,6 @@
 # CMMS 2.0 — Estándar de dossier premium por pantalla
 
-**Versión:** 1.0  
+**Versión:** 1.1  
 **Estado:** estándar editorial activo para el dossier. No equivale a aprobación funcional ni a validación en Power Apps Studio.  
 **Ámbito:** experiencias canónicas propuestas por Screen Map V1 y vistas internas necesarias para explicar sus interacciones.  
 **Idioma:** interfaz conceptual en inglés; explicación del dossier en español.
@@ -16,13 +16,21 @@ La calidad premium procede de composición, jerarquía, densidad, tipografía, e
 | Página | Nombre | Contenido que debe resolver |
 |---|---|---|
 | 1 | Plano visual de la pantalla | Vista limpia sin datos de ejemplo. Muestra shell, navegación, jerarquía, regiones y componentes. Anota fuera de la UI qué es cada elemento, qué dato presenta, su procedencia y si es compartido o local. |
-| 2 | Propósito, capacidades y funciones | Explicación narrativa para lectores no técnicos: necesidad, usuario, información, decisiones, resultados y límites. Distingue capacidades de producto de acciones concretas. |
+| 2 | Propósito, problema, capacidades y funciones | Explicación narrativa para lectores no técnicos: necesidad, usuario, información, decisiones, resultados y límites. Incluye siempre un párrafo explícito bajo el encabezado “Qué problema resuelve esta pantalla”, seguido de propósito, capacidades y funciones. Distingue capacidades de producto de acciones concretas. |
 | 3 | Recorrido ilustrado del caso | Ejemplo con P-101 cuando exista una fixture autorizada para ese tramo. Expone estado inicial, objetivo, decisiones, pasos del usuario, respuesta de la interfaz, estado resultante y salida a la siguiente experiencia. |
 | 4 | Interacciones, reglas y transiciones | Contrato verificable de acciones: condición previa, actor/permiso, control, validación, respuesta visible, efecto en datos/estado, cancelación, error/recuperación y destino. Incluye overlays y vistas internas. |
 
 Se añade una página solo si un flujo complejo no cabe con legibilidad en la página 4. La extensión debe corresponder a una tarea o rama real, no a una cuota. Los modales informativos simples se documentan en página 4.
 
-## 3. Fidelidad del plano visual
+## 3. Edición para Dirección
+
+El dossier presentado a gerencia se publica en PDF. Su redacción explica el valor y el funcionamiento en lenguaje comprensible para responsables de operación, mantenimiento e ingeniería que no necesitan conocer la arquitectura interna. No debe mostrar etiquetas de producción, estados de catálogo, nombres internos de componentes, huecos de validación ni expresiones como “candidate”, “TO_VALIDATE”, “REFERENCE_ONLY”, “read model”, “fixture” o equivalentes. Las limitaciones relevantes se expresan como alcance de la propuesta o como información que debe confirmarse antes de una demostración.
+
+La página de propósito de cada experiencia incluye el párrafo visible “Qué problema resuelve esta pantalla”. No se da por cumplido este requisito con un propósito genérico, una lista de funciones o el título de la página: el párrafo identifica la dificultad concreta que la persona usuaria afronta y explica cómo esa experiencia la reduce.
+
+Las fichas técnicas, provenance, lifecycle, gaps de componentes y contratos detallados se conservan en las fuentes internas del repositorio. El PDF gerencial no se sustituye por HTML.
+
+## 4. Fidelidad del plano visual
 
 1. Sin ejemplo no significa sin contenido: se conservan nombres reales de controles, etiquetas y columnas; se omiten valores de ejemplo, identidad P-101 y resultados sintéticos.
 2. Las notas explicativas se distinguen con numeración/callouts y leyenda; nunca parecen textos o datos de la UI.
@@ -31,7 +39,7 @@ Se añade una página solo si un flujo complejo no cabe con legibilidad en la p�
 5. Shell compartido obligatorio según el estándar premium: sidebar, global top bar que fija proyecto/contexto y page header. El header incluye título, breadcrumb cuando aplique, subtítulo funcional y hero visual contextual solo cuando aporte orientación. Hero no reemplaza datos ni ocupa espacio operativo crítico.
 6. El contexto persistente muestra proyecto/caso/activo/orden según la experiencia. No repite datos por decoración ni infiere contexto de una selección obsoleta.
 
-## 4. Aplicación de la biblioteca IAP/CMMS
+## 5. Aplicación de la biblioteca IAP/CMMS
 
 La composición parte de la biblioteca de componentes IAP/CMMS y de componentes de referencia ya diseñados, conservando su lifecycle real. La biblioteca CMMS no está completamente validada en Studio; ningún componente se declarará implementado o validado por aparecer en el catálogo.
 
@@ -55,13 +63,13 @@ Para cada componente de página 1 registrar: nombre del catálogo; lifecycle (VA
 - No declarar VALIDATED_CMMS ni VISUAL_APPROVED antes de revisar implementación real en Studio.
 - El dossier describe layout, contenido, comportamiento y adaptabilidad, evitando requisitos atados a píxeles, fórmulas o controles exclusivos de Canvas.
 
-## 5. Narrativa de capacidades y funciones
+## 6. Narrativa de capacidades y funciones
 
 La página 2 explica con prosa breve y concreta: propósito; usuario y contexto (marcando hipótesis); objeto y momento del recorrido; capacidad empresarial; funciones observables; significado, fuente y calidad de los datos; resultado, límites y destino siguiente. El lenguaje debe entenderse sin conocer CMMS, mantenimiento ni arquitectura técnica.
 
 No enumerar controles sin explicar el trabajo que permiten. No presentar aspiraciones futuras como capacidades actuales.
 
-## 6. Carriles del ejemplo P-101
+## 7. Carriles del ejemplo P-101
 
 P-101 es un hilo narrativo, no permiso para unificar datos incompatibles.
 
@@ -74,7 +82,7 @@ P-101 es un hilo narrativo, no permiso para unificar datos incompatibles.
 
 Página 3 incluye fixture/versionado; estado inicial; objetivo; pasos numerados; acción; respuesta de interfaz; dato/estado antes y después; decisión humana; navegación siguiente y límites. Si solo consulta, dejarlo explícito.
 
-## 7. Contrato de interacción y permisos
+## 8. Contrato de interacción y permisos
 
 | Campo | Pregunta a responder |
 |---|---|
@@ -90,13 +98,13 @@ Página 3 incluye fixture/versionado; estado inicial; objetivo; pasos numerados;
 
 Un botón disabled no define seguridad. Si la matriz de permisos no está aprobada, declarar PERMISSION_NOT_DEFINED y no simular autorización. Para efectos persistentes, citar contrato funcional/dominio y cubrir concurrencia, idempotencia, auditoría y side effects cuando correspondan.
 
-## 8. Estados y overlays
+## 9. Estados y overlays
 
 Definir solo los aplicables: loading, ready, empty, not available, blocked, warning, error, stale/conflict, dirty/unsaved, read-only y success. Diferenciar EMPTY, NOT_AVAILABLE, BLOCKED y ERROR.
 
 Cada modal/drawer/inspector requiere disparador, propósito, contenido, acciones, validaciones, cierre, efecto y foco de retorno. Confirmar solo para pérdida de cambios o acciones con consecuencia.
 
-## 9. Aceptación por experiencia
+## 10. Aceptación por experiencia
 
 - Clasificación principal/secundaria/interna/inspector/futura/HOLD.
 - Propósito, actor, objeto, arquetipo, entradas, resultado y transiciones definidos.
@@ -109,6 +117,6 @@ Cada modal/drawer/inspector requiere disparador, propósito, contenido, acciones
 - Los gaps son visibles; no se ocultan con contenido ficticio.
 - La propuesta visual, definición funcional y validación técnica se declaran por separado.
 
-## 10. Aplicación
+## 11. Aplicación
 
 Aplicar este estándar al [Mapa de cobertura de dossiers](SCREEN_DOSSIER_COVERAGE_MAP_V1.md). Incluye las 21 experiencias de Screen Map V1 y conserva APP-01–APP-31 como referencias heredadas, no como recuento final de pantallas.

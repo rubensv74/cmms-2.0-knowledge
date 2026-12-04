@@ -8,7 +8,8 @@ Espacio de trabajo para consolidar el mapa de superficies de CMMS 2.0 y desarrol
 - Screen Map V1: **21 experiencias canónicas propuestas**, entre principales, secundarias, internas y futuras.
 - Estándar de dossier: cuatro páginas por experiencia (plano visual sin ejemplo, narrativa de capacidades, recorrido P-101 con fixture válida, contrato de interacción).
 - Biblioteca IAP/CMMS: uso obligatorio con provenance y lifecycle. Componentes no validados no se presentan como implementados; los gaps se registran para decisión.
-- Producción del dossier: **Lote 01 — OPS-01, AS-01 y AS-02**, 12 páginas conceptuales; revisión visual pendiente.
+- Entrega para Dirección: **Lote 01 — OPS-01, AS-01 y AS-02**, dossier PDF de 12 páginas. La revisión visual del PDF renderizado se ha realizado; el contenido sigue siendo una propuesta conceptual y no una implementación validada en Power Apps Studio.
+- El PDF es el formato de presentación. Los archivos HTML y Markdown son fuentes de trabajo internas y no sustituyen la entrega gerencial.
 - Los lotes APP-01–APP-11 previos se conservan como antecedentes y trazabilidad; se reconciliarán contra el mapa canónico al actualizar cada experiencia.
 - Cruce APP-12 a APP-31: referencias al mapa canónico, no pantallas independientes por defecto.
 - Idioma de interfaz CMMS: inglés. Documentación del dossier: español.
@@ -20,8 +21,8 @@ Espacio de trabajo para consolidar el mapa de superficies de CMMS 2.0 y desarrol
 - [Inventario y reconciliación v0.7](SCREEN_INVENTORY_v0.7.md)
 - [Estándar de dossier premium por pantalla V1](PREMIUM_SCREEN_DOSSIER_STANDARD_V1.md)
 - [Mapa de cobertura aplicado al Screen Map V1](SCREEN_DOSSIER_COVERAGE_MAP_V1.md)
-- [Lote 01 — dossier funcional y fichas de 12 páginas](batches/BATCH_01_ASSET_DISCOVERY_v1.0.md)
-- [Lote 01 — screenbook visual HTML](batches/BATCH_01_ASSET_DISCOVERY_v1.0.html)
+- [Lote 01 — dossier gerencial en PDF](batches/CMMS_2.0_Dossier_Gerencia_Lote_01_v1.0.pdf)
+- Fuentes internas de trabajo: [ficha funcional](batches/BATCH_01_ASSET_DISCOVERY_v1.0.md) · [composición visual HTML](batches/BATCH_01_ASSET_DISCOVERY_v1.0.html)
 - [Antecedente APP-01 a APP-03 — contexto C00](batches/BATCH_01_C00_CASE_AND_ASSET_CONTEXT_v0.1.md)
 - [Lote 02 previo — APP-04 RCM](batches/BATCH_02_APP04_RCM_ENGINEERING_v0.1.md)
 - [Lote 03 previo — APP-05 a APP-07 Estándares y Plan](batches/BATCH_03_APP05-APP07_STANDARDS_AND_PROJECT_PLAN_v0.2.md)

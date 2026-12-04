@@ -1,13 +1,13 @@
 # CMMS 2.0 — Mapa de cobertura del dossier de pantallas
 
-**Versión:** 1.0 · **Estado:** estructura aplicada a Screen Map V1; alcance, contratos y navegación continúan propuestos.  
+**Versión:** 1.1 · **Estado:** Lote 01 publicado en PDF gerencial; las experiencias y sus interacciones siguen siendo propuestas conceptuales pendientes de validación funcional.  
 **Estándar:** [Dossier premium por pantalla](PREMIUM_SCREEN_DOSSIER_STANDARD_V1.md)  
 **Fuente canónica:** [Screen Map V1](../../07-it-handoff/05-ui/screen-map.md)  
 **Regla de conteo:** experiencias canónicas, no IDs APP heredados, marcos, pestañas, modales ni pasos.
 
 ## 1. Resultado
 
-Screen Map V1 contiene **21 experiencias canónicas propuestas**, incluidas vistas internas y dos futuras de inventario. APP-01–APP-31 son superficies candidatas anteriores, no 31 destinos confirmados. Esta matriz aplica el dossier de cuatro páginas sin declarar aprobadas las pantallas, componentes o reglas.
+Screen Map V1 contiene **21 experiencias canónicas propuestas**, incluidas vistas internas y dos futuras de inventario. APP-01–APP-31 son superficies candidatas anteriores, no 31 destinos confirmados. Esta matriz aplica el dossier de cuatro páginas sin declarar aprobadas las pantallas, componentes o reglas. En la edición para Dirección, la página 2 de cada experiencia contiene un apartado visible y un párrafo explícito titulado “Qué problema resuelve esta pantalla”; los términos de trabajo internos se mantienen fuera del PDF.
 
 La biblioteca IAP/CMMS no está completamente validada en Studio. Sidebar, contexto y page header son candidatos de adaptación; varias piezas son TO_VALIDATE o REFERENCE_ONLY. El dossier debe mostrar esta realidad y usar composición premium sin inventar una falsa madurez.
 
@@ -15,7 +15,7 @@ La biblioteca IAP/CMMS no está completamente validada en Studio. Sidebar, conte
 
 | Lote | Experiencias | Estado |
 |---|---|---|
-| 01 | OPS-01, AS-01, AS-02 | Dossier funcional y screenbook visual de cuatro páginas por experiencia creados. Conceptos sin validación en Studio; QA visual pendiente. |
+| 01 | OPS-01, AS-01, AS-02 | PDF gerencial de 12 páginas producido y revisado visualmente. Cada experiencia incluye plano visual, problema que resuelve, capacidades narradas, recorrido didáctico P-101 e interacciones. Propuesta conceptual; no validada en Power Apps Studio. [Abrir PDF](batches/CMMS_2.0_Dossier_Gerencia_Lote_01_v1.0.pdf) |
 
 ## 2. Aplicación del dossier por experiencia
 
