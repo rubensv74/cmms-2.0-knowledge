@@ -11,6 +11,12 @@ Screen Map V1 contiene **21 experiencias canónicas propuestas**, incluidas vist
 
 La biblioteca IAP/CMMS no está completamente validada en Studio. Sidebar, contexto y page header son candidatos de adaptación; varias piezas son TO_VALIDATE o REFERENCE_ONLY. El dossier debe mostrar esta realidad y usar composición premium sin inventar una falsa madurez.
 
+### Producción por lotes
+
+| Lote | Experiencias | Estado |
+|---|---|---|
+| 01 | OPS-01, AS-01, AS-02 | Dossier funcional y screenbook visual de cuatro páginas por experiencia creados. Conceptos sin validación en Studio; QA visual pendiente. |
+
 ## 2. Aplicación del dossier por experiencia
 
 P1–P4 indican el contenido requerido por el estándar. FIXTURE_REQUIRED marca que la página 3 no se debe rellenar con datos inventados. FUTURE indica diseño conceptual, no capacidad actual.
@@ -66,6 +72,7 @@ El catálogo declara varias piezas como candidatas, referencias o TO_VALIDATE. A
 
 | Candidato, no aprobado | Consumidores probables | Motivo y contrato mínimo |
 |---|---|---|
+| Global Context Bar | Todas las experiencias | Separar proyecto/scope y utilidades globales del Page Header y del contexto de objeto; contrato de selección, estado, permisos host-owned y accesibilidad. GAP / TO_VALIDATE. |
 | Maintenance Activity Matrix | PMP-02, REL-01 handoff, MSL-02 | Comparar actividad, fuente/revisión, intervalo, aplicabilidad y decisión; filas tipadas, lectura/edición, estados, eventos y accesibilidad. |
 | Governance Gate Panel | PMP-02, WO-04, posible MSL-02 | Mostrar qué falta, por qué y quién tiene autoridad; checks, regla/fuente, actor, acción, explicación, salida y auditoría. |
 | Operational Timeline | PMP-T01, WO-02/03/04, SCH-01 | Distinguir forecast/release/due/window/actual/closure; semántica, zona horaria, origen, estado y enlace. |
