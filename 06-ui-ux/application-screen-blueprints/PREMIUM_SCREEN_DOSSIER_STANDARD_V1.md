@@ -1,6 +1,6 @@
 # CMMS 2.0 — Estándar de dossier premium por pantalla
 
-**Versión:** 1.3  
+**Versión:** 1.4  
 **Estado:** estándar editorial activo para el dossier. No equivale a aprobación funcional ni a validación en Power Apps Studio.  
 **Ámbito:** experiencias canónicas propuestas por Screen Map V1 y vistas internas necesarias para explicar sus interacciones.  
 **Idioma:** interfaz conceptual en inglés; explicación del dossier en español.
@@ -11,7 +11,7 @@ Cada experiencia tendrá un dossier legible por sí mismo que explique qué ve l
 
 La calidad premium procede de composición, jerarquía, densidad, tipografía, estados, datos, interacción y consistencia. No se consigue añadiendo tarjetas, cifras o gráficos decorativos. Cada elemento explica una tarea, dato, decisión o transición.
 
-## 2. Estructura base: cinco páginas por experiencia
+## 2. Estructura base: cinco bloques editoriales por experiencia
 
 | Página | Nombre | Contenido que debe resolver |
 |---|---|---|
@@ -21,7 +21,18 @@ La calidad premium procede de composición, jerarquía, densidad, tipografía, e
 | 4 | Ejemplo y recorrido del usuario | Caso didáctico con P-101 cuando exista información suficiente. Expone condiciones previas, estado inicial, objetivo, pasos, acción, respuesta visible, resultado y salida. Si falta una preparación necesaria, se indica antes del recorrido y no se afirma un éxito que no pueda sostenerse. |
 | 5 | Interacciones, acceso y transiciones | Contrato legible de las acciones visibles: condición previa, acceso, respuesta, cambio de estado, cancelación, error/recuperación y destino. Incluye modales, paneles y vistas internas cuando formen parte real de la experiencia. |
 
-Se añade una página solo si un flujo complejo no cabe con legibilidad. La extensión debe corresponder a una tarea o rama real, no a una cuota. No se añade contenido para llenar espacio.
+Los cinco apartados anteriores definen el contenido obligatorio, no un límite de páginas. La paginación se amplía siempre que sea necesario para mantener un tamaño de letra cómodo, explicar con claridad y evitar tablas comprimidas. La extensión debe corresponder a una tarea, zona o rama real; no se añade contenido para llenar espacio ni se reduce el tipo para forzar el encaje.
+
+### 2.1 Legibilidad y aprovechamiento de página
+
+La legibilidad tiene prioridad sobre el número de páginas. Ninguna explicación se reduce para hacerla caber en una sola página.
+
+- En páginas verticales, el cuerpo de lectura se compone preferentemente entre 10 y 11 pt. No bajará de 9 pt en texto principal; las etiquetas secundarias podrán ser menores solo si mantienen lectura clara a tamaño real.
+- En los planos apaisados, etiquetas y datos de interfaz deben poder distinguirse en una visualización normal del PDF; los callouts no cubren controles ni contenido y su correspondencia con la leyenda se comprueba individualmente.
+- La altura de cada bloque se ajusta al contenido. El espacio disponible se aprovecha ampliando texto, separación y jerarquía, no con tarjetas desproporcionadas ni con párrafos diminutos.
+- Se evita la tabla de tres columnas en páginas verticales cuando obliga a encoger la tipografía. El contenido se transforma en fichas de dos columnas, bloques de ancho completo o varias páginas.
+- Una explicación de zonas o un recorrido puede ocupar dos o más páginas si cada página conserva continuidad, numeración, referencia de pantalla y cierre editorial.
+- La revisión final se hace sobre páginas renderizadas al tamaño previsto de lectura, además de verificar extracción, numeración, cortes, solapes y continuidad entre páginas.
 
 ## 3. Edición para Dirección
 
@@ -148,4 +159,4 @@ Aplicar este estándar al [Mapa de cobertura de dossiers](SCREEN_DOSSIER_COVERAG
 - No se giran tablas ni párrafos para rellenar una página horizontal. Si una tabla no cabe en vertical, se reestructura en fichas o bloques legibles antes de recurrir al apaisado.
 - La revisión final comprueba los cambios de orientación, el orden de lectura, los pies, la numeración, los marcadores y la impresión de páginas consecutivas.
 
-El Lote 01, edición 1.2, aplica este criterio: planos de interfaz en las páginas 1, 6 y 11; las otras doce páginas en vertical.
+El Lote 01, edición 1.4, aplica este criterio: planos de interfaz en las páginas 1, 8 y 15; las otras dieciocho páginas en vertical.
