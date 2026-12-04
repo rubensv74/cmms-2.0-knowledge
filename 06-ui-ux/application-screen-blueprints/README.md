@@ -4,12 +4,15 @@ Espacio de trabajo para consolidar el mapa de superficies de CMMS 2.0 y desarrol
 
 ## Estado
 
-- Inventario: **31 superficies candidatas** según el baseline provisional; no equivale a navegación aprobada ni a 31 pantallas de aplicación confirmadas.
+- Inventario: **31 superficies candidatas heredadas**; no equivalen a 31 destinos confirmados.
+- Screen Map V1: **21 experiencias canónicas propuestas**, entre principales, secundarias, internas y futuras.
+- Estándar de dossier: cuatro páginas por experiencia (plano visual sin ejemplo, narrativa de capacidades, recorrido P-101 con fixture válida, contrato de interacción).
+- Biblioteca IAP/CMMS: uso obligatorio con provenance y lifecycle. Componentes no validados no se presentan como implementados; los gaps se registran para decisión.
 - Lote 01: APP-01 a APP-03 — Contexto del caso y del activo.
 - Lote 02: APP-04 — Ingeniería de fiabilidad RCM.
 - Lote 03: APP-05 a APP-07 — Estándares y estados del PMP-02 (APP-06/07 son vistas del mismo Studio).
 - Lote 04: APP-08 a APP-11 — Triggering, programación, ejecución y cierre; mapeados a PMP-T01/SCH-01/WO-03/WO-04.
-- Cruce APP-12 a APP-31 — clasifica los candidatos frente al Screen Map V1 antes de diseñar nuevas páginas.
+- Cruce APP-12 a APP-31: reconciliado como referencias al mapa canónico, no como pantallas independientes por defecto.
 - Idioma de interfaz CMMS: inglés. Documentación del dossier: español.
 - Madurez visual: conceptos; no implementados ni validados en Power Apps Studio.
 - Alcance: separa el núcleo de la aplicación sintética descrito por la especificación v0.20 de extensiones candidatas.
@@ -17,6 +20,8 @@ Espacio de trabajo para consolidar el mapa de superficies de CMMS 2.0 y desarrol
 ## Documentos
 
 - [Inventario y reconciliación v0.7](SCREEN_INVENTORY_v0.7.md)
+- [Estándar de dossier premium por pantalla V1](PREMIUM_SCREEN_DOSSIER_STANDARD_V1.md)
+- [Mapa de cobertura aplicado al Screen Map V1](SCREEN_DOSSIER_COVERAGE_MAP_V1.md)
 - [Lote 01 — APP-01 a APP-03](batches/BATCH_01_C00_CASE_AND_ASSET_CONTEXT_v0.1.md)
 - [Lote 02 — APP-04 RCM](batches/BATCH_02_APP04_RCM_ENGINEERING_v0.1.md)
 - [Lote 03 — APP-05 a APP-07 Estándares y Plan](batches/BATCH_03_APP05-APP07_STANDARDS_AND_PROJECT_PLAN_v0.2.md)
@@ -32,7 +37,6 @@ Espacio de trabajo para consolidar el mapa de superficies de CMMS 2.0 y desarrol
 - [APP-05 · Maintenance Standards](assets/APP-05_Maintenance_Standards_v0.2.png)
 - [APP-06 · Project Maintenance Plan Studio](assets/APP-06_Project_Plan_Empty_State_v0.4.png)
 - [APP-07 · Review readiness (PMP-02)](assets/APP-07_Project_Plan_Review_Gate_v0.2.png)
-
 - [APP-08 · Triggers & Forecast (PMP-T01)](assets/APP-08_Triggers_Forecast_v0.1.png)
 - [APP-09 · Backlog & Scheduling Board (SCH-01)](assets/APP-09_Backlog_Scheduling_v0.1.png)
 - [APP-10 · Execution feedback (WO-03)](assets/APP-10_Work_Execution_v0.1.png)
@@ -43,6 +47,7 @@ Espacio de trabajo para consolidar el mapa de superficies de CMMS 2.0 y desarrol
 - Diseñar recorridos conectados y contratos completos: tarea, entradas, acciones, estados, salidas, permisos, transiciones y dependencias.
 - Mantener la jerarquía vigente: navegación → identidad de página → contexto → resumen/gate opcional → workspace.
 - El shell compartido no obliga a usar el mismo arquetipo de workspace.
+- Usar componentes IAP/CMMS en su estado real; adaptar AssetPlan/PULSE antes de crear componentes nuevos.
 - Etiquetar datos sintéticos, propuestas y decisiones pendientes.
 - Un concepto visual no constituye evidencia de implementación, aprobación funcional ni validación de Studio.
 - Registrar en cada lote qué se conserva, qué se propone y qué requiere decisión antes de persistencia.
