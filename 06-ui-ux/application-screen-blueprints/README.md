@@ -8,11 +8,9 @@ Espacio de trabajo para consolidar el mapa de superficies de CMMS 2.0 y desarrol
 - Screen Map V1: **21 experiencias canónicas propuestas**, entre principales, secundarias, internas y futuras.
 - Estándar de dossier: cuatro páginas por experiencia (plano visual sin ejemplo, narrativa de capacidades, recorrido P-101 con fixture válida, contrato de interacción).
 - Biblioteca IAP/CMMS: uso obligatorio con provenance y lifecycle. Componentes no validados no se presentan como implementados; los gaps se registran para decisión.
-- Lote 01: APP-01 a APP-03 — Contexto del caso y del activo.
-- Lote 02: APP-04 — Ingeniería de fiabilidad RCM.
-- Lote 03: APP-05 a APP-07 — Estándares y estados del PMP-02 (APP-06/07 son vistas del mismo Studio).
-- Lote 04: APP-08 a APP-11 — Triggering, programación, ejecución y cierre; mapeados a PMP-T01/SCH-01/WO-03/WO-04.
-- Cruce APP-12 a APP-31: reconciliado como referencias al mapa canónico, no como pantallas independientes por defecto.
+- Producción del dossier: **Lote 01 — OPS-01, AS-01 y AS-02**, 12 páginas conceptuales; revisión visual pendiente.
+- Los lotes APP-01–APP-11 previos se conservan como antecedentes y trazabilidad; se reconciliarán contra el mapa canónico al actualizar cada experiencia.
+- Cruce APP-12 a APP-31: referencias al mapa canónico, no pantallas independientes por defecto.
 - Idioma de interfaz CMMS: inglés. Documentación del dossier: español.
 - Madurez visual: conceptos; no implementados ni validados en Power Apps Studio.
 - Alcance: separa el núcleo de la aplicación sintética descrito por la especificación v0.20 de extensiones candidatas.
@@ -22,13 +20,15 @@ Espacio de trabajo para consolidar el mapa de superficies de CMMS 2.0 y desarrol
 - [Inventario y reconciliación v0.7](SCREEN_INVENTORY_v0.7.md)
 - [Estándar de dossier premium por pantalla V1](PREMIUM_SCREEN_DOSSIER_STANDARD_V1.md)
 - [Mapa de cobertura aplicado al Screen Map V1](SCREEN_DOSSIER_COVERAGE_MAP_V1.md)
-- [Lote 01 — APP-01 a APP-03](batches/BATCH_01_C00_CASE_AND_ASSET_CONTEXT_v0.1.md)
-- [Lote 02 — APP-04 RCM](batches/BATCH_02_APP04_RCM_ENGINEERING_v0.1.md)
-- [Lote 03 — APP-05 a APP-07 Estándares y Plan](batches/BATCH_03_APP05-APP07_STANDARDS_AND_PROJECT_PLAN_v0.2.md)
-- [Lote 04 — APP-08 a APP-11 Previsión a cierre](batches/BATCH_04_APP08-APP11_TRIGGERING_TO_CLOSURE_v0.1.md)
+- [Lote 01 — dossier funcional y fichas de 12 páginas](batches/BATCH_01_ASSET_DISCOVERY_v1.0.md)
+- [Lote 01 — screenbook visual HTML](batches/BATCH_01_ASSET_DISCOVERY_v1.0.html)
+- [Antecedente APP-01 a APP-03 — contexto C00](batches/BATCH_01_C00_CASE_AND_ASSET_CONTEXT_v0.1.md)
+- [Lote 02 previo — APP-04 RCM](batches/BATCH_02_APP04_RCM_ENGINEERING_v0.1.md)
+- [Lote 03 previo — APP-05 a APP-07 Estándares y Plan](batches/BATCH_03_APP05-APP07_STANDARDS_AND_PROJECT_PLAN_v0.2.md)
+- [Lote 04 previo — APP-08 a APP-11 Previsión a cierre](batches/BATCH_04_APP08-APP11_TRIGGERING_TO_CLOSURE_v0.1.md)
 - [Cruce APP-12–APP-31 con Screen Map V1](APP12-31_CANONICAL_SCREEN_CROSSWALK_v0.1.md)
 
-## Referencias visuales
+## Referencias visuales previas
 
 - [APP-01 · Inicio del caso](assets/APP-01_Case_Home_v0.2.png)
 - [APP-02 · Explorador de activos](assets/APP-02_Asset_Explorer_v0.2.png)
