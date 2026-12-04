@@ -8,7 +8,7 @@ Espacio de trabajo para consolidar el mapa de superficies de CMMS 2.0 y desarrol
 - Screen Map V1: **21 experiencias canónicas propuestas**, entre principales, secundarias, internas y futuras.
 - Estándar de dossier: cinco páginas por experiencia (plano visual anotado, propósito y problema, explicación de zonas y datos, recorrido P-101 cuando procede, e interacciones y transiciones).
 - Biblioteca IAP/CMMS: uso obligatorio con provenance y lifecycle. Componentes no validados no se presentan como implementados; los gaps se registran para decisión.
-- Entrega para Dirección: **Lote 01 — OPS-01, AS-01 y AS-02**, dossier PDF de 15 páginas (edición 1.1), con cinco páginas por experiencia. Revisado visualmente; propuesta conceptual, no implementación validada en Power Apps Studio.
+- Entrega para Dirección: **Lote 01 — OPS-01, AS-01 y AS-02**, dossier PDF de 15 páginas (edición 1.1), y **Lote 02 — AS-03, AS-04 y MSL-01**, dossier PDF de 15 páginas (edición 1.0). Ambos siguen el estándar de cinco páginas por experiencia y son propuestas conceptuales, no implementaciones validadas en Power Apps Studio.
 - El PDF es el formato de presentación. Los archivos HTML y Markdown son fuentes de trabajo internas y no sustituyen la entrega gerencial.
 - Los lotes APP-01–APP-11 previos se conservan como antecedentes y trazabilidad; se reconciliarán contra el mapa canónico al actualizar cada experiencia.
 - Cruce APP-12 a APP-31: referencias al mapa canónico, no pantallas independientes por defecto.
@@ -22,6 +22,8 @@ Espacio de trabajo para consolidar el mapa de superficies de CMMS 2.0 y desarrol
 - [Estándar de dossier premium por pantalla V1](PREMIUM_SCREEN_DOSSIER_STANDARD_V1.md)
 - [Mapa de cobertura aplicado al Screen Map V1](SCREEN_DOSSIER_COVERAGE_MAP_V1.md)
 - [Lote 01 — dossier gerencial en PDF, edición 1.1](batches/CMMS_2.0_Dossier_Gerencia_Lote_01_v1.1.pdf)
+- [Lote 02 — dossier gerencial en PDF, edición 1.0](batches/CMMS_2.0_Dossier_Gerencia_Lote_02_v1.0.pdf)
+- Fuentes internas de trabajo del lote 02: [decisiones y límites funcionales](batches/BATCH_02_ASSET_AND_STANDARDS_v1.0.md)
 - Fuentes internas de trabajo: [ficha funcional](batches/BATCH_01_ASSET_DISCOVERY_v1.0.md) · [composición visual HTML](batches/BATCH_01_ASSET_DISCOVERY_v1.0.html)
 - [Antecedente APP-01 a APP-03 — contexto C00](batches/BATCH_01_C00_CASE_AND_ASSET_CONTEXT_v0.1.md)
 - [Lote 02 previo — APP-04 RCM](batches/BATCH_02_APP04_RCM_ENGINEERING_v0.1.md)
