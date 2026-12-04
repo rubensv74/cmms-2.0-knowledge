@@ -16,6 +16,10 @@ Espacio de trabajo para consolidar el mapa de superficies de CMMS 2.0 y desarrol
 - Madurez visual: conceptos; no implementados ni validados en Power Apps Studio.
 - Alcance: separa el núcleo de la aplicación sintética descrito por la especificación v0.20 de extensiones candidatas.
 
+## Propuesta editorial pendiente de validación
+
+- [Propuesta de mejora editorial premium para validar](editorial-proposals/CMMS_Plan_Mejora_Editorial_Premium_v1.0.pdf) · [versión editable](editorial-proposals/CMMS_Plan_Mejora_Editorial_Premium_v1.0.md)
+
 ## Documentos
 
 - [Inventario y reconciliación v0.7](SCREEN_INVENTORY_v0.7.md)
