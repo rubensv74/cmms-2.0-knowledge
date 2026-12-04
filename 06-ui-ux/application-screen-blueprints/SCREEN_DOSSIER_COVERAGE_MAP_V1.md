@@ -1,13 +1,13 @@
 # CMMS 2.0 — Mapa de cobertura del dossier de pantallas
 
-**Versión:** 1.5 · **Estado:** Lote 01, edición 1.4, revisado con criterio reforzado de legibilidad y paginación flexible. Lote 02, edición 1.0, sigue publicado en apaisado y requiere remaquetación según el estándar actualizado. Las experiencias siguen siendo propuestas conceptuales pendientes de validación funcional.  
+**Versión:** 1.6 · **Estado:** Lote 01, edición 1.5, tras auditoría editorial final y correcciones de coherencia, legibilidad y correspondencia entre acciones y controles. Lote 02, edición 1.0, sigue publicado en apaisado y requiere remaquetación según el estándar actualizado. Las experiencias siguen siendo propuestas conceptuales pendientes de validación funcional.  
 **Estándar:** [Dossier premium por pantalla](PREMIUM_SCREEN_DOSSIER_STANDARD_V1.md)  
 **Fuente canónica:** [Screen Map V1](../../07-it-handoff/05-ui/screen-map.md)  
 **Regla de conteo:** experiencias canónicas, no IDs APP heredados, marcos, pestañas, modales ni pasos.
 
 ## 1. Resultado
 
-Screen Map V1 contiene **21 experiencias canónicas propuestas**, incluidas vistas internas y dos futuras de inventario. APP-01–APP-31 son superficies candidatas anteriores, no 31 destinos confirmados. Esta matriz aplica cinco bloques de contenido por experiencia, sin fijar una cuota de páginas ni declarar aprobadas las pantallas, componentes o reglas. El Lote 01 ocupa 21 páginas: tres planos de interfaz apaisados y 18 páginas editoriales verticales. Cada experiencia mantiene el problema y las capacidades, las zonas y su interpretación, el recorrido P-101 y las interacciones; las explicaciones de zonas y los recorridos se reparten en dos páginas para conservar el tamaño del texto y el hilo narrativo. Los términos de trabajo internos se mantienen fuera del PDF.
+Screen Map V1 contiene **21 experiencias canónicas propuestas**, incluidas vistas internas y dos futuras de inventario. APP-01–APP-31 son superficies candidatas anteriores, no 31 destinos confirmados. Esta matriz aplica cinco bloques de contenido por experiencia, sin fijar una cuota de páginas ni declarar aprobadas las pantallas, componentes o reglas. El Lote 01 ocupa 21 páginas: tres planos de interfaz apaisados y 18 páginas editoriales verticales. Cada experiencia mantiene el problema y las capacidades, las zonas y su interpretación, el recorrido P-101 y las interacciones; las explicaciones de zonas y los recorridos se reparten en dos páginas para conservar el tamaño del texto y el hilo narrativo. La edición 1.5 armoniza el estado neutro de las pantallas, los datos didácticos y los pasos descritos, y hace visible cuándo una búsqueda aún no está disponible. Los términos de trabajo internos se mantienen fuera del PDF.
 
 La biblioteca IAP/CMMS no está completamente validada en Studio. Sidebar, contexto y page header son candidatos de adaptación; varias piezas son TO_VALIDATE o REFERENCE_ONLY. El dossier debe mostrar esta realidad y usar composición premium sin inventar una falsa madurez.
 
@@ -15,7 +15,7 @@ La biblioteca IAP/CMMS no está completamente validada en Studio. Sidebar, conte
 
 | Lote | Experiencias | Estado |
 |---|---|---|
-| 01 | OPS-01, AS-01, AS-02 | PDF gerencial de 21 páginas, edición 1.4. Cada experiencia se distribuye en siete páginas: plano completo apaisado, propósito y capacidades, dos páginas para explicar las zonas, dos páginas para el recorrido P-101 y una página de interacciones y transiciones. Las explicaciones son verticales y priorizan lectura cómoda. Propuesta conceptual; no validada en Power Apps Studio. [Abrir PDF](batches/CMMS_2.0_Dossier_Gerencia_Lote_01_v1.4.pdf) |
+| 01 | OPS-01, AS-01, AS-02 | PDF gerencial de 21 páginas, edición 1.5. Cada experiencia se distribuye en siete páginas: plano completo apaisado, propósito y capacidades, dos páginas para explicar las zonas, dos páginas para el recorrido P-101 y una página de interacciones y transiciones. Las explicaciones son verticales y priorizan lectura cómoda. Propuesta conceptual; no validada en Power Apps Studio. [Abrir PDF](batches/CMMS_2.0_Dossier_Gerencia_Lote_01_v1.5.pdf) |
 | 02 | AS-03, AS-04, MSL-01 | PDF gerencial de 15 páginas, edición 1.0. Primera publicación apaisada; requiere remaquetación en formato vertical primero según el estándar actualizado. Propuesta conceptual; no validada en Power Apps Studio. [Consultar edición vigente](batches/CMMS_2.0_Dossier_Gerencia_Lote_02_v1.0.pdf) |
 
 ## 2. Aplicación del dossier por experiencia

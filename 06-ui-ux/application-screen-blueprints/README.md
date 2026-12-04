@@ -8,7 +8,7 @@ Espacio de trabajo para consolidar el mapa de superficies de CMMS 2.0 y desarrol
 - Screen Map V1: **21 experiencias canónicas propuestas**, entre principales, secundarias, internas y futuras.
 - Estándar de dossier: cinco bloques editoriales por experiencia, con paginación flexible. Las páginas de explicación se amplían cuando hace falta para mantener lectura cómoda; solo los planos visuales de interfaz usan apaisado.
 - Biblioteca IAP/CMMS: uso obligatorio con provenance y lifecycle. Componentes no validados no se presentan como implementados; los gaps se registran para decisión.
-- Entrega para Dirección: **Lote 01 — OPS-01, AS-01 y AS-02**, PDF de 21 páginas, edición 1.4. Incluye tres planos completos de interfaz con controles visuales plausibles para Canvas, más narrativa, explicación de zonas, recorrido didáctico e interacciones; los tres planos van en apaisado y las 18 páginas de apoyo, en vertical. La explicación de zonas y el recorrido se distribuyen en dos páginas por experiencia para mejorar la legibilidad. **Lote 02 — AS-03, AS-04 y MSL-01**, edición 1.0, requiere remaquetación vertical. Ambos son propuestas conceptuales, no implementaciones validadas en Power Apps Studio.
+- Entrega para Dirección: **Lote 01 — OPS-01, AS-01 y AS-02**, PDF de 21 páginas, edición 1.5. Incluye tres planos completos de interfaz con controles visuales plausibles para Canvas, más narrativa, explicación de zonas, recorrido didáctico e interacciones; los tres planos van en apaisado y las 18 páginas de apoyo, en vertical. La explicación de zonas y el recorrido se distribuyen en dos páginas por experiencia para mejorar la legibilidad. **Lote 02 — AS-03, AS-04 y MSL-01**, edición 1.0, requiere remaquetación vertical. Ambos son propuestas conceptuales, no implementaciones validadas en Power Apps Studio.
 - El PDF es el formato de presentación. Los archivos HTML y Markdown son fuentes de trabajo internas y no sustituyen la entrega gerencial.
 - Los lotes APP-01–APP-11 previos se conservan como antecedentes y trazabilidad; se reconciliarán contra el mapa canónico al actualizar cada experiencia.
 - Cruce APP-12 a APP-31: referencias al mapa canónico, no pantallas independientes por defecto.
@@ -25,9 +25,10 @@ Espacio de trabajo para consolidar el mapa de superficies de CMMS 2.0 y desarrol
 - [Inventario y reconciliación v0.7](SCREEN_INVENTORY_v0.7.md)
 - [Estándar de dossier premium por pantalla V1.4](PREMIUM_SCREEN_DOSSIER_STANDARD_V1.md)
 - [Mapa de cobertura aplicado al Screen Map V1.5](SCREEN_DOSSIER_COVERAGE_MAP_V1.md)
-- [Lote 01 — dossier gerencial en PDF, edición 1.4](batches/CMMS_2.0_Dossier_Gerencia_Lote_01_v1.4.pdf)
-- [Criterio editorial y control de representación aplicado al Lote 01, v1.4](batches/BATCH_01_EDITORIAL_REFORMAT_v1.4.md)
-- [Edición anterior del Lote 01, v1.3](batches/CMMS_2.0_Dossier_Gerencia_Lote_01_v1.3.pdf)
+- [Lote 01 — dossier gerencial en PDF, edición 1.5](batches/CMMS_2.0_Dossier_Gerencia_Lote_01_v1.5.pdf)
+- [Auditoría editorial final del Lote 01, edición 1.5](batches/BATCH_01_EDITORIAL_AUDIT_v1.5.md)
+- [Criterio editorial aplicado al Lote 01, edición 1.4](batches/BATCH_01_EDITORIAL_REFORMAT_v1.4.md)
+- [Edición anterior del Lote 01, v1.4](batches/CMMS_2.0_Dossier_Gerencia_Lote_01_v1.4.pdf)
 - [Lote 01 — dossier gerencial en PDF, edición 1.2](batches/CMMS_2.0_Dossier_Gerencia_Lote_01_v1.2.pdf)
 - [Criterio editorial aplicado al Lote 01](batches/BATCH_01_EDITORIAL_REFORMAT_v1.2.md)
 - [Lote 02 — dossier gerencial en PDF, edición 1.0](batches/CMMS_2.0_Dossier_Gerencia_Lote_02_v1.0.pdf)
