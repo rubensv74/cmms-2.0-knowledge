@@ -23,6 +23,16 @@ No mezclar en una misma categoría:
 
 La existencia de un documento, mockup o prototipo no acredita por sí sola el comportamiento de una demo. Para cada afirmación de madurez, identificar el artefacto revisado, su versión, fecha y evidencia. No fijar ni sugerir plataforma de implementación sin una decisión confirmada.
 
+## Nueva base narrativa — storyboard maestro v0.1
+
+Se ha preparado una candidata de diez escenas que enlaza el relato para Gerencia con la derivación de pantallas y requisitos de producto. Incluye una hoja de derivación interna y un paquete único de datos ficticios P-204. Los archivos están en revisión en la rama `docs/cmms-master-storyboard-v0-1`; no sustituyen el cuaderno visual v0.1 ni el dossier candidato v1.0, y no deben tratarse como aprobados:
+
+- [Storyboard maestro](narrative/storyboard-maestro-v0.1.md)
+- [Derivación a pantallas y producto](narrative/derivacion-storyboard-a-producto-v0.1.md)
+- [Caso didáctico sintético P-204](scenarios/cases/CMMS_DIDACTIC_P204_V0.1.json)
+
+La especificación v0.20 citada en documentación previa no pudo releerse en esta sesión; la cobertura requisito a escena queda pendiente de verificación contra esa fuente.
+
 ## Paquete de contenidos
 
 El [guion editorial provisional](narrative/storyboard-v0.2.md) organiza la historia para los recorridos E2E-01 a E2E-05 y deja pendientes la audiencia y la decisión formal. Ya está redactado el [borrador narrativo del dossier CMMS 2.0](narrative/dossier-cmms-2.0-borrador-v0.3.md), aún sujeto a revisión funcional y editorial.
