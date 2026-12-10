@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<defs><linearGradient id="brand" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1ED1A3"/><stop offset="1" stop-color="#08A879"/></linearGradient><filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#16304e" flood-opacity=".08"/></filter><clipPath id="photo"><rect x="645" y="178" width="280" height="176" rx="8"/></clipPath></defs>
+<rect x="0" y="0" width="1600" height="900" rx="0" fill="#F3F6FA" stroke="none" stroke-width="1" />
+<rect x="0" y="0" width="1600" height="62" rx="0" fill="#0B1C34" stroke="none" stroke-width="1" />
+<rect x="0" y="62" width="192" height="838" rx="0" fill="#0B1C34" stroke="none" stroke-width="1" />
+<circle cx="39" cy="31" r="16" fill="url(#brand)" stroke="none" stroke-width="1"/>
+<circle cx="39" cy="31" r="5" fill="#0B1C34" stroke="none" stroke-width="1"/>
+<line x1="39" y1="12" x2="39" y2="19" stroke="#35D5AD" stroke-width="3" />
+<line x1="39" y1="43" x2="39" y2="50" stroke="#35D5AD" stroke-width="3" />
+<line x1="20" y1="31" x2="27" y2="31" stroke="#35D5AD" stroke-width="3" />
+<line x1="51" y1="31" x2="58" y2="31" stroke="#35D5AD" stroke-width="3" />
+<line x1="26" y1="18" x2="31" y2="23" stroke="#35D5AD" stroke-width="3" />
+<line x1="47" y1="39" x2="52" y2="44" stroke="#35D5AD" stroke-width="3" />
+<line x1="26" y1="44" x2="31" y2="39" stroke="#35D5AD" stroke-width="3" />
+<line x1="47" y1="23" x2="52" y2="18" stroke="#35D5AD" stroke-width="3" />
+<text x="64" y="36" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="18" font-weight="760" fill="#FFFFFF" text-anchor="start" letter-spacing="0">PlantWise</text>
+<text x="158" y="36" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="17" font-weight="450" fill="#DBE4EF" text-anchor="start" letter-spacing="0">CMMS</text>
+<text x="205" y="24" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="22" font-weight="450" fill="#DEE8F4" text-anchor="start" letter-spacing="0">⌕</text>
+<rect x="229" y="10" width="560" height="39" rx="7" fill="#1C304B" stroke="#71839D" stroke-width="1" />
+<text x="246" y="35" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="450" fill="#D6E0ED" text-anchor="start" letter-spacing="0">Search PlantWise (assets, work orders, parts, documents...)</text>
+<rect x="748" y="17" width="30" height="23" rx="11.5" fill="#34465E" stroke="none" stroke-width="1" /><text x="763.0" y="31.22" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="8" font-weight="750" fill="#EDF4FB" text-anchor="middle" letter-spacing="0.2">⌘K</text>
+<rect x="812" y="10" width="217" height="40" rx="7" fill="#1B304C" stroke="#71839D" stroke-width="1" />
+<text x="829" y="35" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#DCE7F4" text-anchor="start" letter-spacing="0">▣</text>
+<text x="851" y="35" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="650" fill="#FFFFFF" text-anchor="start" letter-spacing="0">Demo Plant · illustrative case</text>
+<text x="1007" y="35" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#DCE7F4" text-anchor="start" letter-spacing="0">⌄</text>
+<line x1="1047" y1="9" x2="1047" y2="53" stroke="#ffffff3c" stroke-width="1" />
+<text x="1070" y="35" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="18" font-weight="500" fill="#E8EFF8" text-anchor="start" letter-spacing="0">♧</text>
+<line x1="1110" y1="9" x2="1110" y2="53" stroke="#ffffff3c" stroke-width="1" />
+<circle cx="1144" cy="31" r="18" fill="#E5F0FF" stroke="none" stroke-width="1"/>
+<text x="1144" y="35" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" font-weight="800" fill="#234062" text-anchor="middle" letter-spacing="0">JD</text>
+<text x="1173" y="27" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="start" letter-spacing="0">John Davis</text>
+<text x="1173" y="43" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="9" font-weight="500" fill="#C1CEDD" text-anchor="start" letter-spacing="0">Maintenance Manager</text>
+<text x="1568" y="35" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="500" fill="#D7E2EF" text-anchor="middle" letter-spacing="0">⌄</text>
+<text x="20" y="96" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="8" font-weight="750" fill="#8195B0" text-anchor="start" letter-spacing="1.1">WORKSPACE</text>
+<text x="27" y="141" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="17" font-weight="650" fill="#A8B9CE" text-anchor="middle" letter-spacing="0">⌂</text>
+<text x="51" y="141" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="500" fill="#CAD4E1" text-anchor="start" letter-spacing="0">Overview</text>
+<rect x="8" y="161" width="176" height="46" rx="6" fill="#183B61" stroke="none" stroke-width="1" />
+<text x="27" y="190" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="17" font-weight="650" fill="#7FEAD1" text-anchor="middle" letter-spacing="0">▧</text>
+<text x="51" y="190" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="start" letter-spacing="0">Asset Management</text>
+<rect x="8" y="161" width="3" height="46" rx="2" fill="#21CCA4" stroke="none" stroke-width="1" />
+<text x="27" y="239" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="17" font-weight="650" fill="#A8B9CE" text-anchor="middle" letter-spacing="0">⚒</text>
+<text x="51" y="239" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="500" fill="#CAD4E1" text-anchor="start" letter-spacing="0">Work Orders</text>
+<text x="27" y="288" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="17" font-weight="650" fill="#A8B9CE" text-anchor="middle" letter-spacing="0">▥</text>
+<text x="51" y="288" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="500" fill="#CAD4E1" text-anchor="start" letter-spacing="0">Reliability Engineering</text>
+<text x="27" y="337" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="17" font-weight="650" fill="#A8B9CE" text-anchor="middle" letter-spacing="0">⬡</text>
+<text x="51" y="337" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="500" fill="#CAD4E1" text-anchor="start" letter-spacing="0">Inventory</text>
+<text x="27" y="386" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="17" font-weight="650" fill="#A8B9CE" text-anchor="middle" letter-spacing="0">▤</text>
+<text x="51" y="386" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="500" fill="#CAD4E1" text-anchor="start" letter-spacing="0">Reports</text>
+<text x="27" y="435" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="17" font-weight="650" fill="#A8B9CE" text-anchor="middle" letter-spacing="0">⚙</text>
+<text x="51" y="435" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="500" fill="#CAD4E1" text-anchor="start" letter-spacing="0">Administration</text>
+<line x1="17" y1="832" x2="175" y2="832" stroke="#ffffff2c" stroke-width="1" />
+<circle cx="38" cy="861" r="15" fill="#E3EDFF" stroke="none" stroke-width="1"/>
+<text x="38" y="865" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="9" font-weight="800" fill="#294569" text-anchor="middle" letter-spacing="0">JD</text>
+<text x="62" y="858" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="start" letter-spacing="0">John Davis</text>
+<text x="62" y="875" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="8" font-weight="500" fill="#A9B8CB" text-anchor="start" letter-spacing="0">Maintenance Manager</text>
+<rect x="192" y="62" width="1408" height="102" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1" />
+<line x1="192" y1="163" x2="1600" y2="163" stroke="#D8E1EB" stroke-width="1" />
+<text x="210" y="84" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" font-weight="650" fill="#1976D2" text-anchor="start" letter-spacing="0">Asset Management   /   Asset Register</text>
+<text x="210" y="116" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="24" font-weight="760" fill="#13243D" text-anchor="start" letter-spacing="0">Physical Assets</text>
+<text x="210" y="141" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" font-weight="450" fill="#5C6E85" text-anchor="start" letter-spacing="0">One candidate result from the synthetic P-101 fixture.</text>
+<rect x="1226" y="87" width="108" height="35" rx="6" fill="#10B981" stroke="#087D62" stroke-width="1" /><text x="1237" y="110" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="start" letter-spacing="0">＋</text><text x="1250" y="110" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="start" letter-spacing="0">Add Asset</text><rect x="1340" y="87" width="104" height="35" rx="6" fill="#FFFFFF" stroke="#D8E1EB" stroke-width="1" /><text x="1351" y="110" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#13243D" text-anchor="start" letter-spacing="0"></text><text x="1392.0" y="110" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#13243D" text-anchor="middle" letter-spacing="0">Import</text><rect x="1450" y="87" width="120" height="35" rx="6" fill="#FFFFFF" stroke="#D8E1EB" stroke-width="1" /><text x="1461" y="110" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#13243D" text-anchor="start" letter-spacing="0"></text><text x="1510.0" y="110" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#13243D" text-anchor="middle" letter-spacing="0">Export</text>
+<rect x="208" y="178" width="177" height="22" rx="11.0" fill="#FFF3D7" stroke="none" stroke-width="1" /><text x="296.5" y="191.38" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="7" font-weight="750" fill="#946000" text-anchor="middle" letter-spacing="0.2">ILLUSTRATIVE DATA</text>
+<text x="398" y="194" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="8" font-weight="600" fill="#5C6E85" text-anchor="start" letter-spacing="0">NAPP-P101-SYN-001  ·  not connected to a productive master</text>
+<rect x="207" y="210" width="1362" height="49" rx="7" fill="#FFFFFF" stroke="#D8E1EB" stroke-width="1" />
+<rect x="220" y="218" width="285" height="32" rx="5" fill="#FFFFFF" stroke="#D8E1EB" stroke-width="1" />
+<text x="234" y="240" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="16" font-weight="500" fill="#5C6E85" text-anchor="start" letter-spacing="0">⌕</text>
+<text x="257" y="239" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="9" font-weight="650" fill="#13243D" text-anchor="start" letter-spacing="0">P-101</text>
+<rect x="515" y="218" width="135" height="35" rx="6" fill="#FFFFFF" stroke="#D8E1EB" stroke-width="1" /><text x="526" y="241" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#13243D" text-anchor="start" letter-spacing="0"></text><text x="582.5" y="241" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#13243D" text-anchor="middle" letter-spacing="0">Equipment type⌄</text>
+<rect x="657" y="218" width="103" height="35" rx="6" fill="#FFFFFF" stroke="#D8E1EB" stroke-width="1" /><text x="668" y="241" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#13243D" text-anchor="start" letter-spacing="0"></text><text x="708.5" y="241" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#13243D" text-anchor="middle" letter-spacing="0">Location⌄</text>
+<rect x="767" y="218" width="104" height="35" rx="6" fill="#FFFFFF" stroke="#D8E1EB" stroke-width="1" /><text x="778" y="241" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#13243D" text-anchor="start" letter-spacing="0"></text><text x="819.0" y="241" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#13243D" text-anchor="middle" letter-spacing="0">Lifecycle⌄</text>
+<rect x="878" y="218" width="112" height="35" rx="6" fill="#FFFFFF" stroke="#D8E1EB" stroke-width="1" /><text x="889" y="241" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#13243D" text-anchor="start" letter-spacing="0"></text><text x="934.0" y="241" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#13243D" text-anchor="middle" letter-spacing="0">Criticality⌄</text>
+<rect x="997" y="218" width="110" height="35" rx="6" fill="#FFFFFF" stroke="#D8E1EB" stroke-width="1" /><text x="1008" y="241" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#13243D" text-anchor="start" letter-spacing="0"></text><text x="1052.0" y="241" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#13243D" text-anchor="middle" letter-spacing="0">Clear filters</text>
+<rect x="207" y="270" width="1362" height="357" rx="8" fill="#FFFFFF" stroke="#D8E1EB" stroke-width="1" filter="url(#shadow)"/>
+<text x="226" y="296" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="750" fill="#13243D" text-anchor="start" letter-spacing="0">Asset Register</text>
+<text x="226" y="314" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="8" font-weight="450" fill="#5C6E85" text-anchor="start" letter-spacing="0">Search result · candidate case fixture</text>
+<rect x="1418" y="281" width="130" height="21" rx="10.5" fill="#EDF5FF" stroke="none" stroke-width="1" /><text x="1483.0" y="293.88" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="7" font-weight="750" fill="#1976D2" text-anchor="middle" letter-spacing="0.2">1 CANDIDATE RESULT</text>
+<rect x="208" y="328" width="1360" height="43" rx="0" fill="#F7F9FB" stroke="none" stroke-width="1" />
+<text x="229" y="355" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="7" font-weight="750" fill="#5C6E85" text-anchor="start" letter-spacing="0.4">ASSET TAG</text>
+<text x="384" y="355" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="7" font-weight="750" fill="#5C6E85" text-anchor="start" letter-spacing="0.4">DESCRIPTION</text>
+<text x="692" y="355" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="7" font-weight="750" fill="#5C6E85" text-anchor="start" letter-spacing="0.4">EQUIPMENT TYPE</text>
+<text x="940" y="355" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="7" font-weight="750" fill="#5C6E85" text-anchor="start" letter-spacing="0.4">FUNCTIONAL LOCATION</text>
+<text x="1198" y="355" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="7" font-weight="750" fill="#5C6E85" text-anchor="start" letter-spacing="0.4">CRITICALITY</text>
+<text x="1374" y="355" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="7" font-weight="750" fill="#5C6E85" text-anchor="start" letter-spacing="0.4">LIFECYCLE</text>
+<line x1="208" y1="371" x2="1568" y2="371" stroke="#D8E1EB" stroke-width="1" />
+<rect x="208" y="372" width="1360" height="77" rx="0" fill="#EAF3FF" stroke="none" stroke-width="1" />
+<rect x="208" y="372" width="3" height="77" rx="1" fill="#1976D2" stroke="none" stroke-width="1" />
+<text x="229" y="405" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" font-weight="750" fill="#1976D2" text-anchor="start" letter-spacing="0">P-101</text>
+<text x="384" y="397" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="9" font-weight="650" fill="#13243D" text-anchor="start" letter-spacing="0">Cooling water centrifugal pump</text>
+<text x="384" y="416" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="7" font-weight="500" fill="#5C6E85" text-anchor="start" letter-spacing="0">Synthetic fixture · not productive</text>
+<text x="692" y="405" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="8" font-weight="550" fill="#13243D" text-anchor="start" letter-spacing="0">Centrifugal horizontal pump</text>
+<text x="940" y="405" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="8" font-weight="550" fill="#13243D" text-anchor="start" letter-spacing="0">Demo Plant › Unit A › Cooling Water</text>
+<rect x="1198" y="387" width="81" height="20" rx="10.0" fill="#FFF3D7" stroke="none" stroke-width="1" /><text x="1238.5" y="399.38" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="7" font-weight="750" fill="#946000" text-anchor="middle" letter-spacing="0.2">NOT RATED</text>
+<rect x="1374" y="387" width="106" height="20" rx="10.0" fill="#EAF7ED" stroke="none" stroke-width="1" /><text x="1427.0" y="399.38" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="7" font-weight="750" fill="#16743A" text-anchor="middle" letter-spacing="0.2">IN OPERATION*</text>
+<line x1="208" y1="449" x2="1568" y2="449" stroke="#E6EBF1" stroke-width="1" />
+<rect x="208" y="466" width="658" height="144" rx="6" fill="#FAFCFE" stroke="#E6EBF1" stroke-width="1" />
+<text x="225" y="490" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" font-weight="750" fill="#13243D" text-anchor="start" letter-spacing="0">Selected record</text>
+<text x="225" y="515" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#13243D" text-anchor="start" letter-spacing="0">P-101 · Cooling water centrifugal pump</text>
+<text x="225" y="538" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="8" font-weight="550" fill="#5C6E85" text-anchor="start" letter-spacing="0">Functional location</text>
+<text x="225" y="557" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="9" font-weight="650" fill="#1976D2" text-anchor="start" letter-spacing="0">Demo Plant  ›  Process Unit A  ›  Cooling Water</text>
+<text x="225" y="585" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="8" font-weight="600" fill="#946000" text-anchor="start" letter-spacing="0">Technical duty values are candidate synthetic values.</text>
+<rect x="880" y="466" width="670" height="144" rx="6" fill="#FAFCFE" stroke="#E6EBF1" stroke-width="1" />
+<text x="898" y="490" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" font-weight="750" fill="#13243D" text-anchor="start" letter-spacing="0">Record availability</text>
+<text x="898" y="516" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="22" font-weight="760" fill="#1976D2" text-anchor="start" letter-spacing="0">1</text>
+<text x="926" y="515" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="9" font-weight="550" fill="#5C6E85" text-anchor="start" letter-spacing="0">candidate asset record</text>
+<line x1="898" y1="530" x2="1532" y2="530" stroke="#E6EBF1" stroke-width="1" />
+<text x="898" y="551" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="8" font-weight="550" fill="#5C6E85" text-anchor="start" letter-spacing="0">Criticality</text>
+<text x="1015" y="551" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="8" font-weight="650" fill="#946000" text-anchor="start" letter-spacing="0">Not assessed</text>
+<text x="898" y="575" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="8" font-weight="550" fill="#5C6E85" text-anchor="start" letter-spacing="0">Physical parent</text>
+<text x="1015" y="575" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="8" font-weight="650" fill="#946000" text-anchor="start" letter-spacing="0">Not defined in fixture</text>
+<rect x="1403" y="645" width="147" height="35" rx="6" fill="#10B981" stroke="#087D62" stroke-width="1" /><text x="1414" y="668" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="start" letter-spacing="0">↗</text><text x="1427" y="668" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="start" letter-spacing="0">Open Asset Details</text>
+<rect x="208" y="692" width="1360" height="113" rx="6" fill="#F7F9FB" stroke="none" stroke-width="1" />
+<text x="226" y="718" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="8" font-weight="750" fill="#5C6E85" text-anchor="start" letter-spacing="0.6">SOURCE &amp; EVIDENCE</text>
+<text x="226" y="742" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="9" font-weight="650" fill="#13243D" text-anchor="start" letter-spacing="0">This row is drawn from synthetic fixture NAPP-P101-SYN-001.</text>
+<text x="226" y="763" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="8" font-weight="500" fill="#5C6E85" text-anchor="start" letter-spacing="0">Lifecycle is a candidate status; criticality has no assessment; no productive data source is represented.</text>
+<text x="226" y="786" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="8" font-weight="600" fill="#1976D2" text-anchor="start" letter-spacing="0">Open the asset detail to inspect values and source limitations.</text>
+<text x="210" y="891" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="7" font-weight="700" fill="#73849A" text-anchor="start" letter-spacing="0.4">DESIGN PROPOSAL  ·  1600 × 900 DESKTOP  ·  SYNTHETIC LIST RESULT  ·  NOT A PRODUCT CAPTURE</text>
+</svg>

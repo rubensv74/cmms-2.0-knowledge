@@ -21,6 +21,6 @@ This workspace tracks premium reference renderings for the candidate screen surf
 
 ## Batches
 
-See [APP surface rendering index](APP_SURFACE_RENDERING_INDEX_v0.1.md) for all 31 IDs, their canonical mapping, current visual references and rendering disposition.
+See [APP surface rendering index](APP_SURFACE_RENDERING_INDEX_v0.2.md) for all 31 IDs, their canonical mapping, current visual references and rendering disposition.
 
-The first product-design batch is OPS-01, AS-01 and AS-02. Four v0.1 screen renderings are available in `assets/`: OPS-01 without project context, AS-01 without project context, AS-01 with the synthetic P-101 result, and AS-02 for the P-101 detail. See the [Lote A review sheet](batches/lote_A/REVIEW_LOTE_A_v0.1.md). Earlier C00 case-selection concepts remain a separate demo-case track.
+The first product-design batch is OPS-01, AS-01 and AS-02. The v0.1 concepts in `assets/` remain as historical references. The current editorial treatment is [Lote A v0.2](batches/lote_A/REVIEW_LOTE_A_v0.2.md), with four 1600 × 900 PNG/SVG renders under `batches/lote_A/premium_v0.2/`. They are design proposals, not Power Apps captures; candidate fixture values and pending relationships are labelled. Earlier C00 case-selection concepts remain a separate demo-case track.

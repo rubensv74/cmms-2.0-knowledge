@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<defs><linearGradient id="brand" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1ED1A3"/><stop offset="1" stop-color="#08A879"/></linearGradient><filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#16304e" flood-opacity=".08"/></filter><clipPath id="photo"><rect x="645" y="178" width="280" height="176" rx="8"/></clipPath></defs>
+<rect x="0" y="0" width="1600" height="900" rx="0" fill="#F3F6FA" stroke="none" stroke-width="1" />
+<rect x="0" y="0" width="1600" height="62" rx="0" fill="#0B1C34" stroke="none" stroke-width="1" />
+<rect x="0" y="62" width="192" height="838" rx="0" fill="#0B1C34" stroke="none" stroke-width="1" />
+<circle cx="39" cy="31" r="16" fill="url(#brand)" stroke="none" stroke-width="1"/>
+<circle cx="39" cy="31" r="5" fill="#0B1C34" stroke="none" stroke-width="1"/>
+<line x1="39" y1="12" x2="39" y2="19" stroke="#35D5AD" stroke-width="3" />
+<line x1="39" y1="43" x2="39" y2="50" stroke="#35D5AD" stroke-width="3" />
+<line x1="20" y1="31" x2="27" y2="31" stroke="#35D5AD" stroke-width="3" />
+<line x1="51" y1="31" x2="58" y2="31" stroke="#35D5AD" stroke-width="3" />
+<line x1="26" y1="18" x2="31" y2="23" stroke="#35D5AD" stroke-width="3" />
+<line x1="47" y1="39" x2="52" y2="44" stroke="#35D5AD" stroke-width="3" />
+<line x1="26" y1="44" x2="31" y2="39" stroke="#35D5AD" stroke-width="3" />
+<line x1="47" y1="23" x2="52" y2="18" stroke="#35D5AD" stroke-width="3" />
+<text x="64" y="36" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="18" font-weight="760" fill="#FFFFFF" text-anchor="start" letter-spacing="0">PlantWise</text>
+<text x="158" y="36" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="17" font-weight="450" fill="#DBE4EF" text-anchor="start" letter-spacing="0">CMMS</text>
+<text x="205" y="24" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="22" font-weight="450" fill="#DEE8F4" text-anchor="start" letter-spacing="0">⌕</text>
+<rect x="229" y="10" width="560" height="39" rx="7" fill="#1C304B" stroke="#71839D" stroke-width="1" />
+<text x="246" y="35" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="450" fill="#D6E0ED" text-anchor="start" letter-spacing="0">Search PlantWise (assets, work orders, parts, documents...)</text>
+<rect x="748" y="17" width="30" height="23" rx="11.5" fill="#34465E" stroke="none" stroke-width="1" /><text x="763.0" y="31.22" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="8" font-weight="750" fill="#EDF4FB" text-anchor="middle" letter-spacing="0.2">⌘K</text>
+<rect x="812" y="10" width="217" height="40" rx="7" fill="#1B304C" stroke="#71839D" stroke-width="1" />
+<text x="829" y="35" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#DCE7F4" text-anchor="start" letter-spacing="0">▣</text>
+<text x="851" y="35" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="650" fill="#FFFFFF" text-anchor="start" letter-spacing="0">No project selected</text>
+<text x="1007" y="35" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#DCE7F4" text-anchor="start" letter-spacing="0">⌄</text>
+<line x1="1047" y1="9" x2="1047" y2="53" stroke="#ffffff3c" stroke-width="1" />
+<text x="1070" y="35" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="18" font-weight="500" fill="#E8EFF8" text-anchor="start" letter-spacing="0">♧</text>
+<line x1="1110" y1="9" x2="1110" y2="53" stroke="#ffffff3c" stroke-width="1" />
+<circle cx="1144" cy="31" r="18" fill="#E5F0FF" stroke="none" stroke-width="1"/>
+<text x="1144" y="35" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" font-weight="800" fill="#234062" text-anchor="middle" letter-spacing="0">JD</text>
+<text x="1173" y="27" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="start" letter-spacing="0">John Davis</text>
+<text x="1173" y="43" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="9" font-weight="500" fill="#C1CEDD" text-anchor="start" letter-spacing="0">Maintenance Manager</text>
+<text x="1568" y="35" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="500" fill="#D7E2EF" text-anchor="middle" letter-spacing="0">⌄</text>
+<text x="20" y="96" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="8" font-weight="750" fill="#8195B0" text-anchor="start" letter-spacing="1.1">WORKSPACE</text>
+<rect x="8" y="112" width="176" height="46" rx="6" fill="#183B61" stroke="none" stroke-width="1" />
+<text x="27" y="141" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="17" font-weight="650" fill="#7FEAD1" text-anchor="middle" letter-spacing="0">⌂</text>
+<text x="51" y="141" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="start" letter-spacing="0">Overview</text>
+<rect x="8" y="112" width="3" height="46" rx="2" fill="#21CCA4" stroke="none" stroke-width="1" />
+<text x="27" y="190" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="17" font-weight="650" fill="#A8B9CE" text-anchor="middle" letter-spacing="0">▧</text>
+<text x="51" y="190" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="500" fill="#CAD4E1" text-anchor="start" letter-spacing="0">Asset Management</text>
+<text x="27" y="239" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="17" font-weight="650" fill="#A8B9CE" text-anchor="middle" letter-spacing="0">⚒</text>
+<text x="51" y="239" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="500" fill="#CAD4E1" text-anchor="start" letter-spacing="0">Work Orders</text>
+<text x="27" y="288" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="17" font-weight="650" fill="#A8B9CE" text-anchor="middle" letter-spacing="0">▥</text>
+<text x="51" y="288" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="500" fill="#CAD4E1" text-anchor="start" letter-spacing="0">Reliability Engineering</text>
+<text x="27" y="337" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="17" font-weight="650" fill="#A8B9CE" text-anchor="middle" letter-spacing="0">⬡</text>
+<text x="51" y="337" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="500" fill="#CAD4E1" text-anchor="start" letter-spacing="0">Inventory</text>
+<text x="27" y="386" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="17" font-weight="650" fill="#A8B9CE" text-anchor="middle" letter-spacing="0">▤</text>
+<text x="51" y="386" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="500" fill="#CAD4E1" text-anchor="start" letter-spacing="0">Reports</text>
+<text x="27" y="435" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="17" font-weight="650" fill="#A8B9CE" text-anchor="middle" letter-spacing="0">⚙</text>
+<text x="51" y="435" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="500" fill="#CAD4E1" text-anchor="start" letter-spacing="0">Administration</text>
+<line x1="17" y1="832" x2="175" y2="832" stroke="#ffffff2c" stroke-width="1" />
+<circle cx="38" cy="861" r="15" fill="#E3EDFF" stroke="none" stroke-width="1"/>
+<text x="38" y="865" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="9" font-weight="800" fill="#294569" text-anchor="middle" letter-spacing="0">JD</text>
+<text x="62" y="858" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="start" letter-spacing="0">John Davis</text>
+<text x="62" y="875" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="8" font-weight="500" fill="#A9B8CB" text-anchor="start" letter-spacing="0">Maintenance Manager</text>
+<rect x="192" y="62" width="1408" height="102" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1" />
+<line x1="192" y1="163" x2="1600" y2="163" stroke="#D8E1EB" stroke-width="1" />
+<text x="210" y="84" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" font-weight="650" fill="#1976D2" text-anchor="start" letter-spacing="0">Workspace   /   Overview</text>
+<text x="210" y="116" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="24" font-weight="760" fill="#13243D" text-anchor="start" letter-spacing="0">Operations Overview</text>
+<text x="210" y="141" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" font-weight="450" fill="#5C6E85" text-anchor="start" letter-spacing="0">Select a project scope to open its operational workspaces.</text>
+<rect x="1420" y="87" width="150" height="35" rx="6" fill="#10B981" stroke="#087D62" stroke-width="1" /><text x="1431" y="110" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="start" letter-spacing="0">▣</text><text x="1444" y="110" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="start" letter-spacing="0">Select Project</text>
+<rect x="208" y="180" width="867" height="219" rx="8" fill="#FFFFFF" stroke="#D8E1EB" stroke-width="1" filter="url(#shadow)"/>
+<rect x="230" y="202" width="58" height="58" rx="13" fill="#EDF5FF" stroke="none" stroke-width="1" />
+<text x="259" y="240" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="27" font-weight="650" fill="#1976D2" text-anchor="middle" letter-spacing="0">▣</text>
+<text x="309" y="218" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="8" font-weight="750" fill="#1976D2" text-anchor="start" letter-spacing="0.7">PROJECT SCOPE</text>
+<text x="309" y="250" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="18" font-weight="760" fill="#13243D" text-anchor="start" letter-spacing="0">Choose a project to begin</text>
+<text x="309" y="276" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" font-weight="450" fill="#5C6E85" text-anchor="start" letter-spacing="0">Operational records are only requested after you select a valid project.</text>
+<text x="309" y="297" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="9" font-weight="450" fill="#5C6E85" text-anchor="start" letter-spacing="0">No workload, alert, risk or maintenance KPI is available in this scope.</text>
+<rect x="309" y="333" width="151" height="35" rx="6" fill="#10B981" stroke="#087D62" stroke-width="1" /><text x="320" y="356" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="start" letter-spacing="0">▣</text><text x="333" y="356" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="start" letter-spacing="0">Select Project</text>
+<rect x="1090" y="180" width="480" height="219" rx="8" fill="#FFFFFF" stroke="#D8E1EB" stroke-width="1" filter="url(#shadow)"/>
+<text x="1115" y="211" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="8" font-weight="750" fill="#5C6E85" text-anchor="start" letter-spacing="0.7">CURRENT CONTEXT</text>
+<text x="1115" y="248" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="22" font-weight="760" fill="#13243D" text-anchor="start" letter-spacing="0">Not selected</text>
+<line x1="1115" y1="267" x2="1545" y2="267" stroke="#E6EBF1" stroke-width="1" />
+<text x="1115" y="292" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="9" font-weight="500" fill="#5C6E85" text-anchor="start" letter-spacing="0">Project context is required before the application</text>
+<text x="1115" y="308" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="9" font-weight="500" fill="#5C6E85" text-anchor="start" letter-spacing="0">can load scoped records.</text>
+<rect x="1115" y="334" width="132" height="22" rx="11.0" fill="#FFF3D7" stroke="none" stroke-width="1" /><text x="1181.0" y="347.38" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="7" font-weight="750" fill="#946000" text-anchor="middle" letter-spacing="0.2">NO DATA LOADED</text>
+<text x="208" y="441" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="760" fill="#13243D" text-anchor="start" letter-spacing="0">Workspaces</text>
+<text x="208" y="462" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="9" font-weight="450" fill="#5C6E85" text-anchor="start" letter-spacing="0">Open an area after selecting the project context.</text>
+<rect x="208" y="481" width="441" height="165" rx="8" fill="#FFFFFF" stroke="#D8E1EB" stroke-width="1" filter="url(#shadow)"/>
+<rect x="225" y="498" width="40" height="40" rx="9" fill="#EDF5FF" stroke="none" stroke-width="1" />
+<text x="245" y="525" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#1976D2" text-anchor="middle" letter-spacing="0">▧</text>
+<text x="279" y="516" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="750" fill="#13243D" text-anchor="start" letter-spacing="0">Asset Management</text>
+<text x="279" y="538" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="9" font-weight="450" fill="#5C6E85" text-anchor="start" letter-spacing="0">Browse the project asset register and hierarchy.</text>
+<text x="622" y="523" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#1976D2" text-anchor="middle" letter-spacing="0">→</text>
+<line x1="225" y1="562" x2="632" y2="562" stroke="#E6EBF1" stroke-width="1" />
+<text x="225" y="587" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="7" font-weight="750" fill="#8392A6" text-anchor="start" letter-spacing="0.45">SELECT A PROJECT TO CONTINUE</text>
+<text x="225" y="613" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="8" font-weight="450" fill="#5C6E85" text-anchor="start" letter-spacing="0">Scoped data has not been loaded.</text>
+<rect x="667" y="481" width="441" height="165" rx="8" fill="#FFFFFF" stroke="#D8E1EB" stroke-width="1" filter="url(#shadow)"/>
+<rect x="684" y="498" width="40" height="40" rx="9" fill="#EDF5FF" stroke="none" stroke-width="1" />
+<text x="704" y="525" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#1976D2" text-anchor="middle" letter-spacing="0">▥</text>
+<text x="738" y="516" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="750" fill="#13243D" text-anchor="start" letter-spacing="0">Reliability Engineering</text>
+<text x="738" y="538" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="9" font-weight="450" fill="#5C6E85" text-anchor="start" letter-spacing="0">Review functions, failure modes and decisions.</text>
+<text x="1081" y="523" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#1976D2" text-anchor="middle" letter-spacing="0">→</text>
+<line x1="684" y1="562" x2="1091" y2="562" stroke="#E6EBF1" stroke-width="1" />
+<text x="684" y="587" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="7" font-weight="750" fill="#8392A6" text-anchor="start" letter-spacing="0.45">SELECT A PROJECT TO CONTINUE</text>
+<text x="684" y="613" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="8" font-weight="450" fill="#5C6E85" text-anchor="start" letter-spacing="0">Scoped data has not been loaded.</text>
+<rect x="1126" y="481" width="441" height="165" rx="8" fill="#FFFFFF" stroke="#D8E1EB" stroke-width="1" filter="url(#shadow)"/>
+<rect x="1143" y="498" width="40" height="40" rx="9" fill="#EDF5FF" stroke="none" stroke-width="1" />
+<text x="1163" y="525" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#1976D2" text-anchor="middle" letter-spacing="0">⚒</text>
+<text x="1197" y="516" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="750" fill="#13243D" text-anchor="start" letter-spacing="0">Work Orders</text>
+<text x="1197" y="538" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="9" font-weight="450" fill="#5C6E85" text-anchor="start" letter-spacing="0">Create and follow maintenance work.</text>
+<text x="1540" y="523" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#1976D2" text-anchor="middle" letter-spacing="0">→</text>
+<line x1="1143" y1="562" x2="1550" y2="562" stroke="#E6EBF1" stroke-width="1" />
+<text x="1143" y="587" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="7" font-weight="750" fill="#8392A6" text-anchor="start" letter-spacing="0.45">SELECT A PROJECT TO CONTINUE</text>
+<text x="1143" y="613" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="8" font-weight="450" fill="#5C6E85" text-anchor="start" letter-spacing="0">Scoped data has not been loaded.</text>
+<rect x="208" y="672" width="1350" height="106" rx="7" fill="#EDF2F7" stroke="none" stroke-width="1" />
+<text x="230" y="700" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="8" font-weight="750" fill="#5C6E85" text-anchor="start" letter-spacing="0.65">DATA AVAILABILITY</text>
+<text x="230" y="727" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" font-weight="650" fill="#40556E" text-anchor="start" letter-spacing="0">Operational summaries are withheld until scope, source and freshness are established.</text>
+<text x="1535" y="727" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="8" font-weight="750" fill="#1976D2" text-anchor="end" letter-spacing="0">NO FIGURES FABRICATED</text>
+<line x1="230" y1="744" x2="1537" y2="744" stroke="#D6DEE8" stroke-width="1" />
+<text x="230" y="765" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="8" font-weight="500" fill="#5C6E85" text-anchor="start" letter-spacing="0">Project selection changes the data boundary used by the workspaces.</text>
+<text x="210" y="891" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="7" font-weight="700" fill="#73849A" text-anchor="start" letter-spacing="0.4">DESIGN PROPOSAL  ·  1600 × 900 DESKTOP  ·  PROJECT SCOPE REQUIRED  ·  NOT A PRODUCT CAPTURE</text>
+</svg>
