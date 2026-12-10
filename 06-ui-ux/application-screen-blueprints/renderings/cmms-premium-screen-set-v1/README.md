@@ -7,7 +7,7 @@
 
 - 31 complete 1600 × 900 PNG application views, one for each APP-01–APP-31 inventory ID.
 - `CONTACT-SHEET.jpg` as a quick index.
-- `source/renderer.html`, an editable data-driven screen renderer; use `?id=1` through `?id=31` for the views.
+- `source/renderer.html`, an editable data-driven screen renderer; use `?id=1` through `?id=31` for the views. The illustrative equipment image reuses the repository asset `06-ui-ux/application-screen-blueprints/assets/APP-03_Asset_Context_v0.2.png` and remains labelled as non-verified asset photography.
 - `source/build_static_html.cjs` and `source/render_png.py` for generating static pages and PNGs.
 - `manifest.json` with the title, task, archetype, maturity and data boundary for every image.
 - `REVIEW_LOG.md` recording review limits and content handling.
