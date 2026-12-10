@@ -63,3 +63,9 @@ Espacio de trabajo para consolidar el mapa de superficies de CMMS 2.0 y desarrol
 - Etiquetar datos sintéticos, propuestas y decisiones pendientes.
 - Un concepto visual no constituye evidencia de implementación, aprobación funcional ni validación de Studio.
 - Registrar en cada lote qué se conserva, qué se propone y qué requiere decisión antes de persistencia.
+
+
+## Renderizaciones premium estáticas v1.0
+
+- [Paquete de 31 pantallas CMMS premium](renderings/cmms-premium-screen-set-v1/README.md) · [hoja de contacto](renderings/cmms-premium-screen-set-v1/CONTACT-SHEET.jpg) · [encargo de integración para el dossier B2B](renderings/cmms-premium-screen-set-v1/HANDOFF_TO_B2B_DOSSIER.md).
+- Son renderizaciones estáticas de dirección de producto, una por cada ID APP-01–APP-31. No son capturas de una aplicación construida ni equivalen a 31 destinos confirmados; consultar el inventario reconciliado y el manifiesto del paquete.

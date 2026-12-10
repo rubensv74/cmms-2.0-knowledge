@@ -83,3 +83,8 @@ Usar el [plan de capturas auténticas](capture-plan.md) para seleccionar imágen
 2. Reunir capturas auténticas de la demo y del prototipo, con versión y recorrido observado; mantenerlas separadas de estos conceptos.
 3. Revisar con el GC el flujo didáctico y vincular cada paso a su material de origen.
 4. Actualizar este set solo contra una fuente funcional revisada; volver a comprobar los pies, etiquetas de madurez y consistencia del dossier.
+
+
+## Entrada visual para nuevos lotes del dossier
+
+La [colección CMMS 2.0 de 31 renderizaciones estáticas premium](../../../06-ui-ux/application-screen-blueprints/renderings/cmms-premium-screen-set-v1/README.md) es la fuente de pantallas objetivo para los próximos lotes editoriales. Usa los PNG individuales de `screens/` junto con `manifest.json` y el [encargo de integración B2B](../../../06-ui-ux/application-screen-blueprints/renderings/cmms-premium-screen-set-v1/HANDOFF_TO_B2B_DOSSIER.md). Estas imágenes representan dirección visual propuesta; no son capturas de ejecución ni validan capacidades. Conserva los IDs, procedencias, estados y límites descritos en el inventario; redacta la explicación editorial separadamente en español.
