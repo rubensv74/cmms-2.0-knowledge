@@ -21,6 +21,15 @@ No se solicita aprobar ahora presupuesto, calendario, tecnología, arquitectura 
 
 El caso y las pantallas son ficticios, con datos sintéticos. No son capturas de una aplicación existente ni evidencia de implantación.
 
+## Lote complementario de pantallas premium
+
+- [Lote AS-03 — Alta y edición de activo (PDF A3)](02-pantallas/lotes/AS03/CMMS_2.0_Lote_AS03_Alta_y_edicion_de_activo_v0.1.pdf)
+- [Fuente editable del lote AS-03 (DOCX)](02-pantallas/lotes/AS03/CMMS_2.0_Lote_AS03_Alta_y_edicion_de_activo_v0.1.docx)
+- [Ficha de secuencia, fuentes y límites funcionales](../../../06-ui-ux/application-screen-blueprints/renderings/batches/lote_AS03/AS03_ASSET_CREATE_EDIT_v0.1.md)
+- [Cinco renderizaciones PNG/SVG](../../../06-ui-ux/application-screen-blueprints/renderings/batches/lote_AS03/)
+
+AS-03 es una entrega conceptual adicional para revisión del flujo de alta de activo. No reemplaza la candidata gerencial v1.0 ni declara validada la implementación o el contrato de escritura. El valor P-102 y las selecciones marcadas como candidate son ilustrativos, no registros aprobados.
+
 ## Documentos internos de preparación
 
 - [Plan de preparación y puertas de revisión](PLAN_PREPARACION.md)

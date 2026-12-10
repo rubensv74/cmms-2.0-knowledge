@@ -4,7 +4,7 @@ This workspace tracks premium reference renderings for the candidate screen surf
 
 ## Mandatory creative standard
 
-Before opening a new screen batch, follow the [Premium Screen Rendering Guide v1.0](PREMIUM_SCREEN_RENDERING_GUIDE_v1.0.md). It fixes the approved visual direction, source/fidelity rules, batch production script, intermediate-state treatment and acceptance checklist. The [AS-02 hierarchy v0.2](batches/lote_A/premium_v0.2/AS-02_Asset_Hierarchy_P101_premium_v0.2.png) is the repository's current visual benchmark. Carry this standard forward without silently reducing the finish or inventing unsupported product behavior.
+Before opening a new screen batch, follow [Premium Screen Rendering Guide v1.0](PREMIUM_SCREEN_RENDERING_GUIDE_v1.0.md) and its [v1.1 branding and no-regression correction](PREMIUM_SCREEN_RENDERING_GUIDE_v1.1.md). The original guide defines the detailed production workflow; v1.1 clarifies that the PlantWise reference fixes the visual quality bar, while product identity follows approved CMMS 2.0 decisions. The [AS-02 hierarchy v0.2](batches/lote_A/premium_v0.2/AS-02_Asset_Hierarchy_P101_premium_v0.2.png) remains a benchmark for finish, not a source of product identity or unapproved business data.
 
 ## Status and source of truth
 
@@ -27,4 +27,6 @@ Before opening a new screen batch, follow the [Premium Screen Rendering Guide v1
 
 See [APP surface rendering index](APP_SURFACE_RENDERING_INDEX_v0.2.md) for all 31 IDs, their canonical mapping, current visual references and rendering disposition.
 
-The first product-design batch is OPS-01, AS-01 and AS-02. The v0.1 concepts in `assets/` remain as historical references. The current editorial treatment is [Lote A v0.2](batches/lote_A/REVIEW_LOTE_A_v0.2.md), with four 1600 × 900 PNG/SVG renders under `batches/lote_A/premium_v0.2/`. They are design proposals, not Power Apps captures; candidate fixture values and pending relationships are labelled. Earlier C00 case-selection concepts remain a separate demo-case track.
+The first product-design batch is OPS-01, AS-01 and AS-02. The v0.1 concepts in `assets/` remain as historical references. The current editorial treatment is [Lote A v0.2](batches/lote_A/REVIEW_LOTE_A_v0.2.md), with four 1600 × 900 PNG/SVG renders under `batches/lote_A/premium_v0.2/`.
+
+[Lote AS-03 v0.1](batches/lote_AS03/AS03_ASSET_CREATE_EDIT_v0.1.md) adds the asset creation/edit journey and five premium static states. Its dossier (DOCX/PDF), review and source-evidence boundaries are stored in `09-dossiers/cmms/gerencia/02-pantallas/lotes/AS03/`. This additive lot does not overwrite Lote A or the existing BATCH_02 RCM engineering blueprint.
