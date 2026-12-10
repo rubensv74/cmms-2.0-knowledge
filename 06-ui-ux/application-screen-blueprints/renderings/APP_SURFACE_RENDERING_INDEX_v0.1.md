@@ -1,13 +1,13 @@
 # APP-01–APP-31 — Índice de renderizaciones
 
-**Versión:** 0.1 · **Estado:** estructura de producción preparada; no equivale a aprobación visual ni a validación de runtime.  
+**Versión:** 0.1 · **Estado:** primer corte de Lote A creado; revisión visual/funcional y validación de runtime pendientes.  
 **Fuentes:** [Inventario reconciliado v0.7](../SCREEN_INVENTORY_v0.7.md), [Screen Map V1](../../../07-it-handoff/05-ui/screen-map.md), [cruce APP-12–APP-31](../APP12-31_CANONICAL_SCREEN_CROSSWALK_v0.1.md), [BATCH 01 Asset Discovery v1.0](../batches/BATCH_01_ASSET_DISCOVERY_v1.0.md).
 
 ## Cómo leer este índice
 
 Los 31 IDs conservan la trazabilidad del mapa provisional. Son **superficies candidatas**, no 31 destinos confirmados. Una fila puede corresponder a una experiencia canónica, un workspace interno, un estado de otra experiencia o una capacidad futura. Los renderings se producirán por lotes y conservarán esa clasificación.
 
-El repositorio ya contiene referencias visuales para APP-01–APP-11. Se enlazan como antecedentes; no se consideran automáticamente vigentes. El lote de producto vigente **OPS-01, AS-01 y AS-02** tiene además una composición HTML y dossier v1.0; antes de exportar PNGs nuevos se comprobarán sus contratos y la discrepancia entre la fixture sintética y el estado de ratificación de P-101.
+El repositorio ya contiene referencias visuales para APP-01–APP-11. Se enlazan como antecedentes; no se consideran automáticamente vigentes. En la rama de trabajo se han añadido cuatro SVG para OPS-01, AS-01 (estado vacío y resultado P-101) y AS-02. Siguen el estándar visual actual y evitan presentar duty flow/pressure o criticality como ratificados; el P-101 usado queda identificado como fixture sintética.
 
 ## Índice
 
@@ -47,7 +47,7 @@ El repositorio ya contiene referencias visuales para APP-01–APP-11. Se enlazan
 
 ## Orden de producción
 
-1. **Lote A — OPS-01, AS-01, AS-02:** revisar primero las referencias de producto ya existentes y exportar las imágenes individuales solo después de reconciliar el estado de P-101. El antecedente C00 de APP-01–APP-03 permanece separado.
+1. **Lote A — OPS-01, AS-01, AS-02:** primer corte creado en `batches/lote_A/REVIEW_LOTE_A_v0.1.md` y `assets/`. Incluye vacío por falta de scope y resultado de demostración; revisión pendiente. El antecedente C00 de APP-01–APP-03 permanece separado.
 2. **Lote B — REL-01:** una experiencia principal con workspaces internos según WS-01…WS-09; incluir estados de evidencia/decisión necesarios, no nueve entradas de menú por defecto.
 3. **Lote C — MSL-01/02 y PMP-01/02:** biblioteca, detalle, estados de adopción bloqueada y plan vacío/revisión no disponible.
 4. **Lote D — PMP-T01, SCH-01, WO-03, WO-T01 y WO-04:** solo con el escenario E2E y etiquetas sintéticas, distinguiendo lo conceptual de runtime.
@@ -55,7 +55,7 @@ El repositorio ya contiene referencias visuales para APP-01–APP-11. Se enlazan
 
 ## Entregables por lote
 
-- Imágenes PNG individuales, separadas de las páginas editoriales del dossier.
+- Imágenes vectoriales SVG como fuente, con exportación PNG para integración editorial cuando se cierre la revisión.
 - Ficha breve de fuente, experiencia canónica, estado de madurez y datos usados.
 - Hoja de revisión visual para clipping, solapamiento, breadcrumbs, secuencias, estados y coherencia de shell.
 - Enlace desde el dossier a una renderización solo después de validar la correspondencia funcional.
