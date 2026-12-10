@@ -86,7 +86,7 @@ def assets_loaded():
 def asset_detail():
  p=shell('Asset detail','Assets / P-101 / Overview','Assets','DEMO-PROJECT-P101 · SYNTHETIC',True)
  # hero identity
- p += [rect(206,180,1360,126,WHITE,LINE,10),rect(228,201,84,84,'#EFF6FF','none',16),pump_icon(236,213,.72),txt(333,211,'ASSET IDENTITY · SYNTHETIC FIXTURE',9,BLUE,700,letter=1),txt(333,244,'P-101',25,TEXT,700),txt(333,269,'Cooling water centrifugal pump',14,TEXT,600),txt(333,289,'Pump — Centrifugal Horizontal',11,MUTED),pill(1292,198,116,'IN OPERATION','#DCFCE7','#166534'),pill(1418,198,124,'CRITICALITY A','#FEF3C7','#92400E')]
+ p += [rect(206,180,1360,126,WHITE,LINE,10),rect(228,201,84,84,'#EFF6FF','none',16),pump_icon(236,213,.72),txt(333,211,'ASSET IDENTITY · SYNTHETIC FIXTURE',9,BLUE,700,letter=1),txt(333,244,'P-101',25,TEXT,700),txt(333,269,'Cooling water centrifugal pump',14,TEXT,600),txt(333,289,'Pump — Centrifugal Horizontal',11,MUTED),pill(1292,198,116,'IN OPERATION · DEMO','#DCFCE7','#166534'),rect(1418,198,124,26,'#FFF7E6','none',13),txt(1480,215,'CRITICALITY NOT RATIFIED',7.4,'#9A6700',700,'middle',.15)]
  # tabs
  tabs=[('Overview',True),('Technical Profile',False),('Engineering',False),('Visuals',False),('Maintenance',False)]
  x=206
