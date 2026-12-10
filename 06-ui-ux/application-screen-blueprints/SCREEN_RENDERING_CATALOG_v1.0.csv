@@ -1,0 +1,32 @@
+﻿APP-ID,Entrega visual principal,Dominio,Correspondencia canónica,Tipo de experiencia,Madurez y límite
+APP-01,Inicio y selección de caso,Inicio,OPS-01,Principal,"C00; sintético, estado en sesión"
+APP-02,Explorador de activos,Activos,AS-01,Principal,Baseline aceptado; P-101 candidato
+APP-03,Ficha y contexto del activo,Activos,AS-02,Secundaria,Contrato Asset Detail; no inferir ausencias
+APP-04,Ingeniería RCM,Fiabilidad,REL-01,Principal/workspaces internos,C01 parcial; FL-01–28 no es una página plana
+APP-05,Biblioteca y adopción de estándares,Estándares,MSL-01,Principal,C02 sin estándar autorizado en fixture
+APP-06,Constructor del Plan del Proyecto,Planes,PMP-02,Interna/estado edición,C03 vacío; cero actividades elegibles
+APP-07,Revisión y publicación del Plan,Planes,PMP-02,Interna/estado gate,Sin borrador coherente; no simular éxito
+APP-08,Previsión y trabajo debido,Triggering,PMP-T01,Interna,C04; carril E2E separado si se ilustra una ocurrencia
+APP-09,Preparación y programación,Scheduling,SCH-01,Principal,C05/E2E-01 sintético; capacidad no validada
+APP-10,Ejecución y feedback,Work Orders,WO-03,Secundaria,C06/E2E-01; no runtime
+APP-11,Cierre técnico,Work Orders,WO-04,Secundaria,C07/E2E-01; distinto de cierre financiero/eficacia
+APP-12,Editor del estándar corporativo,Estándares,MSL-02,Futura/interna,Autoridad y versionado pendientes
+APP-13,Versiones e historial del estándar,Estándares,MSL-02/MSL-01,Interna,Vigencia/impacto pendientes
+APP-14,Revisión y publicación del estándar,Estándares,MSL-02,Futura/gate,Roles y aprobación pendientes
+APP-15,Matriz de roles y permisos,Acceso,Sin destino en V1,Futura,Fuera de v0.20; identidad y seguridad pendientes
+APP-16,Asignación de usuarios y grupos,Acceso,Sin destino en V1,Futura,"IAM, grupos y auditoría pendientes"
+APP-17,Registro y estado de integraciones,Integraciones,Sin destino en V1,Futura/discovery,No hay sistema externo elegido
+APP-18,Configuración y mapeo,Integraciones,Consola futura,Futura/interna,Protocolo/modelo maestro pendientes
+APP-19,Monitor de sincronizaciones,Integraciones,Consola futura,Futura/interna,Idempotencia/reintentos pendientes
+APP-20,Catálogo de materiales,Inventario,INV-01,Principal futura,Modelo y origen maestro pendientes
+APP-21,Existencias por ubicación,Inventario,INV-02 / INV-01,Secundaria/panel futuro,Ownership y saldos no definidos
+APP-22,Disponibilidad y reservas,Inventario/WO,WO-02 / SCH-01,Contextual,Reserva/concurrencia pendientes
+APP-23,Movimientos de inventario,Inventario,INV-01/INV-02,Acción/historial futuro,Ledger/estados/autoridad pendientes
+APP-24,Parámetros y códigos de coste,Costes,Sin destino en V1,Futura,Modelo financiero pendiente
+APP-25,Captura y revisión de costes,Costes,WO-02 / WO-04 posible,Contextual futura,WM-G04 ausente; no inventar importes
+APP-26,Análisis de costes,Costes/reporting,Reporting futuro,Futura,KPI/moneda/agregación pendientes
+APP-27,Entrada y bandeja correctiva,Correctivo,WO-01 o intake futuro,Futura,Intake no existe en V1
+APP-28,Triaje y priorización correctiva,Correctivo,WO-01/WO-02 posible,Interna futura,Taxonomía/autoridad pendientes
+APP-29,"Evaluación, diagnóstico y alcance",Correctivo,Sin destino aprobado,Futura,Flujo y campos pendientes
+APP-30,Conversión y autorización de orden correctiva,Correctivo,WO-01/WO-02 posible,Futura/acción,E2E-04 no es workflow aprobado
+APP-31,Revisión correctiva y seguimiento,Correctivo/fiabilidad,WO-04 / REL-01/PMP-02,Secundaria/contextual,"Separar cierre, follow-up y eficacia"

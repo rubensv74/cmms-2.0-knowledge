@@ -4,27 +4,25 @@ This workspace tracks premium reference renderings for the candidate screen surf
 
 ## Mandatory creative standard
 
-Before opening a new screen batch, follow the [Premium Screen Rendering Guide v1.0](PREMIUM_SCREEN_RENDERING_GUIDE_v1.0.md). It fixes the approved visual direction, source/fidelity rules, batch production script, intermediate-state treatment and acceptance checklist. The [AS-02 hierarchy v0.2](batches/lote_A/premium_v0.2/AS-02_Asset_Hierarchy_P101_premium_v0.2.png) is the repository's current visual benchmark. Carry this standard forward without silently reducing the finish or inventing unsupported product behavior.
+Before opening a new screen batch, follow the [Premium Screen Rendering Guide v1.0](PREMIUM_SCREEN_RENDERING_GUIDE_v1.0.md) and its [v1.1 branding and no-regression correction](PREMIUM_SCREEN_RENDERING_GUIDE_v1.1.md). The original guide defines the detailed production workflow; v1.1 clarifies that the PlantWise reference fixes the visual quality bar, while product identity follows approved CMMS 2.0 decisions. The [AS-02 hierarchy v0.2](batches/lote_A/premium_v0.2/AS-02_Asset_Hierarchy_P101_premium_v0.2.png) remains a benchmark for finish, not a source of unapproved identity or business data.
 
 ## Status and source of truth
 
-- The inventory lists 31 **candidate surfaces**. It does not establish 31 independent pages or menu destinations.
-- Screen Map V1 and the current crosswalk map these surfaces to canonical experiences, internal workspaces, future capabilities, or items with no current destination.
-- Existing approved-for-review visual concepts remain in `../assets/`; this workspace does not overwrite or duplicate them.
+- The [Screen Rendering Catalog v1.0](../SCREEN_RENDERING_CATALOG_v1.0.md) fixes the requested production set at 31 image assets, one for each APP-01–APP-31 ID, and records each ID's canonical destination type and maturity.
+- These 31 image assets do not assert 31 independent menu destinations. The Screen Map V1 and APP-12–APP-31 crosswalk remain authoritative for navigation and functional maturity.
 - New renderings belong in a versioned folder under `batches/`; promote them into `assets/` only when their review status warrants it. Preserve superseded cuts as history.
-- A rendering is a static design proposal, not a Power Apps capture or proof of runtime behavior. Mark illustrative data and pending decisions beside the relevant content.
-- Do not depict an unavailable capability as successful. For future or uncontracted areas, keep the index at `NOT_DESIGNED` until the relevant gate supplies task, object, inputs, outputs, states, permissions and recovery behavior.
+- A rendering is a static screen design, not a Power Apps capture or proof of runtime behavior. Keep the interface complete and premium; explain provisional data and pending decisions in its source sheet/dossier without decorating the UI with editorial warnings unless the state itself requires it.
+- Do not depict unavailable capabilities as successful. For future or uncontracted areas, show honest proposed states and do not invent live integrations, permissions, inventory, costs, approvals or persisted transactions.
 
 ## Rendering conventions
 
 - Desktop screen frame: 1600 × 900 reference pixels; responsive geometry remains unvalidated until Power Apps Studio.
 - Interface text: English. Editorial notes: Spanish.
 - Use the CMMS premium screen standard, current design tokens and component contracts. Do not mix the legacy dossier style or assume candidate components are implemented.
-- Keep synthetic data internally consistent and visibly synthetic. Do not promote illustrative values, states or role labels to approved business rules.
-- Each image is reviewed for task hierarchy, usable density, legible labels, complete content, modal/state behavior, and no clipping or overlap before it is linked from a dossier.
+- Keep synthetic data internally consistent and visibly synthetic in the source materials. Do not promote illustrative values or states to approved business rules.
+- Each main screen has a PNG and editable SVG. Necessary modal/intermediate states are supplementary assets under the parent APP-ID and do not replace any of the 31 main images.
+- Review every image at 100% and in the dossier at its intended reading size: task hierarchy, usable density, legible labels, complete content, modal/state behavior, no clipping or overlap.
 
-## Batches
+## Existing visual references
 
-See [APP surface rendering index](APP_SURFACE_RENDERING_INDEX_v0.2.md) for all 31 IDs, their canonical mapping, current visual references and rendering disposition.
-
-The first product-design batch is OPS-01, AS-01 and AS-02. The v0.1 concepts in `assets/` remain as historical references. The current editorial treatment is [Lote A v0.2](batches/lote_A/REVIEW_LOTE_A_v0.2.md), with four 1600 × 900 PNG/SVG renders under `batches/lote_A/premium_v0.2/`. They are design proposals, not Power Apps captures; candidate fixture values and pending relationships are labelled. Earlier C00 case-selection concepts remain a separate demo-case track.
+See [APP surface rendering index](APP_SURFACE_RENDERING_INDEX_v0.2.md) for existing IDs and references. The [AS-02 P-101 hierarchy](batches/lote_A/premium_v0.2/AS-02_Asset_Hierarchy_P101_premium_v0.2.png) is the user-approved quality benchmark. The v0.1 concepts in `assets/` and earlier dossier lots remain history; they are not replacements for the requested 31-image set.
