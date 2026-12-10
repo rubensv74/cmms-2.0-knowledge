@@ -1,0 +1,32 @@
+﻿APP-ID interno,Nombre visible esperado,Destino canónico,Estado de render,Referencia actual,Siguiente acción
+APP-01,Inicio y selección de caso,OPS-01,BASELINE_PRESENT_REVIEW_REQUIRED,06-ui-ux/application-screen-blueprints/renderings/batches/lote_A/premium_v0.2/OPS-01_Operations_Overview_premium_v0.2.png,Revisar el archivo de referencia; no cuenta como final hasta pasar revisión visual y funcional.
+APP-02,Explorador de activos,AS-01,BASELINE_PRESENT_REVIEW_REQUIRED,06-ui-ux/application-screen-blueprints/renderings/batches/lote_A/premium_v0.2/AS-01_Assets_List_P101_Selected_premium_v0.2.png; 06-ui-ux/application-screen-blueprints/renderings/batches/lote_A/premium_v0.2/AS-01_Assets_List_Empty_Project_premium_v0.2.png,Revisar el archivo de referencia; no cuenta como final hasta pasar revisión visual y funcional.
+APP-03,Ficha y contexto del activo,AS-02,MASTER_RENDERED_REVIEW_REQUIRED,06-ui-ux/application-screen-blueprints/renderings/batches/master_asset_detail_v1.0/Asset_Detail_Master_v1.0.png,Revisar el archivo de referencia; no cuenta como final hasta pasar revisión visual y funcional.
+APP-04,Ingeniería RCM,REL-01,EXISTING_CONCEPT_REDESIGN_REQUIRED,06-ui-ux/application-screen-blueprints/renderings/assets/APP-04_Reliability_Engineering_v0.1.png,Revisar el archivo de referencia; no cuenta como final hasta pasar revisión visual y funcional.
+APP-05,Biblioteca y adopción de estándares,MSL-01,EXISTING_CONCEPT_REDESIGN_REQUIRED,06-ui-ux/application-screen-blueprints/renderings/assets/APP-05_Maintenance_Standards_v0.2.png,Revisar el archivo de referencia; no cuenta como final hasta pasar revisión visual y funcional.
+APP-06,Constructor del Plan del Proyecto,PMP-02,EXISTING_CONCEPT_REDESIGN_REQUIRED,06-ui-ux/application-screen-blueprints/renderings/assets/APP-06_Project_Plan_Empty_State_v0.4.png,Revisar el archivo de referencia; no cuenta como final hasta pasar revisión visual y funcional.
+APP-07,Revisión y publicación del Plan,PMP-02,EXISTING_CONCEPT_REDESIGN_REQUIRED,06-ui-ux/application-screen-blueprints/renderings/assets/APP-07_Project_Plan_Review_Gate_v0.2.png,Revisar el archivo de referencia; no cuenta como final hasta pasar revisión visual y funcional.
+APP-08,Previsión y trabajo debido,PMP-T01,EXISTING_CONCEPT_REDESIGN_REQUIRED,06-ui-ux/application-screen-blueprints/renderings/assets/APP-08_Triggers_Forecast_v0.1.png,Revisar el archivo de referencia; no cuenta como final hasta pasar revisión visual y funcional.
+APP-09,Preparación y programación,SCH-01,EXISTING_CONCEPT_REDESIGN_REQUIRED,06-ui-ux/application-screen-blueprints/renderings/assets/APP-09_Backlog_Scheduling_v0.1.png,Revisar el archivo de referencia; no cuenta como final hasta pasar revisión visual y funcional.
+APP-10,Ejecución y feedback,WO-03,EXISTING_CONCEPT_REDESIGN_REQUIRED,06-ui-ux/application-screen-blueprints/renderings/assets/APP-10_Work_Execution_v0.1.png,Revisar el archivo de referencia; no cuenta como final hasta pasar revisión visual y funcional.
+APP-11,Cierre técnico,WO-04,EXISTING_CONCEPT_REDESIGN_REQUIRED,06-ui-ux/application-screen-blueprints/renderings/assets/APP-11_Technical_Closure_v0.1.png,Revisar el archivo de referencia; no cuenta como final hasta pasar revisión visual y funcional.
+APP-12,Editor del estándar corporativo,MSL-02,FUTURE_PROPOSAL_NOT_RENDERED,,Producir propuesta futura; resolver el contrato en su ficha y no fingir runtime.
+APP-13,Versiones e historial del estándar,MSL-02/MSL-01,FUTURE_PROPOSAL_NOT_RENDERED,,Producir propuesta futura; resolver el contrato en su ficha y no fingir runtime.
+APP-14,Revisión y publicación del estándar,MSL-02,FUTURE_PROPOSAL_NOT_RENDERED,,Producir propuesta futura; resolver el contrato en su ficha y no fingir runtime.
+APP-15,Matriz de roles y permisos,Sin destino en V1,FUTURE_PROPOSAL_NOT_RENDERED,,Producir propuesta futura; resolver el contrato en su ficha y no fingir runtime.
+APP-16,Asignación de usuarios y grupos,Sin destino en V1,FUTURE_PROPOSAL_NOT_RENDERED,,Producir propuesta futura; resolver el contrato en su ficha y no fingir runtime.
+APP-17,Registro y estado de integraciones,Sin destino en V1,FUTURE_PROPOSAL_NOT_RENDERED,,Producir propuesta futura; resolver el contrato en su ficha y no fingir runtime.
+APP-18,Configuración y mapeo,Consola futura,FUTURE_PROPOSAL_NOT_RENDERED,,Producir propuesta futura; resolver el contrato en su ficha y no fingir runtime.
+APP-19,Monitor de sincronizaciones,Consola futura,FUTURE_PROPOSAL_NOT_RENDERED,,Producir propuesta futura; resolver el contrato en su ficha y no fingir runtime.
+APP-20,Catálogo de materiales,INV-01,FUTURE_PROPOSAL_NOT_RENDERED,,Producir propuesta futura; resolver el contrato en su ficha y no fingir runtime.
+APP-21,Existencias por ubicación,INV-02 / INV-01,FUTURE_PROPOSAL_NOT_RENDERED,,Producir propuesta futura; resolver el contrato en su ficha y no fingir runtime.
+APP-22,Disponibilidad y reservas,WO-02 / SCH-01,FUTURE_PROPOSAL_NOT_RENDERED,,Producir propuesta futura; resolver el contrato en su ficha y no fingir runtime.
+APP-23,Movimientos de inventario,INV-01/INV-02,FUTURE_PROPOSAL_NOT_RENDERED,,Producir propuesta futura; resolver el contrato en su ficha y no fingir runtime.
+APP-24,Parámetros y códigos de coste,Sin destino en V1,FUTURE_PROPOSAL_NOT_RENDERED,,Producir propuesta futura; resolver el contrato en su ficha y no fingir runtime.
+APP-25,Captura y revisión de costes,WO-02 / WO-04 posible,FUTURE_PROPOSAL_NOT_RENDERED,,Producir propuesta futura; resolver el contrato en su ficha y no fingir runtime.
+APP-26,Análisis de costes,Reporting futuro,FUTURE_PROPOSAL_NOT_RENDERED,,Producir propuesta futura; resolver el contrato en su ficha y no fingir runtime.
+APP-27,Entrada y bandeja correctiva,WO-01 o intake futuro,FUTURE_PROPOSAL_NOT_RENDERED,,Producir propuesta futura; resolver el contrato en su ficha y no fingir runtime.
+APP-28,Triaje y priorización correctiva,WO-01/WO-02 posible,FUTURE_PROPOSAL_NOT_RENDERED,,Producir propuesta futura; resolver el contrato en su ficha y no fingir runtime.
+APP-29,"Evaluación, diagnóstico y alcance",Sin destino aprobado,FUTURE_PROPOSAL_NOT_RENDERED,,Producir propuesta futura; resolver el contrato en su ficha y no fingir runtime.
+APP-30,Conversión y autorización de orden correctiva,WO-01/WO-02 posible,FUTURE_PROPOSAL_NOT_RENDERED,,Producir propuesta futura; resolver el contrato en su ficha y no fingir runtime.
+APP-31,Revisión correctiva y seguimiento,WO-04 / REL-01/PMP-02,FUTURE_PROPOSAL_NOT_RENDERED,,Producir propuesta futura; resolver el contrato en su ficha y no fingir runtime.
