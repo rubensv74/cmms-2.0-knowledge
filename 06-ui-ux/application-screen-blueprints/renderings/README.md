@@ -23,4 +23,4 @@ This workspace tracks premium reference renderings for the candidate screen surf
 
 See [APP surface rendering index](APP_SURFACE_RENDERING_INDEX_v0.1.md) for all 31 IDs, their canonical mapping, current visual references and rendering disposition.
 
-The first product-design batch is OPS-01, AS-01 and AS-02. Existing references are already in `../assets/`; review their provenance and current contracts before making a new revision. The earlier C00 case-selection concepts are a separate demo-case track and must not be forced into the product navigation.
+The first product-design batch is OPS-01, AS-01 and AS-02. Four v0.1 screen renderings are available in `assets/`: OPS-01 without project context, AS-01 without project context, AS-01 with the synthetic P-101 result, and AS-02 for the P-101 detail. See the [Lote A review sheet](batches/lote_A/REVIEW_LOTE_A_v0.1.md). Earlier C00 case-selection concepts remain a separate demo-case track.
