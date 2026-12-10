@@ -2,13 +2,17 @@
 
 This workspace tracks premium reference renderings for the candidate screen surfaces in the CMMS screen inventory.
 
+## Mandatory creative standard
+
+Before opening a new screen batch, follow the [Premium Screen Rendering Guide v1.0](PREMIUM_SCREEN_RENDERING_GUIDE_v1.0.md). It fixes the approved visual direction, source/fidelity rules, batch production script, intermediate-state treatment and acceptance checklist. The [AS-02 hierarchy v0.2](batches/lote_A/premium_v0.2/AS-02_Asset_Hierarchy_P101_premium_v0.2.png) is the repository's current visual benchmark. Carry this standard forward without silently reducing the finish or inventing unsupported product behavior.
+
 ## Status and source of truth
 
 - The inventory lists 31 **candidate surfaces**. It does not establish 31 independent pages or menu destinations.
 - Screen Map V1 and the current crosswalk map these surfaces to canonical experiences, internal workspaces, future capabilities, or items with no current destination.
 - Existing approved-for-review visual concepts remain in `../assets/`; this workspace does not overwrite or duplicate them.
-- New renderings belong under `assets/` in this folder and are versioned separately from existing concepts.
-- A rendering is a visual reference, not a capture of Power Apps Studio or proof of runtime behavior. Use the label “Design concept · synthetic data · not Studio validated”.
+- New renderings belong in a versioned folder under `batches/`; promote them into `assets/` only when their review status warrants it. Preserve superseded cuts as history.
+- A rendering is a static design proposal, not a Power Apps capture or proof of runtime behavior. Mark illustrative data and pending decisions beside the relevant content.
 - Do not depict an unavailable capability as successful. For future or uncontracted areas, keep the index at `NOT_DESIGNED` until the relevant gate supplies task, object, inputs, outputs, states, permissions and recovery behavior.
 
 ## Rendering conventions
